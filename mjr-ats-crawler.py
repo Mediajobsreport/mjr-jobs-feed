@@ -1386,6 +1386,12 @@ def _workday_hosts(host):
     return [host]
 
 
+def _cogeco_media_role(description, country):
+    """Accept Cogeco's Canadian media jobs from its shared corporate board."""
+    introduction = strip_html(description)[:1800]
+    return country == "CA" and bool(re.search(r"\bcogeco m[ée]dia\b", introduction, re.I))
+
+
 def workday_rendered(src, max_pages=20):
     """Fallback for Workday boards whose public CXS endpoint rejects API calls.
 
@@ -1555,6 +1561,12 @@ def workday_rendered(src, max_pages=20):
                             location_text.lower(),
                         )
                         country = infer_country(location_text + " " + description_text, company, description)
+                        if company.lower() == "cogeco media" and not _cogeco_media_role(
+                            description, infer_country(location_text)
+                        ):
+                            continue
+                        if company.lower() == "cogeco media":
+                            country = "CA"
                         if not foreign and country in {"US", "CA"}:
                             role_type = jobtype(title, description_text)
                             out.append(Job(
@@ -1603,6 +1615,8 @@ def workday_rendered(src, max_pages=20):
 
         browser.close()
 
+    if company.lower() == "cogeco media" and seen:
+        PUBLIC_BOARD_ENUMERATION[company.lower()] = len(seen)
     print(f"Rendered Workday {company}: pages={page_number} listed={len(seen)} eligible={len(out)}")
     return out
 
@@ -1784,7 +1798,11 @@ def workday(src):
     if company == "pbs":
         tenant_candidates += ["vhr-pbs", "pbs"]
     tenant_candidates = list(dict.fromkeys(x for x in tenant_candidates if x))
-    search_text = "Cogeco Média" if company == "cogeco media" else ""
+    cogeco_media = company == "cogeco media"
+    search_text = "Cogeco Média" if cogeco_media else ""
+    headers = {"Content-Type": "application/json"}
+    if cogeco_media:
+        headers.update({"Accept": "application/json", "Referer": src["URL"]})
 
     last_error = None
     chosen = None
@@ -1802,11 +1820,13 @@ def workday(src):
                         "offset": 0,
                         "searchText": search_text,
                     },
-                    headers={"Content-Type": "application/json"},
+                    headers=headers,
                 ).json()
                 if isinstance(probe, dict) and ("jobPostings" in probe or "total" in probe):
                     chosen = (h, ten, ep, probe)
                     break
+                if cogeco_media:
+                    last_error = ValueError("Workday response did not contain a jobs listing")
             except Exception as e:
                 last_error = e
         if chosen:
@@ -1816,8 +1836,6 @@ def workday(src):
         # A valid Workday landing page can still expose current listings through
         # its rendered UI when the public CXS endpoint rate-limits or rejects
         # the request payload.
-        if company == "cogeco media":
-            raise RuntimeError("Could not query the Cogeco Media Workday listing") from last_error
         if company in {"tribune", "pbs"}:
             return generic(src)
         try:
@@ -1836,6 +1854,8 @@ def workday(src):
             raise
 
     host, tenant, ep, first_payload = chosen
+    if cogeco_media:
+        PUBLIC_BOARD_ENUMERATION[company] = int(first_payload.get("total") or 0)
     out = []
     offset = 0
     payload = first_payload
@@ -1850,7 +1870,7 @@ def workday(src):
                 "offset": offset,
                 "searchText": search_text,
             },
-            headers={"Content-Type": "application/json"},
+            headers=headers,
         ).json()
 
         posts = d.get("jobPostings") or []
@@ -1901,13 +1921,9 @@ def workday(src):
             title = clean(info.get("title") or p.get("title"))
             desc = format_description(info.get("jobDescription"))
             loc = clean(info.get("location") or p.get("locationsText"))
-            if company == "cogeco media":
-                # The shared Cogeco board also carries cable and broadband roles.
-                # Look for the media employer in the role-specific introduction.
-                introduction = strip_html(desc)[:1800]
-                if not re.search(r"\bcogeco m[ée]dia\b", introduction, re.I):
-                    continue
-                if (info.get("country") or {}).get("descriptor") != "Canada":
+            if cogeco_media:
+                country_name = (info.get("country") or {}).get("descriptor")
+                if not _cogeco_media_role(desc, "CA" if country_name == "Canada" else ""):
                     continue
 
             # Workday often supplies only a display location, with no country
