@@ -2030,6 +2030,9 @@ def greenhouse(src):
         # "WFAA-TV Dallas" as city text, but split conventional
         # "Charlotte, North Carolina, United States" locations cleanly.
         city, state, country = "", "", infer_country(loc, src["Company"], desc)
+        # Keep this global ad-tech board within MJR's US/Canada footprint.
+        if src["Company"] == "The Trade Desk" and country not in {"US", "CA"}:
+            continue
         loc_parts = [clean(x) for x in loc.split(",") if clean(x)]
         if len(loc_parts) >= 2:
             city = loc_parts[0]
