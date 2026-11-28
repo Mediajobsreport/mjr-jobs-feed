@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T23:27:33Z",
+  "generated_at": "2026-11-28T23:36:59Z",
   "thresholds": {
     "green": "0-2",
     "yellow": "3-4",
@@ -13,8 +13,8 @@
     "yellow": 40,
     "orange": 7,
     "red": 75,
-    "crawl_errors": 2,
-    "zero_or_not_enumerable": 38,
+    "crawl_errors": 1,
+    "zero_or_not_enumerable": 39,
     "new_jobs_this_crawl": 0,
     "active_jobs": 2662
   },
@@ -364,18 +364,18 @@
       "ats": "Workday",
       "source_url": "https://cogeco.wd3.myworkdayjobs.com/en-US/Cogeco_Careers",
       "status": "red",
-      "attention_reason": "Crawl error",
+      "attention_reason": "No job history",
       "days_since_new_job": null,
       "last_new_job_at": null,
-      "last_crawl_at": "2026-11-28T23:27:33Z",
-      "last_successful_crawl_at": null,
-      "crawl_result": "error",
+      "last_crawl_at": "2026-11-28T23:36:59Z",
+      "last_successful_crawl_at": "2026-11-28T23:36:59Z",
+      "crawl_result": "enumerated_no_fresh_jobs",
       "jobs_collected_this_crawl": 0,
       "new_jobs_this_crawl": 0,
       "active_jobs": 0,
       "latest_jobs": [],
-      "error": "RuntimeError('Could not query the Cogeco Media Workday listing')",
-      "note": "",
+      "error": "",
+      "note": "enumerated_jobs=20",
       "active_job_ids": []
     },
     {

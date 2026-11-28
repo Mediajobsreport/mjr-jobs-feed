@@ -183,7 +183,7 @@ WildBrain,SmartRecruiters,https://careers.smartrecruiters.com/wildbrain,enumerat
 AMC Networks,Workday,https://amcn.wd5.myworkdayjobs.com/en-US/amcnetworks,ok,18,"feed_filter_rejected=Accounting Director – Wholesale and Films:not_fresh ; Manager - Marketing Strategy:not_fresh ; Accounts Receivable Team Lead:not_fresh ; Associate Counsel:not_fresh ; Manager, Streaming FP&A:not_fresh"
 Spectrum Networks,Company Career Site,https://jobs.spectrum.com/business/custom_fields.businessunit/spectrum%2520networks/4673/5,ok,2,
 MediaCo,ADP,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=32d20f5d-2c2c-4959-b573-a711936d5940,ok,2,feed_filter_rejected=Integrated Media Sales Account Director – Network Sales:not_fresh
-Cogeco Media,Workday,https://cogeco.wd3.myworkdayjobs.com/en-US/Cogeco_Careers,error,0,RuntimeError('Could not query the Cogeco Media Workday listing')
+Cogeco Media,Workday,https://cogeco.wd3.myworkdayjobs.com/en-US/Cogeco_Careers,enumerated_no_fresh_jobs,0,enumerated_jobs=20
 Postmedia,Dayforce,https://jobs.dayforcehcm.com/en-US/postmedia/postmediacareers,ok,13,non_media_scope_rejected=3
 Groupe TVA,SmartRecruiters,https://careers.smartrecruiters.com/Videotron/quebecor?department=3413029,ok,2,"enumerated_jobs=2; feed_filter_rejected=Superviseur·e au contenu, Salut Bonjour week-end:not_fresh"
 Daily Journal,Rippling,https://ats.rippling.com/dailyjournal/jobs,ok,2,enumerated_jobs=2
