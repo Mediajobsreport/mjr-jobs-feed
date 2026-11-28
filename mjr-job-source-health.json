@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T23:04:48Z",
+  "generated_at": "2026-11-28T23:27:33Z",
   "thresholds": {
     "green": "0-2",
     "yellow": "3-4",
@@ -8,15 +8,15 @@
     "red": "7+ or error"
   },
   "summary": {
-    "sources": 172,
-    "green": 64,
-    "yellow": 36,
-    "orange": 4,
-    "red": 68,
-    "crawl_errors": 1,
-    "zero_or_not_enumerable": 36,
+    "sources": 189,
+    "green": 67,
+    "yellow": 40,
+    "orange": 7,
+    "red": 75,
+    "crawl_errors": 2,
+    "zero_or_not_enumerable": 38,
     "new_jobs_this_crawl": 0,
-    "active_jobs": 2548
+    "active_jobs": 2662
   },
   "sources": [
     {
@@ -244,6 +244,45 @@
       "active_job_ids": []
     },
     {
+      "company": "Blue Ant Media",
+      "ats": "Dayforce",
+      "source_url": "https://jobs.dayforcehcm.com/en-US/blueantmedia/CANDIDATEPORTAL",
+      "status": "red",
+      "attention_reason": "No newly posted jobs for 7 days",
+      "days_since_new_job": 7,
+      "last_new_job_at": "2026-11-21",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 3,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 3,
+      "latest_jobs": [
+        {
+          "title": "Senior Director, Growth Marketing SVOD",
+          "date": "2026-11-21",
+          "url": "https://jobs.dayforcehcm.com/en-US/blueantmedia/CANDIDATEPORTAL/jobs/2202"
+        },
+        {
+          "title": "Metadata and Localization Lead, Global Product Delivery",
+          "date": "2026-11-18",
+          "url": "https://jobs.dayforcehcm.com/en-US/blueantmedia/CANDIDATEPORTAL/jobs/2198"
+        },
+        {
+          "title": "Coordinator, VOD, Global Product Delivery",
+          "date": "2026-11-18",
+          "url": "https://jobs.dayforcehcm.com/en-US/blueantmedia/CANDIDATEPORTAL/jobs/2194"
+        }
+      ],
+      "error": "",
+      "note": "",
+      "active_job_ids": [
+        "003d34f8f679ba07",
+        "376a23900557875f",
+        "c979ecb1d10dbf30"
+      ]
+    },
+    {
       "company": "BMG",
       "ats": "Company Career Site",
       "source_url": "https://www.bmg.com/careers",
@@ -317,6 +356,25 @@
       "active_jobs": 0,
       "latest_jobs": [],
       "error": "",
+      "note": "",
+      "active_job_ids": []
+    },
+    {
+      "company": "Cogeco Media",
+      "ats": "Workday",
+      "source_url": "https://cogeco.wd3.myworkdayjobs.com/en-US/Cogeco_Careers",
+      "status": "red",
+      "attention_reason": "Crawl error",
+      "days_since_new_job": null,
+      "last_new_job_at": null,
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": null,
+      "crawl_result": "error",
+      "jobs_collected_this_crawl": 0,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 0,
+      "latest_jobs": [],
+      "error": "RuntimeError('Could not query the Cogeco Media Workday listing')",
       "note": "",
       "active_job_ids": []
     },
@@ -422,6 +480,58 @@
         "0aa4a75ebe1c55c7",
         "15d728be0475aeac",
         "34cd969f450377bb"
+      ]
+    },
+    {
+      "company": "CuriosityStream",
+      "ats": "iSolved",
+      "source_url": "https://curiositystream.isolvedhire.com/jobs/",
+      "status": "red",
+      "attention_reason": "No job history",
+      "days_since_new_job": null,
+      "last_new_job_at": null,
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "enumerated_no_fresh_jobs",
+      "jobs_collected_this_crawl": 0,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 0,
+      "latest_jobs": [],
+      "error": "",
+      "note": "enumerated_jobs=15",
+      "active_job_ids": []
+    },
+    {
+      "company": "Daily Journal",
+      "ats": "Rippling",
+      "source_url": "https://ats.rippling.com/dailyjournal/jobs",
+      "status": "red",
+      "attention_reason": "No newly posted jobs for 8 days",
+      "days_since_new_job": 8,
+      "last_new_job_at": "2026-11-20",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 2,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 2,
+      "latest_jobs": [
+        {
+          "title": "Collections Assistant (Part-Time)",
+          "date": "2026-11-20",
+          "url": "https://ats.rippling.com/dailyjournal/jobs/3c53b12c-3d8c-44ec-871a-e6557594b3c7"
+        },
+        {
+          "title": "Associate Special Projects Editor",
+          "date": "2026-11-20",
+          "url": "https://ats.rippling.com/dailyjournal/jobs/cad24ef4-45ee-4ebb-9aee-e6fa4fdd45eb"
+        }
+      ],
+      "error": "",
+      "note": "enumerated_jobs=2",
+      "active_job_ids": [
+        "1a73edc859f44c8e",
+        "1f64a7e3cecccf0d"
       ]
     },
     {
@@ -545,6 +655,33 @@
       "error": "",
       "note": "",
       "active_job_ids": []
+    },
+    {
+      "company": "Fubo",
+      "ats": "Greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/fubotv",
+      "status": "red",
+      "attention_reason": "No newly posted jobs for 9 days",
+      "days_since_new_job": 9,
+      "last_new_job_at": "2026-11-19",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 5,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 1,
+      "latest_jobs": [
+        {
+          "title": "Senior Staff Accountant",
+          "date": "2026-11-19",
+          "url": "https://careers.fubo.tv/fubotv-job-openings/?gh_jid=8402702"
+        }
+      ],
+      "error": "",
+      "note": "enumerated_jobs=5; feed_filter_rejected=Engineering Manager, Backend:not_fresh ; Engineering Manager, Subscriptions:not_fresh ; Product Designer:not_fresh ; Senior Software Engineer, Backend:not_fresh",
+      "active_job_ids": [
+        "aedc08706bbdc0ee"
+      ]
     },
     {
       "company": "Good Karma Brands",
@@ -855,6 +992,33 @@
       "error": "",
       "note": "",
       "active_job_ids": []
+    },
+    {
+      "company": "MediaCo",
+      "ats": "ADP",
+      "source_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=32d20f5d-2c2c-4959-b573-a711936d5940",
+      "status": "red",
+      "attention_reason": "No newly posted jobs for 7 days",
+      "days_since_new_job": 7,
+      "last_new_job_at": "2026-11-21",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 2,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 1,
+      "latest_jobs": [
+        {
+          "title": "Integrated Media Sales Account Executive – Network Sales",
+          "date": "2026-11-21",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=32d20f5d-2c2c-4959-b573-a711936d5940&jobId=9201922963114_7&ccId=19000101_000001&lang=en_US&type=JS"
+        }
+      ],
+      "error": "",
+      "note": "feed_filter_rejected=Integrated Media Sales Account Director – Network Sales:not_fresh",
+      "active_job_ids": [
+        "47e269cb38cdba84"
+      ]
     },
     {
       "company": "Meruelo Media",
@@ -1708,6 +1872,25 @@
       "active_job_ids": []
     },
     {
+      "company": "WildBrain",
+      "ats": "SmartRecruiters",
+      "source_url": "https://careers.smartrecruiters.com/wildbrain",
+      "status": "red",
+      "attention_reason": "No job history",
+      "days_since_new_job": null,
+      "last_new_job_at": null,
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "enumerated_no_fresh_jobs",
+      "jobs_collected_this_crawl": 0,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 0,
+      "latest_jobs": [],
+      "error": "",
+      "note": "enumerated_jobs=4",
+      "active_job_ids": []
+    },
+    {
       "company": "Amazon MGM Studios",
       "ats": "Company Career Site",
       "source_url": "https://www.amazon.jobs/content/en/teams/amazon-entertainment/amazon-mgm-studios",
@@ -1804,6 +1987,60 @@
       ]
     },
     {
+      "company": "Formula 1 Las Vegas Grand Prix",
+      "ats": "Company Career Site",
+      "source_url": "https://www.teamworkonline.com/motorsports-jobs/formula-1-las-vegas-grand-prix-jobs/formula-1-las-vegas-grand-prix-jobs",
+      "status": "orange",
+      "attention_reason": "No newly posted jobs for 5 days",
+      "days_since_new_job": 5,
+      "last_new_job_at": "2026-11-23",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 1,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 1,
+      "latest_jobs": [
+        {
+          "title": "Director, Marketing - Grand Prix Plaza",
+          "date": "2026-11-23",
+          "url": "https://www.teamworkonline.com/motorsports-jobs/formula-1-las-vegas-grand-prix-jobs/formula-1-las-vegas-grand-prix-jobs/director-marketing-grand-prix-plaza-2200882"
+        }
+      ],
+      "error": "",
+      "note": "enumerated_jobs=7",
+      "active_job_ids": [
+        "e48eeaa12e754f73"
+      ]
+    },
+    {
+      "company": "Rumble",
+      "ats": "Greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/rumble-external",
+      "status": "orange",
+      "attention_reason": "No newly posted jobs for 5 days",
+      "days_since_new_job": 5,
+      "last_new_job_at": "2026-11-23",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 2,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 1,
+      "latest_jobs": [
+        {
+          "title": "General Accountant - AP",
+          "date": "2026-11-23",
+          "url": "https://job-boards.greenhouse.io/rumble-external/jobs/4731805006"
+        }
+      ],
+      "error": "",
+      "note": "enumerated_jobs=2; feed_filter_rejected=Data Center Site Manager - Pittsburgh:not_fresh",
+      "active_job_ids": [
+        "987e27dcd22b3eaa"
+      ]
+    },
+    {
       "company": "Sony Pictures Entertainment",
       "ats": "Workday",
       "source_url": "https://spe.wd1.myworkdayjobs.com/SonyPicturesEntertainment",
@@ -1857,6 +2094,39 @@
         "a861e67dec4a61e0",
         "bb6555b1936df359",
         "ddf18c0c6b266571"
+      ]
+    },
+    {
+      "company": "Spectrum Networks",
+      "ats": "Company Career Site",
+      "source_url": "https://jobs.spectrum.com/business/custom_fields.businessunit/spectrum%2520networks/4673/5",
+      "status": "orange",
+      "attention_reason": "No newly posted jobs for 5 days",
+      "days_since_new_job": 5,
+      "last_new_job_at": "2026-11-23",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 2,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 2,
+      "latest_jobs": [
+        {
+          "title": "Freelance Master Control Operator - Spectrum News",
+          "date": "2026-11-23",
+          "url": "https://jobs.spectrum.com/job/st-petersburg/freelance-master-control-operator-spectrum-news/4673/90054927744"
+        },
+        {
+          "title": "Producer - Spectrum News 1",
+          "date": "2026-11-19",
+          "url": "https://jobs.spectrum.com/job/raleigh/producer-spectrum-news-1/4673/95918410256"
+        }
+      ],
+      "error": "",
+      "note": "",
+      "active_job_ids": [
+        "57279b34867740ec",
+        "736a3e47dfe6bcbd"
       ]
     },
     {
@@ -2050,6 +2320,65 @@
         "885e65d31c9f299a",
         "c9e0d2413e75dd38",
         "ff924b09d2204feb"
+      ]
+    },
+    {
+      "company": "AMC Networks",
+      "ats": "Workday",
+      "source_url": "https://amcn.wd5.myworkdayjobs.com/en-US/amcnetworks",
+      "status": "yellow",
+      "attention_reason": "No newly posted jobs for 4 days",
+      "days_since_new_job": 4,
+      "last_new_job_at": "2026-11-24",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 18,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 13,
+      "latest_jobs": [
+        {
+          "title": "Director, Content Valuation Analytics",
+          "date": "2026-11-24",
+          "url": "https://amcn.wd5.myworkdayjobs.com/amcnetworks/job/New-York-NY/Director--Content-Valuation-Analytics_R-5061"
+        },
+        {
+          "title": "Assistant - Sales",
+          "date": "2026-11-23",
+          "url": "https://amcn.wd5.myworkdayjobs.com/amcnetworks/job/Santa-Monica-CA/Assistant---Sales_R-5060"
+        },
+        {
+          "title": "Manager, Product Marketing Strategy - All Reality",
+          "date": "2026-11-19",
+          "url": "https://amcn.wd5.myworkdayjobs.com/amcnetworks/job/New-York-NY/Manager--Product-Marketing-Strategy---All-Reality_R-5062"
+        },
+        {
+          "title": "Summer Intern - Global Technology & Operations",
+          "date": "2026-11-18",
+          "url": "https://amcn.wd5.myworkdayjobs.com/amcnetworks/job/New-York-NY/Summer-Intern---Global-Technology---Operations_R-5056"
+        },
+        {
+          "title": "Summer Intern - Human Resources",
+          "date": "2026-11-18",
+          "url": "https://amcn.wd5.myworkdayjobs.com/amcnetworks/job/New-York-NY/Summer-Intern---Human-Resources_R-5057"
+        }
+      ],
+      "error": "",
+      "note": "feed_filter_rejected=Accounting Director – Wholesale and Films:not_fresh ; Manager - Marketing Strategy:not_fresh ; Accounts Receivable Team Lead:not_fresh ; Associate Counsel:not_fresh ; Manager, Streaming FP&A:not_fresh",
+      "active_job_ids": [
+        "2e2a4df944f4704a",
+        "3dbd442228419274",
+        "654cc45ff81c1afd",
+        "82fdb33daf805d87",
+        "90d2a53c6c96bd17",
+        "95ada05452cc7ea7",
+        "9ce63ebf68151f7d",
+        "9e756c787fc15510",
+        "b000c2dcc49a0228",
+        "b76fd5d9b24a1cb5",
+        "e16e24b765cd4c8a",
+        "f47c3aa22fef017a",
+        "f76e4bfac1b279a0"
       ]
     },
     {
@@ -2283,6 +2612,51 @@
       "active_job_ids": [
         "5f8b94bbaf7e3362",
         "67cdcbee18862068"
+      ]
+    },
+    {
+      "company": "Entravision",
+      "ats": "JazzHR",
+      "source_url": "https://entravision.applytojob.com/apply",
+      "status": "yellow",
+      "attention_reason": "No newly posted jobs for 4 days",
+      "days_since_new_job": 4,
+      "last_new_job_at": "2026-11-24",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 4,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 4,
+      "latest_jobs": [
+        {
+          "title": "Customer Support Specialist",
+          "date": "2026-11-24",
+          "url": "https://entravision.applytojob.com/apply/bpoDv97tQ9/Customer-Support-Specialist"
+        },
+        {
+          "title": "Partner Success Specialist",
+          "date": "2026-11-24",
+          "url": "https://entravision.applytojob.com/apply/RBKI5cR7nt/Partner-Success-Specialist"
+        },
+        {
+          "title": "Senior Backend Engineer",
+          "date": "2026-11-24",
+          "url": "https://entravision.applytojob.com/apply/hcR3C2DeLQ/Senior-Backend-Engineer"
+        },
+        {
+          "title": "Freelance Graphic Designer & Social Media Content Creator",
+          "date": "2026-11-18",
+          "url": "https://entravision.applytojob.com/apply/nq4bVkrHod/Freelance-Graphic-Designer-Social-Media-Content-Creator"
+        }
+      ],
+      "error": "",
+      "note": "",
+      "active_job_ids": [
+        "5e1896392a520499",
+        "b1900727b4f360db",
+        "d732b4186354f907",
+        "e647d276488c9f3e"
       ]
     },
     {
@@ -3296,6 +3670,45 @@
       ]
     },
     {
+      "company": "Starz",
+      "ats": "Workday",
+      "source_url": "https://starz.wd5.myworkdayjobs.com/en-US/Starz",
+      "status": "yellow",
+      "attention_reason": "No newly posted jobs for 4 days",
+      "days_since_new_job": 4,
+      "last_new_job_at": "2026-11-24",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 3,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 3,
+      "latest_jobs": [
+        {
+          "title": "VP, Corporate Brand Partnerships",
+          "date": "2026-11-24",
+          "url": "https://starz.wd5.myworkdayjobs.com/en-US/Starz/job/Los-Angeles-CA-Santa-Monica/VP--Corporate-Brand-Partnerships_JR100472"
+        },
+        {
+          "title": "Sr. Engineer, Workday Programs - HCM",
+          "date": "2026-11-18",
+          "url": "https://starz.wd5.myworkdayjobs.com/en-US/Starz/job/Denver-CO-Greenwood-Village/Sr-Engineer--Workday-Programs---HCM_JR100468"
+        },
+        {
+          "title": "Creative Director",
+          "date": "2026-11-16",
+          "url": "https://starz.wd5.myworkdayjobs.com/en-US/Starz/job/Denver-CO-Greenwood-Village/Creative-Director_JR100427"
+        }
+      ],
+      "error": "",
+      "note": "",
+      "active_job_ids": [
+        "36b523045fcf0538",
+        "75540abaa9175c47",
+        "f1f1a8d7975ebba7"
+      ]
+    },
+    {
       "company": "TBN",
       "ats": "Company Career Site",
       "source_url": "https://www.tbn.org/about/careers",
@@ -3704,6 +4117,70 @@
       "active_job_ids": [
         "0447144dbfcda503",
         "5fc600d8ad3f5b05"
+      ]
+    },
+    {
+      "company": "Versant",
+      "ats": "SmartRecruiters",
+      "source_url": "https://careers.smartrecruiters.com/Versant3",
+      "status": "yellow",
+      "attention_reason": "No newly posted jobs for 3 days",
+      "days_since_new_job": 3,
+      "last_new_job_at": "2026-11-25",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 36,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 18,
+      "latest_jobs": [
+        {
+          "title": "Senior Manager, Travel & Expense Management",
+          "date": "2026-11-25",
+          "url": "https://jobs.smartrecruiters.com/Versant3/744000163705961-senior-manager-travel-expense-management?oga=true"
+        },
+        {
+          "title": "Sr. Manager, Financial Planning & Initiatives",
+          "date": "2026-11-25",
+          "url": "https://jobs.smartrecruiters.com/Versant3/744000163705910-sr-manager-financial-planning-initiatives?oga=true"
+        },
+        {
+          "title": "Director of Product Design, CNBC",
+          "date": "2026-11-24",
+          "url": "https://jobs.smartrecruiters.com/Versant3/744000163532835-director-of-product-design-cnbc?oga=true"
+        },
+        {
+          "title": "Vice President, Human Resources, MS NOW",
+          "date": "2026-11-23",
+          "url": "https://jobs.smartrecruiters.com/Versant3/744000163338475-vice-president-human-resources-ms-now?oga=true"
+        },
+        {
+          "title": "Technical Project Manager, SAP S/4HANA & ERP Transformation",
+          "date": "2026-11-23",
+          "url": "https://jobs.smartrecruiters.com/Versant3/744000163332919-technical-project-manager-sap-s-4hana-erp-transformation?oga=true"
+        }
+      ],
+      "error": "",
+      "note": "enumerated_jobs=37; feed_filter_rejected=Broadcast Engineering - AV & IT:not_fresh ; Senior Financial Analyst - Fandango and GolfNow:not_fresh ; Manager, Production Engineering:not_fresh ; Executive Producer, Morning Call - CNBC:not_fresh ; Director, Accounting – Networks HQ Central:not_fresh ; Senior Manager, Acquisition & Growth Strategy:not_fresh ; HR Director, (Entertainment/Studios/Television):not_fresh ; Graphics Production Assistant, MS NOW The Moment with Katy Tur:not_fresh ; Coordinating Weekend Editor - Breaking News, MS NOW Digital:not_fresh ; Coordinator, Sports Communications:not_fresh ; Product Manager:not_fresh ; Associate Marketing Manager:not_fresh",
+      "active_job_ids": [
+        "0c5ce15ac4eec9e3",
+        "0e15c387e569b408",
+        "1111a54c93747aae",
+        "1d0adbedaa26a313",
+        "43e8884d05aaf8e9",
+        "47a8a5e8ec117835",
+        "565e5bd422d06a9a",
+        "7e4945c8336200f9",
+        "86bacf7ecd9a411b",
+        "8d9a8692929d6441",
+        "9258dbdb9903bdb2",
+        "99047fb6e13e09da",
+        "aec793c09f820778",
+        "d882992c483edfec",
+        "e2b81a4f3ab35d11",
+        "e2cbdd1e28a3462a",
+        "f881501219877be5",
+        "fcf1e9b1afb09ce4"
       ]
     },
     {
@@ -5369,6 +5846,33 @@
         "e21137b266c94e6e",
         "e2821534ac1dfb8d",
         "f025c28479e04325"
+      ]
+    },
+    {
+      "company": "Groupe TVA",
+      "ats": "SmartRecruiters",
+      "source_url": "https://careers.smartrecruiters.com/Videotron/quebecor?department=3413029",
+      "status": "green",
+      "attention_reason": "Healthy",
+      "days_since_new_job": 2,
+      "last_new_job_at": "2026-11-26",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 2,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 1,
+      "latest_jobs": [
+        {
+          "title": "Journaliste multifonctions",
+          "date": "2026-11-26",
+          "url": "https://jobs.smartrecruiters.com/Videotron/744000163908719-journaliste-multifonctions?oga=true"
+        }
+      ],
+      "error": "",
+      "note": "enumerated_jobs=2; feed_filter_rejected=Superviseur·e au contenu, Salut Bonjour week-end:not_fresh",
+      "active_job_ids": [
+        "70b8ec318b921f29"
       ]
     },
     {
@@ -7126,6 +7630,65 @@
       ]
     },
     {
+      "company": "Postmedia",
+      "ats": "Dayforce",
+      "source_url": "https://jobs.dayforcehcm.com/en-US/postmedia/postmediacareers",
+      "status": "green",
+      "attention_reason": "Healthy",
+      "days_since_new_job": 1,
+      "last_new_job_at": "2026-11-27",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 13,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 13,
+      "latest_jobs": [
+        {
+          "title": "Account Executive",
+          "date": "2026-11-27",
+          "url": "https://jobs.dayforcehcm.com/en-US/postmedia/postmediacareers/jobs/10592"
+        },
+        {
+          "title": "Associate Account Executive",
+          "date": "2026-11-27",
+          "url": "https://jobs.dayforcehcm.com/en-US/postmedia/postmediacareers/jobs/10590"
+        },
+        {
+          "title": "Associate Account Executive",
+          "date": "2026-11-27",
+          "url": "https://jobs.dayforcehcm.com/en-US/postmedia/postmediacareers/jobs/10588"
+        },
+        {
+          "title": "Associate Account Executive",
+          "date": "2026-11-27",
+          "url": "https://jobs.dayforcehcm.com/en-US/postmedia/postmediacareers/jobs/10586"
+        },
+        {
+          "title": "FP Atlantic Editor",
+          "date": "2026-11-26",
+          "url": "https://jobs.dayforcehcm.com/en-US/postmedia/postmediacareers/jobs/10571"
+        }
+      ],
+      "error": "",
+      "note": "non_media_scope_rejected=3",
+      "active_job_ids": [
+        "324a1a8caf38ef65",
+        "37d63ed546123b83",
+        "41c82168ddcf8478",
+        "527599ef36b2a004",
+        "6e95bc8eee295611",
+        "75d823443dfadfa4",
+        "926679e11b7bd3a6",
+        "97f01bd7c4acb0c7",
+        "a29c51f0a157953b",
+        "a5c57e398ed2b372",
+        "aa36b279ac19c1af",
+        "f073c4fb872f9259",
+        "f612e96c7d84d506"
+      ]
+    },
+    {
       "company": "QVC",
       "ats": "Workday",
       "source_url": "https://qvc.wd5.myworkdayjobs.com/QRG",
@@ -7970,6 +8533,103 @@
         "f910d11a50a273f5",
         "ff4c197b84f298dd",
         "ffd795e8b009b216"
+      ]
+    },
+    {
+      "company": "The Trade Desk",
+      "ats": "Greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/thetradedesk",
+      "status": "green",
+      "attention_reason": "Healthy",
+      "days_since_new_job": 1,
+      "last_new_job_at": "2026-11-27",
+      "last_crawl_at": "2026-11-28T23:27:33Z",
+      "last_successful_crawl_at": "2026-11-28T23:27:33Z",
+      "crawl_result": "ok",
+      "jobs_collected_this_crawl": 94,
+      "new_jobs_this_crawl": 0,
+      "active_jobs": 51,
+      "latest_jobs": [
+        {
+          "title": "Senior Trading Specialist",
+          "date": "2026-11-27",
+          "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5295943007"
+        },
+        {
+          "title": "Senior Account Executive",
+          "date": "2026-11-26",
+          "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5255434007"
+        },
+        {
+          "title": "Lead Associate Account Director",
+          "date": "2026-11-25",
+          "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5309136007"
+        },
+        {
+          "title": "Senior Account Manager",
+          "date": "2026-11-25",
+          "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5303458007"
+        },
+        {
+          "title": "Vice President, Global Revenue Operations & Strategy",
+          "date": "2026-11-25",
+          "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5252827007"
+        }
+      ],
+      "error": "",
+      "note": "enumerated_jobs=125; feed_filter_rejected=Account Executive:not_fresh ; Associate Account Director:not_fresh ; Associate Account Director (DTC Outbound):not_fresh ; Associate Accounting Manager:not_fresh ; Associate General Counsel, Commercial CTV & Advertising:not_fresh ; Associate General Counsel, Corporate:not_fresh ; Associate Growth Solutions Director:not_fresh ; Associate Trading Director:not_fresh ; Associate Trading Director:not_fresh ; Business Development Director - Strategic Accounts:not_fresh ; Collections Analyst:not_fresh ; Director, Associate General Counsel- Data Licensing:not_fresh",
+      "active_job_ids": [
+        "00d763ee90ac2f5f",
+        "0f01d001533106a1",
+        "12cd7312f26b3c42",
+        "1dd14f4a1fb54408",
+        "24b7b043f3cafcee",
+        "2612b32fbf7af731",
+        "282dbe6be35e59cd",
+        "3442f8d07b6988ee",
+        "3bd46345f83fe5fa",
+        "3c4f8903a5e2ff91",
+        "42ff62e331cb211a",
+        "4fc1dd355456f756",
+        "4fd883325f90a945",
+        "57bdd8e3461d797e",
+        "5a4729328af511a7",
+        "65c611408b655462",
+        "67d92dd09af00a11",
+        "6cb3e885b33c4296",
+        "6ce8e85bc6c92361",
+        "6fb5f5c164a964a0",
+        "7072dce596a2f092",
+        "74fe91aff4b94d07",
+        "7c4ad6f49e910f3d",
+        "8bbd30ccd10cf43c",
+        "8d08911e8c56b6d2",
+        "a6b671b42fdbe3cf",
+        "adaa9cde8e0b6e37",
+        "adfcd868372a8ae0",
+        "af71572e4b75ae7c",
+        "b19711a9a872ef65",
+        "b224696d7f7bab66",
+        "bbec92b40c7cf207",
+        "c451313af2efabd2",
+        "c5330ab72f1abbd1",
+        "c77859a987b77550",
+        "c8641e50db8ed308",
+        "c8c541910b8cb8cc",
+        "cccee9ba62626eed",
+        "cce0634cde479483",
+        "d1a09847013eaa80",
+        "d7632a7621f9b6c5",
+        "ddc0471066cc4d4f",
+        "dfe4406b367f5d44",
+        "f21bd68d2b887de8",
+        "f33556582838c512",
+        "f56dbafe7a51169a",
+        "f654e13687265dc9",
+        "f7b2e5a2bccaa315",
+        "fa8a907428909a5e",
+        "fb0afc8277423f7e",
+        "fb29c3d0c27c2152"
       ]
     },
     {
