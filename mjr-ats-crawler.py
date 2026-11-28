@@ -55,6 +55,7 @@ APPROVED = {
     "Business Office",
     "Digital",
     "Engineering",
+    "Film Production",
     "Internships",
     "Journalism",
     "Management",
@@ -421,6 +422,17 @@ def category(title, desc, industry, company):
     # ------------------------------------------------------------------
     if re.search(r"\b(intern|internship|fellow|fellowship|trainee program|summer trainee|rotation trainee|praktikant|becario)\b", t):
         return "Internships"
+
+    # Use production duties and film context together for ambiguous studio roles.
+    # Corporate, sales and technical roles at studios keep their functional categories.
+    film_medium = r"\b(?:feature films?|motion pictures?|theatrical films?|film production|film shoots?|film sets?|animation production)\b"
+    film_role = r"\b(?:produc(?:er|tion (?:assistant|coordinator|manager|supervisor|executive|intern))|post[- ]production|cinematograph(?:er|y)|gaffer|grip|storyboard artist|animator|visual effects|vfx|film editor|director of photography|motion picture labs?|production administration|creative assistant)\b"
+    film_role_exclusion = r"\b(?:engineer(?:ing)?|software|developer|account(?:ant|ing)?|finance|legal|sales|marketing|human resources|news|radio)\b"
+    if not re.search(film_role_exclusion, t) and re.search(film_role, t) and (
+        re.search(film_medium, t)
+        or (ind == "television" and re.search(film_medium, d_short))
+    ):
+        return "Film Production"
 
     # Voice performance belongs in MJR's Voiceover category. Keep the match
     # title-first so ordinary audio engineering, speech testing and AI data
@@ -3365,6 +3377,24 @@ def _job_from_detail(src, url, html_text):
     """Parse a detail page, preferring schema.org JobPosting."""
     soup = BeautifulSoup(html_text, "html.parser")
     json_jobs = _jsonld_jobs(soup)
+    if not json_jobs and urlparse(url).hostname == "jobs.lionsgate.com":
+        title_node = soup.select_one('[itemprop="title"]')
+        date_node = soup.select_one('[itemprop="datePosted"]')
+        description_node = soup.select_one('[itemprop="description"]')
+        location_node = soup.select_one('[itemprop="jobLocation"]')
+        if title_node and date_node and description_node and location_node:
+            address = {
+                node["itemprop"]: node.get("content") or node.get_text(" ", strip=True)
+                for node in location_node.select("[itemprop^=address]")
+            }
+            if address.get("addressCountry") not in {"US", "CA"}:
+                return None
+            json_jobs = [{
+                "title": title_node.get("content") or title_node.get_text(" ", strip=True),
+                "datePosted": date_node.get("content") or date_node.get_text(" ", strip=True),
+                "description": description_node.decode_contents(),
+                "jobLocation": {"address": address},
+            }]
 
     if json_jobs:
         jp = json_jobs[0]
@@ -3638,7 +3668,7 @@ def _listing_next_links(page, soup):
         low = h.lower()
         if (
             re.search(r"\b(next|more jobs|load more|older)\b", label)
-            or re.search(r"[?&](page|p|start|offset|from)=\d+", low)
+            or re.search(r"[?&](page|p|start|startrow|offset|from)=\d+", low)
             or re.search(r"/page/\d+", low)
         ):
             out.add(h)
@@ -7370,6 +7400,18 @@ def company_scope_rejection_reason(job_or_dict):
     company = clean(get("company", "")).lower()
     title = clean(get("title", "")).lower()
     description = strip_html(get("description", "")).lower()[:7000]
+    if company in {
+        "amazon mgm studios", "sony pictures entertainment", "lionsgate studios",
+        "netflix", "warner bros.", "the walt disney studios",
+    } and (
+        re.search(
+            r"\b(?:hvac|warehouse (?:associate|operations)|consumer products? - hardlines|"
+            r"(?:facilities|building) maintenance|operations optimization - experiences)\b",
+            title,
+        )
+        or title in {"pilot", "customer service lead"}
+    ):
+        return "Studio facilities, retail or guest operations role outside media scope"
     location = clean(" ".join(
         str(get(field, "") or "") for field in ("city", "state")
     )).lower()
@@ -16935,6 +16977,113 @@ def amazon_music_jobs(src):
 
 
 
+def amazon_mgm_jobs(src):
+    """Read Amazon's public studio search and keep only US/Canadian studio roles."""
+    endpoint = "https://www.amazon.jobs/en/search.json"
+    jobs = []
+    for offset in range(0, 500, 50):
+        response = req("GET", endpoint, params={
+            "base_query": "Amazon MGM Studios", "result_limit": 50, "offset": offset,
+        })
+        response.raise_for_status()
+        result = response.json()
+        rows = result["jobs"]
+        for row in rows:
+            country = {"USA": "US", "CAN": "CA"}.get(row.get("country_code"))
+            title = clean(row.get("title"))
+            team = (row.get("team") or {}).get("label")
+            if not country or not title or not (
+                team == "team-amazonstudios" or re.search(r"amazon (?:& )?mgm studios", title, re.I)
+            ):
+                continue
+            posted = pdate(row.get("posted_date"))
+            path = row.get("job_path") or ""
+            description = format_description(row.get("description"))
+            role_type = jobtype(title, "Internship" if row.get("is_intern") else row.get("job_schedule_type") or "")
+            if not posted or not job_is_fresh_date(posted, role_type):
+                continue
+            if not path.startswith("/en/jobs/") or len(strip_html(description)) < 200:
+                continue
+            city = clean(row.get("city"))
+            state = clean(row.get("state"))
+            jobs.append(Job(
+                str(row["id"]), title, src["Company"], description, posted, role_type,
+                category(title, description, src["Industry"], src["Company"]),
+                urljoin(endpoint, path), src["URL"], src["URL"], "",
+                normalize_work_arrangement(description, f"{city}, {state}", title),
+                city, state, country,
+            ))
+        if not rows or offset + len(rows) >= result["hits"]:
+            break
+    return jobs
+
+
+def netflix_jobs(src):
+    """Read Netflix's public listings and validate recent jobs on their detail pages."""
+    endpoint = urljoin(src["URL"], "/api/apply/v2/jobs")
+    jobs = []
+    seen = set()
+    for offset in range(0, 1000, 10):
+        response = req("GET", endpoint, params={
+            "domain": "netflix.com", "start": offset, "num": 10,
+        })
+        response.raise_for_status()
+        result = response.json()
+        rows = result["positions"]
+        for row in rows:
+            url = row.get("canonicalPositionUrl") or ""
+            regions = row.get("locations") or []
+            if not url.startswith(src["URL"] + "/job/") or url in seen or row.get("isPrivate"):
+                continue
+            if not any(re.search(r"\b(?:United States|Canada)\b", location, re.I) for location in regions):
+                continue
+            timestamp = row.get("t_create")
+            if isinstance(timestamp, (int, float)) and timestamp > 0:
+                posted = (date(1970, 1, 1) + timedelta(seconds=timestamp))
+                if posted < CUTOFF or not job_is_fresh_date(posted, jobtype(row.get("name") or "", "")):
+                    continue
+            seen.add(url)
+            job = _recent_detail_job(src, url)
+            if job and job_is_fresh(job) and job.country in {"US", "CA"}:
+                jobs.append(job)
+        if not rows or offset + len(rows) >= result["count"]:
+            break
+    return jobs
+
+
+def warner_bros_jobs(src):
+    """Read the Warner Bros. brand board's embedded Phenom search results."""
+    jobs = []
+    seen = set()
+    for offset in range(0, 500, 10):
+        response = req("GET", src["URL"], params={"from": offset, "s": 1})
+        response.raise_for_status()
+        marker = '"eagerLoadRefineSearch":'
+        _, found, payload = response.text.partition(marker)
+        if not found:
+            raise ValueError("Warner Bros. board did not include its job results")
+        result, _ = json.JSONDecoder().raw_decode(payload.lstrip())
+        rows = result["data"]["jobs"]
+        for row in rows:
+            req_id = row.get("jobId")
+            sequence = row.get("jobSeqNo")
+            if not req_id or not sequence or req_id in seen or row.get("country") not in {
+                "United States of America", "United States", "Canada",
+            }:
+                continue
+            seen.add(req_id)
+            posted = pdate(row.get("postedDate"))
+            if not posted or not job_is_fresh_date(posted, jobtype(row.get("title") or "", "")):
+                continue
+            url = urljoin(src["URL"], f"/global/en/job/{sequence}")
+            job = _recent_detail_job(src, url)
+            if job and job_is_fresh(job):
+                jobs.append(job)
+        if not rows or offset + len(rows) >= result["totalHits"]:
+            break
+    return jobs
+
+
 def hallmark_ukg(src):
     """Collect Hallmark's US Corporate, Creative, and Internship boards."""
     boards = [
@@ -17097,11 +17246,19 @@ def main():
                 else fox_public(s)
                 if company_route_key == "fox"
                 else disney_public(s)
-                if company_route_key in {"disney/abc", "espn"}
+                if company_route_key in {"disney/abc", "espn"} or company_key == "the walt disney studios"
                 else bell_phenom(s)
                 if company_key == "bell media"
                 else wbd_phenom(s)
                 if company_key == "cnn"
+                else warner_bros_jobs(s)
+                if company_key == "warner bros."
+                else netflix_jobs(s)
+                if company_key == "netflix"
+                else amazon_mgm_jobs(s)
+                if company_key == "amazon mgm studios"
+                else _crawl_rendered_job_board(s, [s["URL"]])
+                if company_key == "lionsgate studios"
                 else gray_direct(s)
                 if company_key == "gray media"
                 else hallmark_ukg(s)
