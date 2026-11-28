@@ -1784,6 +1784,7 @@ def workday(src):
     if company == "pbs":
         tenant_candidates += ["vhr-pbs", "pbs"]
     tenant_candidates = list(dict.fromkeys(x for x in tenant_candidates if x))
+    search_text = "Cogeco Média" if company == "cogeco media" else ""
 
     last_error = None
     chosen = None
@@ -1799,7 +1800,7 @@ def workday(src):
                         "appliedFacets": {},
                         "limit": 20,
                         "offset": 0,
-                        "searchText": "",
+                        "searchText": search_text,
                     },
                     headers={"Content-Type": "application/json"},
                 ).json()
@@ -1815,6 +1816,8 @@ def workday(src):
         # A valid Workday landing page can still expose current listings through
         # its rendered UI when the public CXS endpoint rate-limits or rejects
         # the request payload.
+        if company == "cogeco media":
+            raise RuntimeError("Could not query the Cogeco Media Workday listing") from last_error
         if company in {"tribune", "pbs"}:
             return generic(src)
         try:
@@ -1845,7 +1848,7 @@ def workday(src):
                 "appliedFacets": {},
                 "limit": 20,
                 "offset": offset,
-                "searchText": "",
+                "searchText": search_text,
             },
             headers={"Content-Type": "application/json"},
         ).json()
@@ -1898,6 +1901,14 @@ def workday(src):
             title = clean(info.get("title") or p.get("title"))
             desc = format_description(info.get("jobDescription"))
             loc = clean(info.get("location") or p.get("locationsText"))
+            if company == "cogeco media":
+                # The shared Cogeco board also carries cable and broadband roles.
+                # Look for the media employer in the role-specific introduction.
+                introduction = strip_html(desc)[:1800]
+                if not re.search(r"\bcogeco m[ée]dia\b", introduction, re.I):
+                    continue
+                if (info.get("country") or {}).get("descriptor") != "Canada":
+                    continue
 
             # Workday often supplies only a display location, with no country
             # code. Do not let a US-based employer cause obvious international
@@ -6337,6 +6348,73 @@ def _crawl_rendered_job_board(src, starts, allow_hosts=None, max_pages=40, max_j
 
 
 
+def rippling_public_jobs(src):
+    """Read active posts and ATS creation dates from Rippling's public pages."""
+    board = src["URL"].rstrip("/")
+    response = req("GET", board)
+    response.raise_for_status()
+    soup = BeautifulSoup(response.text, "html.parser")
+    urls = set()
+    for anchor in soup.select("a[href]"):
+        url = urljoin(board, anchor["href"])
+        if url.startswith(board + "/") and re.fullmatch(r"[0-9a-f-]{36}", url.rsplit("/", 1)[-1]):
+            urls.add(url)
+    PUBLIC_BOARD_ENUMERATION[clean(src["Company"]).lower()] = len(urls)
+    jobs = []
+    for url in sorted(urls):
+        response = req("GET", url)
+        if response.status_code == 404:
+            continue
+        response.raise_for_status()
+        data = BeautifulSoup(response.text, "html.parser").find("script", id="__NEXT_DATA__")
+        if not data:
+            continue
+        post = json.loads(data.get_text())["props"]["pageProps"].get("apiData", {}).get("jobPost") or {}
+        if post.get("url") != url or post.get("unlistedFromSearch") or not post.get("activeJobApplication"):
+            continue
+        title = clean(post.get("name"))
+        posted = pdate(post.get("createdOn"))
+        employment = (post.get("employmentType") or {}).get("id") or ""
+        role_type = jobtype(title, employment)
+        location = next(iter(post.get("workLocations") or []), "")
+        if not (posted and title and location and job_is_fresh_date(posted, role_type)):
+            continue
+        description = format_description("".join((post.get("description") or {}).values()))
+        if len(strip_html(description)) < 200:
+            continue
+        jobs.append(Job(
+            post["uuid"], title, src["Company"], description, posted, role_type,
+            category(title, description, src["Industry"], src["Company"]),
+            url, board, board, "", normalize_work_arrangement(description, location, title),
+            location, "", infer_country(location),
+        ))
+    return jobs
+
+
+def las_vegas_grand_prix_jobs(src):
+    """Keep media roles from the Grand Prix's official recruiting partner."""
+    board = src["URL"].rstrip("/")
+    response = req("GET", board)
+    response.raise_for_status()
+    soup = BeautifulSoup(response.text, "html.parser")
+    urls = {
+        urljoin(board, anchor["href"])
+        for anchor in soup.select("a[href]")
+        if urljoin(board, anchor["href"]).startswith(board + "/")
+        and re.search(r"-\d+$", urlparse(anchor["href"]).path)
+    }
+    PUBLIC_BOARD_ENUMERATION[clean(src["Company"]).lower()] = len(urls)
+    jobs = []
+    for url in sorted(urls):
+        job = _recent_detail_job(src, url)
+        if job and job.country in {"US", "CA"} and re.search(
+            r"\b(?:broadcast|content|communications|design(?:er)?|marketing|media|production|public relations|video)\b",
+            job.title, re.I,
+        ) and job_is_fresh(job):
+            jobs.append(job)
+    return jobs
+
+
 def rogers_successfactors(src):
     """Read Rogers Sports & Media's public SAP SuccessFactors job board."""
     listing_url = src["URL"]
@@ -7402,6 +7480,8 @@ def company_scope_rejection_reason(job_or_dict):
     )
     company = clean(get("company", "")).lower()
     title = clean(get("title", "")).lower()
+    if company == "postmedia" and re.search(r"\b(?:merchandiser|package handler)\b", title):
+        return "Postmedia retail or physical distribution job outside media scope"
     description = strip_html(get("description", "")).lower()[:7000]
     if company in {
         "amazon mgm studios", "sony pictures entertainment", "lionsgate studios",
@@ -9010,6 +9090,9 @@ def smartrecruiters_v17(src, company_id=None):
     foreign = 0
     released_after = CUTOFF.isoformat() + "T00:00:00.000Z"
 
+    query = parse_qs(urlparse(src["URL"]).query)
+    department = next(iter(query.get("department", [])), "")
+    department_filter = {"department": department} if department else {}
     while offset < 5000:
         payload = req(
             "GET",
@@ -9019,6 +9102,7 @@ def smartrecruiters_v17(src, company_id=None):
                 "offset": str(offset),
                 "destination": "PUBLIC",
                 "releasedAfter": released_after,
+                **department_filter,
             },
         ).json()
         rows = payload.get("content", []) if isinstance(payload, dict) else []
@@ -17318,6 +17402,10 @@ def main():
                 if _ats_family(s) == "jazzhr"
                 else workable(s)
                 if _ats_family(s) == "workable"
+                else rippling_public_jobs(s)
+                if company_key == "daily journal"
+                else las_vegas_grand_prix_jobs(s)
+                if company_key == "formula 1 las vegas grand prix"
                 else ats_html(s)
                 if _ats_family(s)
                 else amazon_music_jobs(s)
