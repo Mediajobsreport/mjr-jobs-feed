@@ -165,3 +165,9 @@ M+C Saatchi Group,Company Career Site,https://careers.mcsaatchi.com/jobs,ok,6,
 TSMG,Lever,https://jobs.lever.co/tsmg,zero_or_no_fresh_voiceover_jobs,0,voiceover_matches=0; stale_matches=0; rows_checked=100
 Filmless,SmartRecruiters,https://jobs.smartrecruiters.com/Filmless,zero_or_no_fresh_voiceover_jobs,0,voiceover_matches=0; stale_matches=1; rows_checked=4
 CrowdGen/Appen,Lever,https://jobs.lever.co/appen,no_qualifying_voiceover_titles,0,genuine_voiceover_titles=0; rows_checked=0; speech testing and validation excluded
+Amazon MGM Studios,Company Career Site,https://www.amazon.jobs/content/en/teams/amazon-entertainment/amazon-mgm-studios,ok,2,
+Sony Pictures Entertainment,Workday,https://spe.wd1.myworkdayjobs.com/SonyPicturesEntertainment,ok,10,non_media_scope_rejected=1
+Lionsgate Studios,SAP SuccessFactors,https://jobs.lionsgate.com/search/,ok,5,
+Netflix,Company Career Site,https://explore.jobs.netflix.net/careers,ok,22,non_media_scope_rejected=1
+Warner Bros.,Company Career Site,https://careers.wbd.com/global/en/warner-bros-jobs/,ok,1,non_media_scope_rejected=5
+The Walt Disney Studios,Company Career Site,https://www.disneycareers.com/en/business/custom_fields.industrycustomfield/the%2520walt%2520disney%2520studios/391/5,ok,5,non_media_scope_rejected=1; feed_filter_rejected=Staff Machine Learning Engineer:not_fresh ; Staff Software Engineer:not_fresh
