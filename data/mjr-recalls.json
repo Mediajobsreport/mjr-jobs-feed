@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-28T16:59:30.343Z",
+  "generated": "2026-11-29T02:57:51.389Z",
   "version": "2.4",
   "newestDate": "2026-11-27",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1127
+      "count": 1110
     },
     "CPSC": {
       "ok": true,
@@ -903,6 +903,22 @@
       "score": 71
     },
     {
+      "id": "FDA-2026-11-27-abdallah-candies-plain-chocolate-fudge-abdallah-candies",
+      "source": "FDA",
+      "category": "food",
+      "title": "Abdallah Candies Plain Chocolate Fudge Recalled",
+      "reason": "Undeclared walnut allergen",
+      "brand": "Abdallah Candies",
+      "company": "Abdallah Candies",
+      "product": "Plain Chocolate Fudge",
+      "date": "2026-11-27",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
+      "score": 70
+    },
+    {
       "id": "FDA-2026-11-27-laub-s-feeding-cubing-grade-a-mini-hay-cubes-laub-s-feeding-cubing",
       "source": "FDA",
       "category": "consumer",
@@ -935,22 +951,6 @@
       "score": 70
     },
     {
-      "id": "FDA-2026-11-27-abdallah-candies-plain-chocolate-fudge-abdallah-candies",
-      "source": "FDA",
-      "category": "food",
-      "title": "Abdallah Candies Plain Chocolate Fudge Recalled",
-      "reason": "Undeclared walnut allergen",
-      "brand": "Abdallah Candies",
-      "company": "Abdallah Candies",
-      "product": "Plain Chocolate Fudge",
-      "date": "2026-11-27",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
-      "score": 70
-    },
-    {
       "id": "CPSC-11069-xentrawave-recalls-adult-portable-bed-rails-due-to-risk-of-serious-inj",
       "source": "CPSC",
       "category": "consumer",
@@ -968,22 +968,6 @@
       "score": 70
     },
     {
-      "id": "FDA-2026-11-24-par-pharmaceutical-and-endo-usa-injectable-drug-products-par-health",
-      "source": "FDA",
-      "category": "health",
-      "title": "Par Pharmaceutical and Endo USA Injectable Drug Products Recalled",
-      "reason": "Due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum.",
-      "brand": "Par Pharmaceutical and Endo USA",
-      "company": "Par Health",
-      "product": "Injectable Drug Products",
-      "date": "2026-11-24",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-certain-lots-six-injectable-drug-products-due-presence",
-      "score": 68
-    },
-    {
       "id": "FDA-2026-11-24-gsms-ibuprofen-800-mg-tablets-golden-state-medical-supply-inc",
       "source": "FDA",
       "category": "health",
@@ -997,6 +981,22 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
+      "score": 68
+    },
+    {
+      "id": "FDA-2026-11-24-par-pharmaceutical-and-endo-usa-injectable-drug-products-par-health",
+      "source": "FDA",
+      "category": "health",
+      "title": "Par Pharmaceutical and Endo USA Injectable Drug Products Recalled",
+      "reason": "Due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum.",
+      "brand": "Par Pharmaceutical and Endo USA",
+      "company": "Par Health",
+      "product": "Injectable Drug Products",
+      "date": "2026-11-24",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-certain-lots-six-injectable-drug-products-due-presence",
       "score": 68
     },
     {
@@ -1166,22 +1166,6 @@
       "score": 63
     },
     {
-      "id": "FDA-2026-11-20-crystalyx-crystalyx-he-20-ridley-block-operations",
-      "source": "FDA",
-      "category": "consumer",
-      "title": "Crystalyx Crystalyx HE-20% Recalled",
-      "reason": "Levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death.",
-      "brand": "Crystalyx",
-      "company": "Ridley Block Operations",
-      "product": "Crystalyx HE-20%",
-      "date": "2026-11-20",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ridley-block-operations-recalls-batch-crystalyxrhe-20-beef-cattle-and-bison-due-excess-levels-non",
-      "score": 58
-    },
-    {
       "id": "FDA-2026-11-20-sanniu-sanniu-evergreen-biscuits-and-sanniu-salt-and-pepper-soda-biscu",
       "source": "FDA",
       "category": "food",
@@ -1195,6 +1179,22 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
+      "score": 58
+    },
+    {
+      "id": "FDA-2026-11-20-crystalyx-crystalyx-he-20-ridley-block-operations",
+      "source": "FDA",
+      "category": "consumer",
+      "title": "Crystalyx Crystalyx HE-20% Recalled",
+      "reason": "Levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death.",
+      "brand": "Crystalyx",
+      "company": "Ridley Block Operations",
+      "product": "Crystalyx HE-20%",
+      "date": "2026-11-20",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ridley-block-operations-recalls-batch-crystalyxrhe-20-beef-cattle-and-bison-due-excess-levels-non",
       "score": 58
     },
     {
@@ -1567,22 +1567,6 @@
       "score": 50
     },
     {
-      "id": "FDA-2026-11-20-greenwich-rx-compounded-sterile-products-greenwich",
-      "source": "FDA",
-      "category": "health",
-      "title": "Greenwich Rx Compounded sterile products Recalled",
-      "reason": "Potential lack of sterility assurance",
-      "brand": "Greenwich Rx",
-      "company": "Greenwich",
-      "product": "Compounded sterile products",
-      "date": "2026-11-20",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/greenwich-rx-issues-voluntary-nationwide-recall-compounded-glutathione-due-elevated-endotoxin-levels",
-      "score": 48
-    },
-    {
       "id": "FDA-2026-11-20-breckenridge-propranolol-hydrochloride-extended-release-capsules-usp-6",
       "source": "FDA",
       "category": "health",
@@ -1596,6 +1580,22 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 48
+    },
+    {
+      "id": "FDA-2026-11-20-greenwich-rx-compounded-sterile-products-greenwich",
+      "source": "FDA",
+      "category": "health",
+      "title": "Greenwich Rx Compounded sterile products Recalled",
+      "reason": "Potential lack of sterility assurance",
+      "brand": "Greenwich Rx",
+      "company": "Greenwich",
+      "product": "Compounded sterile products",
+      "date": "2026-11-20",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/greenwich-rx-issues-voluntary-nationwide-recall-compounded-glutathione-due-elevated-endotoxin-levels",
       "score": 48
     },
     {
@@ -1946,7 +1946,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "http://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-containing-biscuits",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-containing-biscuits",
       "score": 36
     },
     {
