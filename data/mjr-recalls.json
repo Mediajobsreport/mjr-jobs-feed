@@ -1,16 +1,16 @@
 {
-  "generated": "2026-11-29T13:32:15.033Z",
+  "generated": "2026-11-29T22:45:03.109Z",
   "version": "2.4",
   "newestDate": "2026-11-27",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1127
+      "count": 1110
     },
     "CPSC": {
       "ok": true,
-      "count": 9062
+      "count": 10098
     },
     "USDA": {
       "ok": true,
@@ -1117,22 +1117,6 @@
       "score": 63
     },
     {
-      "id": "FDA-2026-11-23-no-brand-dried-croaker-fish-prime-food-processing-llc",
-      "source": "FDA",
-      "category": "food",
-      "title": "No Brand Dried Croaker Fish Recalled",
-      "reason": "Potential contamination with Clostridium Botulinum",
-      "brand": "No Brand",
-      "company": "Prime Food Processing LLC",
-      "product": "Dried Croaker Fish",
-      "date": "2026-11-23",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-croaker-fish",
-      "score": 60
-    },
-    {
       "id": "FDA-2026-11-23-no-brand-dried-herring-fish-prime-food-processing-llc",
       "source": "FDA",
       "category": "food",
@@ -1149,6 +1133,22 @@
       "score": 60
     },
     {
+      "id": "FDA-2026-11-23-no-brand-dried-croaker-fish-prime-food-processing-llc",
+      "source": "FDA",
+      "category": "food",
+      "title": "No Brand Dried Croaker Fish Recalled",
+      "reason": "Potential contamination with Clostridium Botulinum",
+      "brand": "No Brand",
+      "company": "Prime Food Processing LLC",
+      "product": "Dried Croaker Fish",
+      "date": "2026-11-23",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-croaker-fish",
+      "score": 60
+    },
+    {
       "id": "FDA-2026-11-20-sanniu-sanniu-evergreen-biscuits-and-sanniu-salt-and-pepper-soda-biscu",
       "source": "FDA",
       "category": "food",
@@ -1161,7 +1161,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 58
     },
     {
@@ -1546,7 +1546,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/breckenridge-pharmaceutical-inc-issues-voluntary-nationwide-consumer-level-recall-one-lot",
       "score": 48
     },
     {
