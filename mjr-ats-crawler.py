@@ -35,6 +35,11 @@ def feed_cutoff(jobtype_value):
     return TODAY - timedelta(days=retention_days(jobtype_value))
 
 def job_is_fresh(j):
+    # Greenhouse lists only currently open roles. Keep Sony Music listings while
+    # they remain on its live board, even when the original posting date is older
+    # than MJR's normal feed window.
+    if clean(j.company).casefold() == "sony music entertainment":
+        return bool(j.date)
     return bool(j.date and (TODAY - j.date).days < retention_days(j.jobtype))
 
 SOURCES_FILE = Path(os.getenv("MJR_SOURCES", "mjr-ats-sources.csv"))
@@ -292,6 +297,10 @@ class Job:
 
     @property
     def expiration(self):
+        # Refresh Sony's live-board roles daily and let removed roles expire
+        # after 15 days without another source update.
+        if clean(self.company).casefold() == "sony music entertainment":
+            return 15
         life = retention_days(self.jobtype)
         days = max(1, life - (TODAY - self.date).days)
 
@@ -1861,17 +1870,32 @@ def workday(src):
     payload = first_payload
 
     while True:
-        d = payload if offset == 0 else req(
-            "POST",
-            ep,
-            json={
-                "appliedFacets": {},
-                "limit": 20,
-                "offset": offset,
-                "searchText": search_text,
-            },
-            headers=headers,
-        ).json()
+        if offset == 0:
+            d = payload
+        else:
+            try:
+                d = req(
+                    "POST",
+                    ep,
+                    json={
+                        "appliedFacets": {},
+                        "limit": 20,
+                        "offset": offset,
+                        "searchText": search_text,
+                    },
+                    headers=headers,
+                ).json()
+            except Exception as page_error:
+                if "429" not in str(page_error):
+                    raise
+                print(
+                    f"Workday pagination rate-limited for {company}; "
+                    "using rendered-board recovery"
+                )
+                recovered = workday_rendered(src)
+                combined = {j.id: j for j in out}
+                combined.update({j.id: j for j in recovered})
+                return list(combined.values())
 
         posts = d.get("jobPostings") or []
         if not posts:
@@ -2044,7 +2068,12 @@ def greenhouse(src):
 
     for p in rows:
         pd = pdate(p.get("created_at")) or pdate(p.get("updated_at"))
-        if not pd or pd < CUTOFF:
+        if not pd:
+            continue
+        if (
+            pd < CUTOFF
+            and clean(src["Company"]).casefold() != "sony music entertainment"
+        ):
             continue
 
         title = clean(p.get("title"))
