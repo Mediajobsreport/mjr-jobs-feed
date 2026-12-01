@@ -54,6 +54,7 @@ LIVE_JOB_BOARD_COMPANIES = {
     "onerpm",
     "reservoir media",
     "salem media group",
+    "saga communications",
     "sesac",
     "sony music entertainment",
     "siriusxm",
@@ -2130,7 +2131,7 @@ def greenhouse(src):
             continue
         if (
             pd < CUTOFF
-            and clean(src["Company"]).casefold() != "sony music entertainment"
+            and clean(src["Company"]).casefold() not in LIVE_JOB_BOARD_COMPANIES
         ):
             continue
 
