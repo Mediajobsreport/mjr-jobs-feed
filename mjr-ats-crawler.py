@@ -38,7 +38,7 @@ def job_is_fresh(j):
     # Greenhouse lists only currently open roles. Keep Sony Music listings while
     # they remain on its live board, even when the original posting date is older
     # than MJR's normal feed window.
-    if clean(j.company).casefold() == "sony music entertainment":
+    if clean(j.company).casefold() in {"sony music entertainment", "onerpm"}:
         return bool(j.date)
     return bool(j.date and (TODAY - j.date).days < retention_days(j.jobtype))
 
@@ -299,7 +299,7 @@ class Job:
     def expiration(self):
         # Refresh Sony's live-board roles daily and let removed roles expire
         # after 15 days without another source update.
-        if clean(self.company).casefold() == "sony music entertainment":
+        if clean(self.company).casefold() in {"sony music entertainment", "onerpm"}:
             return 15
         life = retention_days(self.jobtype)
         days = max(1, life - (TODAY - self.date).days)
@@ -6422,7 +6422,15 @@ def rippling_public_jobs(src):
         employment = (post.get("employmentType") or {}).get("id") or ""
         role_type = jobtype(title, employment)
         location = next(iter(post.get("workLocations") or []), "")
-        if not (posted and title and location and job_is_fresh_date(posted, role_type)):
+        if not (
+            posted
+            and title
+            and location
+            and (
+                clean(src["Company"]).casefold() == "onerpm"
+                or job_is_fresh_date(posted, role_type)
+            )
+        ):
             continue
         description = format_description("".join((post.get("description") or {}).values()))
         if len(strip_html(description)) < 200:
