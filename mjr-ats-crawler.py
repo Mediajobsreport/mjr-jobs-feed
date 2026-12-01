@@ -28,6 +28,26 @@ CUTOFF = TODAY - timedelta(days=WINDOW_DAYS)
 REGULAR_LIFE_DAYS = 14
 INTERNSHIP_LIFE_DAYS = 30
 
+# These portals enumerate currently open postings. Refresh their jobs while the
+# employer continues to list them, then let removed jobs expire after 15 days.
+LIVE_JOB_BOARD_COMPANIES = {
+    "audacy",
+    "ascap",
+    "cogeco media",
+    "cook media global",
+    "cumulus media",
+    "dick broadcasting company",
+    "lotus",
+    "meruelo media",
+    "nrg media",
+    "norsan media",
+    "onerpm",
+    "reservoir media",
+    "sony music entertainment",
+    "soundexchange",
+    "spanish broadcasting system",
+}
+
 def retention_days(jobtype_value):
     return INTERNSHIP_LIFE_DAYS if jobtype_value == "Internship" else REGULAR_LIFE_DAYS
 
@@ -35,6 +55,8 @@ def feed_cutoff(jobtype_value):
     return TODAY - timedelta(days=retention_days(jobtype_value))
 
 def job_is_fresh(j):
+    if clean(j.company).casefold() in LIVE_JOB_BOARD_COMPANIES:
+        return bool(j.date and j.date <= TODAY)
     return bool(j.date and (TODAY - j.date).days < retention_days(j.jobtype))
 
 SOURCES_FILE = Path(os.getenv("MJR_SOURCES", "mjr-ats-sources.csv"))
@@ -292,8 +314,11 @@ class Job:
 
     @property
     def expiration(self):
-        life = retention_days(self.jobtype)
-        days = max(1, life - (TODAY - self.date).days)
+        if clean(self.company).casefold() in LIVE_JOB_BOARD_COMPANIES:
+            days = 15
+        else:
+            life = retention_days(self.jobtype)
+            days = max(1, life - (TODAY - self.date).days)
 
         if self.employer_deadline:
             d = (self.employer_deadline - TODAY).days
@@ -1793,6 +1818,7 @@ def workday(src):
     # source-specific known tenant aliases before declaring the source invalid.
     tenant_candidates = [tenant] if tenant and tenant != "myworkdaycenter" else []
     company = clean(src.get("Company", "")).lower()
+    live_board = company in LIVE_JOB_BOARD_COMPANIES
     if company == "tribune":
         tenant_candidates += ["tribpub", "tpco", "tribunepublishing"]
     if company == "pbs":
@@ -1861,17 +1887,32 @@ def workday(src):
     payload = first_payload
 
     while True:
-        d = payload if offset == 0 else req(
-            "POST",
-            ep,
-            json={
-                "appliedFacets": {},
-                "limit": 20,
-                "offset": offset,
-                "searchText": search_text,
-            },
-            headers=headers,
-        ).json()
+        if offset == 0:
+            d = payload
+        else:
+            try:
+                d = req(
+                    "POST",
+                    ep,
+                    json={
+                        "appliedFacets": {},
+                        "limit": 20,
+                        "offset": offset,
+                        "searchText": search_text,
+                    },
+                    headers=headers,
+                ).json()
+            except Exception as page_error:
+                if "429" not in str(page_error):
+                    raise
+                print(
+                    f"Workday pagination rate-limited for {company}; "
+                    "using rendered-board recovery"
+                )
+                recovered = workday_rendered(src)
+                combined = {j.id: j for j in out}
+                combined.update({j.id: j for j in recovered})
+                return list(combined.values())
 
         posts = d.get("jobPostings") or []
         if not posts:
@@ -1886,7 +1927,7 @@ def workday(src):
             # postings before the per-job detail request; large tenants can
             # otherwise exhaust the domain request cap on jobs MJR cannot use.
             list_pd = pdate(p.get("postedOn"))
-            if list_pd and (
+            if list_pd and not live_board and (
                 list_pd < CUTOFF
                 or (TODAY - list_pd).days >= INTERNSHIP_LIFE_DAYS
             ):
@@ -1915,7 +1956,7 @@ def workday(src):
                 continue
 
             pd = pdate(info.get("postedOn")) or list_pd
-            if not pd or pd < CUTOFF:
+            if not pd or (pd < CUTOFF and not live_board):
                 continue
 
             title = clean(info.get("title") or p.get("title"))
@@ -2044,7 +2085,12 @@ def greenhouse(src):
 
     for p in rows:
         pd = pdate(p.get("created_at")) or pdate(p.get("updated_at"))
-        if not pd or pd < CUTOFF:
+        if not pd:
+            continue
+        if (
+            pd < CUTOFF
+            and clean(src["Company"]).casefold() != "sony music entertainment"
+        ):
             continue
 
         title = clean(p.get("title"))
@@ -2690,7 +2736,7 @@ def _paylocity_board_jobs(src, start_url=None):
                 country = clean(location.get("Country")).upper()
                 if (
                     not identifier.isdigit() or not title or not posted
-                    or not job_is_fresh_date(posted, jobtype(title))
+                    or not job_is_fresh_date(posted, jobtype(title), src["Company"])
                     or country not in {"US", "USA", "CA", "CAN", "CANADA"}
                 ):
                     continue
@@ -3169,7 +3215,7 @@ def dayforce_public_search(src):
             desc = format_description(row.get("jobDescription"))
             posted = pdate(row.get("postingStartTimestampUTC"))
             role_type = jobtype(title, strip_html(desc))
-            if not title or not posted or not job_is_fresh_date(posted, role_type) or len(strip_html(desc)) < 200:
+            if not title or not posted or not job_is_fresh_date(posted, role_type, src["Company"]) or len(strip_html(desc)) < 200:
                 continue
             expires = row.get("postingExpiryTimestampUTC")
             if expires and dtparser.parse(expires) <= datetime.now(ZoneInfo("UTC")):
@@ -6393,7 +6439,15 @@ def rippling_public_jobs(src):
         employment = (post.get("employmentType") or {}).get("id") or ""
         role_type = jobtype(title, employment)
         location = next(iter(post.get("workLocations") or []), "")
-        if not (posted and title and location and job_is_fresh_date(posted, role_type)):
+        if not (
+            posted
+            and title
+            and location
+            and (
+                clean(src["Company"]).casefold() == "onerpm"
+                or job_is_fresh_date(posted, role_type, src["Company"])
+            )
+        ):
             continue
         description = format_description("".join((post.get("description") or {}).values()))
         if len(strip_html(description)) < 200:
@@ -8264,7 +8318,7 @@ def _ukg_embedded_job(src, url, payload):
     role_type = jobtype(title, employment)
     if (
         not posted or posted < CUTOFF or not title
-        or not job_is_fresh_date(posted, role_type)
+        or not job_is_fresh_date(posted, role_type, src["Company"])
         or len(strip_html(desc)) < 200
     ):
         return None
@@ -8297,8 +8351,10 @@ def _ukg_embedded_job(src, url, payload):
     )
 
 
-def job_is_fresh_date(posted, role_type):
-    return 0 <= (TODAY - posted).days < retention_days(role_type)
+def job_is_fresh_date(posted, role_type, company=""):
+    if clean(company).casefold() in LIVE_JOB_BOARD_COMPANIES:
+        return bool(posted and posted <= TODAY)
+    return bool(posted and 0 <= (TODAY - posted).days < retention_days(role_type))
 
 
 def gray_direct(src):
@@ -8327,7 +8383,7 @@ def gray_direct(src):
             continue
         posted = pdate(row.get("external_posted_date"))
         role_type = jobtype(clean(row.get("title")))
-        if not posted or not job_is_fresh_date(posted, role_type):
+        if not posted or not job_is_fresh_date(posted, role_type, src["Company"]):
             continue
         published_here = any(
             item.get("is_published_external") is True
@@ -17103,7 +17159,7 @@ def amazon_mgm_jobs(src):
             path = row.get("job_path") or ""
             description = format_description(row.get("description"))
             role_type = jobtype(title, "Internship" if row.get("is_intern") else row.get("job_schedule_type") or "")
-            if not posted or not job_is_fresh_date(posted, role_type):
+            if not posted or not job_is_fresh_date(posted, role_type, src["Company"]):
                 continue
             if not path.startswith("/en/jobs/") or len(strip_html(description)) < 200:
                 continue
@@ -17143,7 +17199,7 @@ def netflix_jobs(src):
             timestamp = row.get("t_create")
             if isinstance(timestamp, (int, float)) and timestamp > 0:
                 posted = (date(1970, 1, 1) + timedelta(seconds=timestamp))
-                if posted < CUTOFF or not job_is_fresh_date(posted, jobtype(row.get("name") or "", "")):
+                if posted < CUTOFF or not job_is_fresh_date(posted, jobtype(row.get("name") or "", ""), src["Company"]):
                     continue
             seen.add(url)
             job = _recent_detail_job(src, url)
@@ -17176,7 +17232,7 @@ def warner_bros_jobs(src):
                 continue
             seen.add(req_id)
             posted = pdate(row.get("postedDate"))
-            if not posted or not job_is_fresh_date(posted, jobtype(row.get("title") or "", "")):
+            if not posted or not job_is_fresh_date(posted, jobtype(row.get("title") or "", ""), src["Company"]):
                 continue
             url = urljoin(src["URL"], f"/global/en/job/{sequence}")
             job = _recent_detail_job(src, url)
