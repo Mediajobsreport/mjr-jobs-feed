@@ -32,6 +32,7 @@ INTERNSHIP_LIFE_DAYS = 30
 # employer continues to list them, then let removed jobs expire after 15 days.
 LIVE_JOB_BOARD_COMPANIES = {
     "adams radio group",
+    "american public media group",
     "audacy",
     "ascap",
     "beasley media group",
@@ -40,6 +41,7 @@ LIVE_JOB_BOARD_COMPANIES = {
     "cogeco media",
     "concord",
     "cook media global",
+    "curtis media",
     "cumulus media",
     "dick broadcasting company",
     "distrokid",
@@ -2519,7 +2521,7 @@ def adp(src):
 
             pd = pdate(p.get("postDate") or p.get("postingDate") or p.get("datePosted") or _first_deep(p, {"postDate", "postingDate", "datePosted"}, ""))
             # Fetching old details is unnecessary and materially slows the feed.
-            if pd and pd < CUTOFF:
+            if pd and pd < CUTOFF and clean(src.get("Company", "")).casefold() not in LIVE_JOB_BOARD_COMPANIES:
                 continue
 
             try:
@@ -2528,7 +2530,7 @@ def adp(src):
                 detail = p
 
             pd = pd or pdate(_first_deep(detail, {"postDate", "postingDate", "datePosted", "postedDate"}, ""))
-            if not pd or pd < CUTOFF:
+            if not pd or (pd < CUTOFF and clean(src.get("Company", "")).casefold() not in LIVE_JOB_BOARD_COMPANIES):
                 continue
 
             title = clean(str(
@@ -4051,7 +4053,7 @@ def _ukg_detail(src, url, raw):
 
     soup = BeautifulSoup(raw, "html.parser")
     pd = _ukg_posted_date(raw, soup)
-    if not pd or pd < CUTOFF:
+    if not pd or (pd < CUTOFF and clean(src.get("Company", "")).casefold() not in LIVE_JOB_BOARD_COMPANIES):
         return None
 
     # UKG detail pages put the actual title in H1.
@@ -8342,7 +8344,7 @@ def _ukg_embedded_job(src, url, payload):
     )
     role_type = jobtype(title, employment)
     if (
-        not posted or posted < CUTOFF or not title
+        not posted or (posted < CUTOFF and clean(src.get("Company", "")).casefold() not in LIVE_JOB_BOARD_COMPANIES) or not title
         or not job_is_fresh_date(posted, role_type, src["Company"])
         or len(strip_html(desc)) < 200
     ):
