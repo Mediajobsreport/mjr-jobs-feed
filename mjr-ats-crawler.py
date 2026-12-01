@@ -37,6 +37,7 @@ LIVE_JOB_BOARD_COMPANIES = {
     "ascap",
     "beasley media group",
     "believe",
+    "bmg",
     "bmi",
     "cogeco media",
     "concord",
@@ -5593,6 +5594,46 @@ def federated_media(src):
         except Exception:
             continue
 
+    return out
+
+
+
+def bmg_careers(src):
+    """Collect only the openings BMG currently links from its careers page."""
+    start = clean(src.get("URL", ""))
+    if not start:
+        return []
+    try:
+        response = req("GET", start)
+    except Exception as exc:
+        print(f"BMG careers listing failed: {type(exc).__name__}: {exc}")
+        return []
+
+    soup = BeautifulSoup(response.text, "html.parser")
+    detail_urls = set()
+    for anchor in soup.find_all("a", href=True):
+        url = urljoin(start, anchor["href"]).split("#", 1)[0]
+        parsed = urlparse(url)
+        if (
+            parsed.netloc.lower().removeprefix("www.") == "careers-concord.icims.com"
+            and re.search(r"/jobs/\d+/", parsed.path, re.I)
+        ):
+            detail_urls.add(url)
+
+    out = []
+    for url in sorted(detail_urls):
+        try:
+            detail = req("GET", url)
+            job = _job_from_detail(src, str(getattr(detail, "url", "") or url), detail.text)
+            if not job:
+                continue
+            job.company_website = start
+            out.append(job)
+        except Exception:
+            continue
+
+    PUBLIC_BOARD_ENUMERATION[clean(src["Company"]).lower()] = len(detail_urls)
+    print(f"BMG official careers links: enumerated={len(detail_urls)} collected={len(out)}")
     return out
 
 
@@ -17424,6 +17465,8 @@ def main():
                 if company_key == "renda media"
                 else ashby(s)
                 if "ashby" in a or "ashbyhq.com" in s.get("URL", "").lower()
+                else bmg_careers(s)
+                if company_key == "bmg"
                 else adams_radio_group(s)
                 if company_key == "adams radio group"
                 # Let Audacy use its configured ATS (now Workday); keep the
