@@ -17318,8 +17318,8 @@ def main():
                 if "ashby" in a or "ashbyhq.com" in s.get("URL", "").lower()
                 else adams_radio_group(s)
                 if company_key == "adams radio group"
-                else []
-                if company_key == "audacy"
+                # Let Audacy use its configured ATS (now Workday); keep the
+                # legacy iCIMS enumerator as a fallback only for iCIMS sources.
                 else nrg_paylocity(s)
                 if company_key == "nrg media"
                 else paylocity_v18(s)
@@ -17450,7 +17450,7 @@ def main():
 
             # v40: Audacy uses direct iCIMS enumeration with strict
             # ID/title/apply-link validation. Do not use the old wrapper path.
-            if not got and company_key == "audacy":
+            if not got and company_key == "audacy" and "icims" in a:
                 got, icims_enumerated = collect_audacy_v40(s)
 
             # v37: Generic modern-iCIMS recovery. Only runs when the normal
