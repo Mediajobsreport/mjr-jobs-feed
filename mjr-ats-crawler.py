@@ -1444,6 +1444,7 @@ def workday_rendered(src, max_pages=20):
         max_pages = min(max_pages, 2)
 
     company = clean(src.get("Company", ""))
+    live_board = company.casefold() in LIVE_JOB_BOARD_COMPANIES
     listing_url = clean(src.get("URL", ""))
     out = []
     seen = set()
@@ -1515,7 +1516,10 @@ def workday_rendered(src, max_pages=20):
                     re.I,
                 )
                 posted = pdate(date_match.group(1)) if date_match else None
-                active_cutoff = feed_cutoff(jobtype(entry.get("title", "")))
+                active_cutoff = (
+                    date.min if live_board
+                    else feed_cutoff(jobtype(entry.get("title", "")))
+                )
                 if not posted or posted < active_cutoff:
                     continue
                 parsed_entries.append((entry, posted, clean(entry.get("location") or "")))
@@ -1535,8 +1539,9 @@ def workday_rendered(src, max_pages=20):
                     r"posted\s+(today|yesterday|\d+\+?\s+days?\s+ago)",
                     clean(item.get("context") or ""),
                     re.I,
-                ).group(1)) or date.min) < feed_cutoff(
-                    jobtype(item.get("title", ""))
+                ).group(1)) or date.min) < (
+                    date.min if live_board
+                    else feed_cutoff(jobtype(item.get("title", "")))
                 )
                 for item in entries
             ):
@@ -1587,7 +1592,7 @@ def workday_rendered(src, max_pages=20):
                     if (
                         title
                         and detail_date
-                        and detail_date >= CUTOFF
+                        and (live_board or detail_date >= CUTOFF)
                         and len(description_text) >= 200
                     ):
                         foreign = re.search(
@@ -1929,6 +1934,11 @@ def workday(src):
 
         posts = d.get("jobPostings") or []
         if not posts:
+            if offset == 0 and company == "audacy":
+                print("Audacy Workday API returned an empty page; trying the rendered board")
+                rendered = workday_rendered(src)
+                if rendered:
+                    return rendered
             break
 
         for p in posts:
