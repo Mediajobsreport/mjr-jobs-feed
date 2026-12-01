@@ -1886,6 +1886,20 @@ def workday(src):
         # the request payload.
         if company in {"tribune", "pbs"}:
             return generic(src)
+        if company in {"iheartmedia", "sony pictures entertainment"}:
+            # These tenants intermittently return HTTP 429 before the first CXS
+            # page. Parse their public landing pages before starting Chromium;
+            # the generic parser often finds the same current job cards and
+            # avoids turning transient API throttling into a source error.
+            try:
+                direct = generic(src)
+                if direct:
+                    return direct
+            except Exception as direct_error:
+                print(
+                    f"Workday direct-page fallback failed for {company}: "
+                    f"{type(direct_error).__name__}: {direct_error}"
+                )
         try:
             rendered = workday_rendered(src)
             if rendered:
