@@ -17037,14 +17037,23 @@ def amazon_music_jobs(src):
                     if target.count() == 0:
                         break
                     target.click(timeout=15000)
-                    page.wait_for_function(
-                        """(oldHref) => {
-                            const first = document.querySelector('a[href^="/jobs/"]');
-                            return first && first.getAttribute("href") !== oldHref;
-                        }""",
-                        arg=old_first,
-                        timeout=30000,
-                    )
+                    try:
+                        page.wait_for_function(
+                            """(oldHref) => {
+                                const first = document.querySelector('a[href^="/jobs/"]');
+                                return first && first.getAttribute("href") !== oldHref;
+                            }""",
+                            arg=old_first,
+                            timeout=30000,
+                        )
+                    except Exception as page_error:
+                        current_first = page.locator('a[href^="/jobs/"]').first.get_attribute("href")
+                        if current_first == old_first:
+                            print(
+                                "Amazon Music pagination did not advance; "
+                                f"keeping {len(cards_by_id)} listings already collected: {page_error}"
+                            )
+                            break
 
                 cards = page.locator('div[class*="job-card-module_root"]')
                 rows = cards.evaluate_all(
