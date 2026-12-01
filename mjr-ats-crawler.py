@@ -314,9 +314,10 @@ class Job:
     @property
     def expiration(self):
         if clean(self.company).casefold() in LIVE_JOB_BOARD_COMPANIES:
-            return 15
-        life = retention_days(self.jobtype)
-        days = max(1, life - (TODAY - self.date).days)
+            days = 15
+        else:
+            life = retention_days(self.jobtype)
+            days = max(1, life - (TODAY - self.date).days)
 
         if self.employer_deadline:
             d = (self.employer_deadline - TODAY).days
