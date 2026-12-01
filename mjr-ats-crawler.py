@@ -28,6 +28,25 @@ CUTOFF = TODAY - timedelta(days=WINDOW_DAYS)
 REGULAR_LIFE_DAYS = 14
 INTERNSHIP_LIFE_DAYS = 30
 
+# These portals enumerate currently open postings. Refresh their jobs while the
+# employer continues to list them, then let removed jobs expire after 15 days.
+LIVE_JOB_BOARD_COMPANIES = {
+    "ascap",
+    "cogeco media",
+    "cook media global",
+    "cumulus media",
+    "dick broadcasting company",
+    "lotus",
+    "meruelo media",
+    "nrg media",
+    "norsan media",
+    "onerpm",
+    "reservoir media",
+    "sony music entertainment",
+    "soundexchange",
+    "spanish broadcasting system",
+}
+
 def retention_days(jobtype_value):
     return INTERNSHIP_LIFE_DAYS if jobtype_value == "Internship" else REGULAR_LIFE_DAYS
 
@@ -35,11 +54,8 @@ def feed_cutoff(jobtype_value):
     return TODAY - timedelta(days=retention_days(jobtype_value))
 
 def job_is_fresh(j):
-    # Greenhouse lists only currently open roles. Keep Sony Music listings while
-    # they remain on its live board, even when the original posting date is older
-    # than MJR's normal feed window.
-    if clean(j.company).casefold() in {"sony music entertainment", "onerpm"}:
-        return bool(j.date)
+    if clean(j.company).casefold() in LIVE_JOB_BOARD_COMPANIES:
+        return bool(j.date and j.date <= TODAY)
     return bool(j.date and (TODAY - j.date).days < retention_days(j.jobtype))
 
 SOURCES_FILE = Path(os.getenv("MJR_SOURCES", "mjr-ats-sources.csv"))
@@ -297,9 +313,7 @@ class Job:
 
     @property
     def expiration(self):
-        # Refresh Sony's live-board roles daily and let removed roles expire
-        # after 15 days without another source update.
-        if clean(self.company).casefold() in {"sony music entertainment", "onerpm"}:
+        if clean(self.company).casefold() in LIVE_JOB_BOARD_COMPANIES:
             return 15
         life = retention_days(self.jobtype)
         days = max(1, life - (TODAY - self.date).days)
@@ -2719,7 +2733,7 @@ def _paylocity_board_jobs(src, start_url=None):
                 country = clean(location.get("Country")).upper()
                 if (
                     not identifier.isdigit() or not title or not posted
-                    or not job_is_fresh_date(posted, jobtype(title))
+                    or not job_is_fresh_date(posted, jobtype(title), src["Company"])
                     or country not in {"US", "USA", "CA", "CAN", "CANADA"}
                 ):
                     continue
@@ -3198,7 +3212,7 @@ def dayforce_public_search(src):
             desc = format_description(row.get("jobDescription"))
             posted = pdate(row.get("postingStartTimestampUTC"))
             role_type = jobtype(title, strip_html(desc))
-            if not title or not posted or not job_is_fresh_date(posted, role_type) or len(strip_html(desc)) < 200:
+            if not title or not posted or not job_is_fresh_date(posted, role_type, src["Company"]) or len(strip_html(desc)) < 200:
                 continue
             expires = row.get("postingExpiryTimestampUTC")
             if expires and dtparser.parse(expires) <= datetime.now(ZoneInfo("UTC")):
@@ -6428,7 +6442,7 @@ def rippling_public_jobs(src):
             and location
             and (
                 clean(src["Company"]).casefold() == "onerpm"
-                or job_is_fresh_date(posted, role_type)
+                or job_is_fresh_date(posted, role_type, src["Company"])
             )
         ):
             continue
@@ -8301,7 +8315,7 @@ def _ukg_embedded_job(src, url, payload):
     role_type = jobtype(title, employment)
     if (
         not posted or posted < CUTOFF or not title
-        or not job_is_fresh_date(posted, role_type)
+        or not job_is_fresh_date(posted, role_type, src["Company"])
         or len(strip_html(desc)) < 200
     ):
         return None
@@ -8334,8 +8348,10 @@ def _ukg_embedded_job(src, url, payload):
     )
 
 
-def job_is_fresh_date(posted, role_type):
-    return 0 <= (TODAY - posted).days < retention_days(role_type)
+def job_is_fresh_date(posted, role_type, company=""):
+    if clean(company).casefold() in LIVE_JOB_BOARD_COMPANIES:
+        return bool(posted and posted <= TODAY)
+    return bool(posted and 0 <= (TODAY - posted).days < retention_days(role_type))
 
 
 def gray_direct(src):
@@ -8364,7 +8380,7 @@ def gray_direct(src):
             continue
         posted = pdate(row.get("external_posted_date"))
         role_type = jobtype(clean(row.get("title")))
-        if not posted or not job_is_fresh_date(posted, role_type):
+        if not posted or not job_is_fresh_date(posted, role_type, src["Company"]):
             continue
         published_here = any(
             item.get("is_published_external") is True
@@ -17140,7 +17156,7 @@ def amazon_mgm_jobs(src):
             path = row.get("job_path") or ""
             description = format_description(row.get("description"))
             role_type = jobtype(title, "Internship" if row.get("is_intern") else row.get("job_schedule_type") or "")
-            if not posted or not job_is_fresh_date(posted, role_type):
+            if not posted or not job_is_fresh_date(posted, role_type, src["Company"]):
                 continue
             if not path.startswith("/en/jobs/") or len(strip_html(description)) < 200:
                 continue
@@ -17180,7 +17196,7 @@ def netflix_jobs(src):
             timestamp = row.get("t_create")
             if isinstance(timestamp, (int, float)) and timestamp > 0:
                 posted = (date(1970, 1, 1) + timedelta(seconds=timestamp))
-                if posted < CUTOFF or not job_is_fresh_date(posted, jobtype(row.get("name") or "", "")):
+                if posted < CUTOFF or not job_is_fresh_date(posted, jobtype(row.get("name") or "", ""), src["Company"]):
                     continue
             seen.add(url)
             job = _recent_detail_job(src, url)
@@ -17213,7 +17229,7 @@ def warner_bros_jobs(src):
                 continue
             seen.add(req_id)
             posted = pdate(row.get("postedDate"))
-            if not posted or not job_is_fresh_date(posted, jobtype(row.get("title") or "", "")):
+            if not posted or not job_is_fresh_date(posted, jobtype(row.get("title") or "", ""), src["Company"]):
                 continue
             url = urljoin(src["URL"], f"/global/en/job/{sequence}")
             job = _recent_detail_job(src, url)
