@@ -31,6 +31,7 @@ INTERNSHIP_LIFE_DAYS = 30
 # These portals enumerate currently open postings. Refresh their jobs while the
 # employer continues to list them, then let removed jobs expire after 15 days.
 LIVE_JOB_BOARD_COMPANIES = {
+    "audacy",
     "ascap",
     "cogeco media",
     "cook media global",
@@ -1817,6 +1818,7 @@ def workday(src):
     # source-specific known tenant aliases before declaring the source invalid.
     tenant_candidates = [tenant] if tenant and tenant != "myworkdaycenter" else []
     company = clean(src.get("Company", "")).lower()
+    live_board = company in LIVE_JOB_BOARD_COMPANIES
     if company == "tribune":
         tenant_candidates += ["tribpub", "tpco", "tribunepublishing"]
     if company == "pbs":
@@ -1925,7 +1927,7 @@ def workday(src):
             # postings before the per-job detail request; large tenants can
             # otherwise exhaust the domain request cap on jobs MJR cannot use.
             list_pd = pdate(p.get("postedOn"))
-            if list_pd and (
+            if list_pd and not live_board and (
                 list_pd < CUTOFF
                 or (TODAY - list_pd).days >= INTERNSHIP_LIFE_DAYS
             ):
@@ -1954,7 +1956,7 @@ def workday(src):
                 continue
 
             pd = pdate(info.get("postedOn")) or list_pd
-            if not pd or pd < CUTOFF:
+            if not pd or (pd < CUTOFF and not live_board):
                 continue
 
             title = clean(info.get("title") or p.get("title"))
