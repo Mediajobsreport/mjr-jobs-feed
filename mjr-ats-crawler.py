@@ -31,9 +31,11 @@ INTERNSHIP_LIFE_DAYS = 30
 # These portals enumerate currently open postings. Refresh their jobs while the
 # employer continues to list them, then let removed jobs expire after 15 days.
 LIVE_JOB_BOARD_COMPANIES = {
+    "adams radio group",
     "audacy",
     "ascap",
     "beasley media group",
+    "believe",
     "bmi",
     "cogeco media",
     "concord",
@@ -3522,7 +3524,7 @@ def _job_from_detail(src, url, html_text):
             main = soup.find("main") or soup.find("article") or soup
             desc = clean(main.get_text(" "))
 
-        if pd and pd >= CUTOFF and title and len(desc) >= 200:
+        if pd and (pd >= CUTOFF or clean(src.get("Company", "")).casefold() in LIVE_JOB_BOARD_COMPANIES) and title and len(desc) >= 200:
             return Job(
                 jid or hashlib.sha1(apply_url.encode()).hexdigest()[:16],
                 title,
@@ -3566,7 +3568,7 @@ def _job_from_detail(src, url, html_text):
                 pd = pdate(m.group(1))
                 if pd:
                     break
-    if not pd or pd < CUTOFF:
+    if not pd or (pd < CUTOFF and clean(src.get("Company", "")).casefold() not in LIVE_JOB_BOARD_COMPANIES):
         return None
 
     main = (
@@ -5640,7 +5642,7 @@ def adams_radio_group(src):
                 path_date = re.search(r"/(20\d{2})/(\d{1,2})/(\d{1,2})/", url)
                 if path_date:
                     pd = pdate("-".join(path_date.groups()))
-            if not pd or pd < CUTOFF:
+            if not pd or (pd < CUTOFF and clean(src.get("Company", "")).casefold() not in LIVE_JOB_BOARD_COMPANIES):
                 continue
 
             loc_match = re.search(r"\b([A-Z][A-Z .'-]+,\s*[A-Z]{2})\b", text[:700])
@@ -9183,6 +9185,7 @@ def smartrecruiters_v17(src, company_id=None):
     details_fetched = 0
     stale_or_invalid = 0
     foreign = 0
+    live_board = clean(src.get("Company", "")).casefold() in LIVE_JOB_BOARD_COMPANIES
     released_after = CUTOFF.isoformat() + "T00:00:00.000Z"
 
     query = parse_qs(urlparse(src["URL"]).query)
@@ -9196,7 +9199,7 @@ def smartrecruiters_v17(src, company_id=None):
                 "limit": str(limit),
                 "offset": str(offset),
                 "destination": "PUBLIC",
-                "releasedAfter": released_after,
+                **({} if live_board else {"releasedAfter": released_after}),
                 **department_filter,
             },
         ).json()
@@ -9217,7 +9220,7 @@ def smartrecruiters_v17(src, company_id=None):
             # List objects contain releasedDate and location. Reject anything
             # outside MJR's scope before spending a detail request.
             pd = pdate(summary.get("releasedDate"))
-            if not pd or pd < CUTOFF:
+            if not pd or (pd < CUTOFF and not live_board):
                 stale_or_invalid += 1
                 continue
 
@@ -9323,7 +9326,7 @@ def smartrecruiters_v17(src, company_id=None):
                 category(title, desc, src["Industry"], src["Company"]),
                 apply_url,
                 src["URL"],
-                "https://jobs.smartrecruiters.com/NBCUniversal3",
+                f"https://jobs.smartrecruiters.com/{company_id}",
                 "",
                 work,
                 city or full_location,
