@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T15:17:55.029Z",
+  "generated_at": "2026-12-02T05:55:33.503Z",
   "source": "U.S. Census Bureau Monthly Retail Trade; MJR analysis",
   "methodology": "MJR calculates each month as a share of annual not-seasonally-adjusted sales for the latest three complete years available and averages those monthly shares. Following the RAB example, a hot month averages at least 8.6% of annual category sales. Categories can appear in multiple action windows so separate strong selling periods remain visible: Sell Now (current month), Start Prospecting (about 30 days ahead), On Deck (about 60–90 days ahead), or Watch Ahead (four or more months ahead). If no category reaches the hot-month mark in a window, MJR shows the strongest available month there as a clearly labeled planning prompt.",
   "years_requested": [
@@ -7,172 +7,32 @@
     2024,
     2023
   ],
-  "current_month": "November",
+  "current_month": "December",
   "hot_month_share_threshold": 8.6,
   "group_counts": {
-    "sell_now": 6,
-    "start_prospecting": 9,
+    "sell_now": 9,
+    "start_prospecting": 1,
     "on_deck": 1,
-    "watch_ahead": 15
+    "watch_ahead": 21
   },
   "categories_analyzed": 13,
-  "seasonal_windows": 31,
+  "seasonal_windows": 32,
   "groups": {
     "sell_now": [
       {
-        "category": "Electronics & Appliance Stores",
-        "category_code": "443",
-        "signal": "sell_now",
-        "stronger_months": "November, December",
-        "strong_months": "November, December",
-        "peak_months": "November, December",
-        "target_month": "November",
-        "target_window": "November",
-        "lead_time": "Selling window is active now",
-        "target_month_avg_share": 9.56,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.56,
-        "years_used": [
-          2025,
-          2024,
-          2023
-        ],
-        "is_fallback": false,
-        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
-        "sales_angle": "Connect campaigns to upgrade cycles, product launches, home projects, major shopping periods and gift demand."
-      },
-      {
         "category": "Clothing & Accessories",
         "category_code": "448",
         "signal": "sell_now",
-        "stronger_months": "May, August, November, December",
-        "strong_months": "May, August, November, December",
-        "peak_months": "May, August, November, December",
-        "target_month": "November",
-        "target_window": "November",
-        "lead_time": "Selling window is active now",
-        "target_month_avg_share": 9.45,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.45,
-        "years_used": [
-          2025,
-          2024,
-          2023
-        ],
-        "is_fallback": false,
-        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
-        "sales_angle": "Start before key shopping periods with seasonal wardrobe, gifting, events, back-to-school and promotional urgency."
-      },
-      {
-        "category": "Nonstore Retailers",
-        "category_code": "454",
-        "signal": "sell_now",
-        "stronger_months": "November, December",
-        "strong_months": "November, December",
-        "peak_months": "November, December",
-        "target_month": "November",
-        "target_window": "November",
-        "lead_time": "Selling window is active now",
-        "target_month_avg_share": 9.44,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.44,
-        "years_used": [
-          2025,
-          2024,
-          2023
-        ],
-        "is_fallback": false,
-        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
-        "sales_angle": "Use shopping peaks, gifting, promotions, digital response, retargeting and customer-acquisition timing."
-      },
-      {
-        "category": "Sporting Goods, Hobby, Book & Music Stores",
-        "category_code": "451",
-        "signal": "sell_now",
-        "stronger_months": "August, November, December",
-        "strong_months": "August, November, December",
-        "peak_months": "August, November, December",
-        "target_month": "November",
-        "target_window": "November",
-        "lead_time": "Selling window is active now",
-        "target_month_avg_share": 9.32,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.32,
-        "years_used": [
-          2025,
-          2024,
-          2023
-        ],
-        "is_fallback": false,
-        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
-        "sales_angle": "Use sports seasons, hobbies, recreation, school calendars, gifting and major local events as timely hooks."
-      },
-      {
-        "category": "Furniture & Home Furnishings",
-        "category_code": "442",
-        "signal": "sell_now",
-        "stronger_months": "August, November, December",
-        "strong_months": "August, November, December",
-        "peak_months": "August, November, December",
-        "target_month": "November",
-        "target_window": "November",
-        "lead_time": "Selling window is active now",
-        "target_month_avg_share": 8.92,
-        "current_month": "November",
-        "current_month_rank": 1,
-        "current_month_avg_share": 8.92,
-        "years_used": [
-          2025,
-          2024,
-          2023
-        ],
-        "is_fallback": false,
-        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
-        "sales_angle": "Use home projects, financing, moving activity, seasonal refreshes and promotional events as conversation starters."
-      },
-      {
-        "category": "General Merchandise Stores",
-        "category_code": "452",
-        "signal": "sell_now",
-        "stronger_months": "November, December",
-        "strong_months": "November, December",
-        "peak_months": "November, December",
-        "target_month": "November",
-        "target_window": "November",
-        "lead_time": "Selling window is active now",
-        "target_month_avg_share": 8.86,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 8.86,
-        "years_used": [
-          2025,
-          2024,
-          2023
-        ],
-        "is_fallback": false,
-        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
-        "sales_angle": "Lead ahead of major shopping periods, seasonal resets, gift buying, school calendars and promotional events."
-      }
-    ],
-    "start_prospecting": [
-      {
-        "category": "Clothing & Accessories",
-        "category_code": "448",
-        "signal": "start_prospecting",
         "stronger_months": "May, August, November, December",
         "strong_months": "May, August, November, December",
         "peak_months": "May, August, November, December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 13.08,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.45,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 13.08,
         "years_used": [
           2025,
           2024,
@@ -185,17 +45,17 @@
       {
         "category": "Sporting Goods, Hobby, Book & Music Stores",
         "category_code": "451",
-        "signal": "start_prospecting",
+        "signal": "sell_now",
         "stronger_months": "August, November, December",
         "strong_months": "August, November, December",
         "peak_months": "August, November, December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 12.1,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.32,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 12.1,
         "years_used": [
           2025,
           2024,
@@ -208,17 +68,17 @@
       {
         "category": "Electronics & Appliance Stores",
         "category_code": "443",
-        "signal": "start_prospecting",
+        "signal": "sell_now",
         "stronger_months": "November, December",
         "strong_months": "November, December",
         "peak_months": "November, December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 11.21,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.56,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 11.21,
         "years_used": [
           2025,
           2024,
@@ -231,17 +91,17 @@
       {
         "category": "Nonstore Retailers",
         "category_code": "454",
-        "signal": "start_prospecting",
+        "signal": "sell_now",
         "stronger_months": "November, December",
         "strong_months": "November, December",
         "peak_months": "November, December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 10.67,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.44,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 10.67,
         "years_used": [
           2025,
           2024,
@@ -254,17 +114,17 @@
       {
         "category": "General Merchandise Stores",
         "category_code": "452",
-        "signal": "start_prospecting",
+        "signal": "sell_now",
         "stronger_months": "November, December",
         "strong_months": "November, December",
         "peak_months": "November, December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 10.3,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 8.86,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 10.3,
         "years_used": [
           2025,
           2024,
@@ -277,17 +137,17 @@
       {
         "category": "Health & Personal Care Stores",
         "category_code": "446",
-        "signal": "start_prospecting",
+        "signal": "sell_now",
         "stronger_months": "October, December",
         "strong_months": "October, December",
         "peak_months": "October, December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 9.52,
-        "current_month": "November",
-        "current_month_rank": 5,
-        "current_month_avg_share": 8.37,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 9.52,
         "years_used": [
           2025,
           2024,
@@ -300,17 +160,17 @@
       {
         "category": "Food & Beverage Stores",
         "category_code": "445",
-        "signal": "start_prospecting",
+        "signal": "sell_now",
         "stronger_months": "December",
         "strong_months": "December",
         "peak_months": "December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 9.06,
-        "current_month": "November",
-        "current_month_rank": 3,
-        "current_month_avg_share": 8.53,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 9.06,
         "years_used": [
           2025,
           2024,
@@ -323,17 +183,17 @@
       {
         "category": "Furniture & Home Furnishings",
         "category_code": "442",
-        "signal": "start_prospecting",
+        "signal": "sell_now",
         "stronger_months": "August, November, December",
         "strong_months": "August, November, December",
         "peak_months": "August, November, December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 8.89,
-        "current_month": "November",
-        "current_month_rank": 1,
-        "current_month_avg_share": 8.92,
+        "current_month": "December",
+        "current_month_rank": 2,
+        "current_month_avg_share": 8.89,
         "years_used": [
           2025,
           2024,
@@ -346,17 +206,17 @@
       {
         "category": "Miscellaneous Store Retailers",
         "category_code": "453",
-        "signal": "start_prospecting",
+        "signal": "sell_now",
         "stronger_months": "May, June, October, December",
         "strong_months": "May, June, October, December",
         "peak_months": "May, June, October, December",
         "target_month": "December",
         "target_window": "December",
-        "lead_time": "About 30 days ahead",
+        "lead_time": "Selling window is active now",
         "target_month_avg_share": 8.85,
-        "current_month": "November",
-        "current_month_rank": 9,
-        "current_month_avg_share": 8.14,
+        "current_month": "December",
+        "current_month_rank": 4,
+        "current_month_avg_share": 8.85,
         "years_used": [
           2025,
           2024,
@@ -367,20 +227,20 @@
         "sales_angle": "Identify the specific retail niche, then connect the stronger window to a concrete offer, event or customer need."
       }
     ],
-    "on_deck": [
+    "start_prospecting": [
       {
         "category": "Food & Beverage Stores",
         "category_code": "445",
-        "signal": "on_deck",
+        "signal": "start_prospecting",
         "stronger_months": "December",
         "strong_months": "December",
         "peak_months": "December",
         "target_month": "January",
         "target_window": "January",
-        "lead_time": "About 60 days ahead",
+        "lead_time": "About 30 days ahead",
         "target_month_avg_share": 8.08,
-        "current_month": "November",
-        "current_month_rank": 3,
+        "current_month": "December",
+        "current_month_rank": 1,
         "years_used": [
           2025,
           2024,
@@ -391,30 +251,32 @@
         "sales_angle": "Build around seasonal entertaining, holidays, game days, meal occasions, promotions and local shopping behavior."
       }
     ],
-    "watch_ahead": [
+    "on_deck": [
       {
         "category": "Motor Vehicle & Parts Dealers",
         "category_code": "441",
-        "signal": "watch_ahead",
+        "signal": "on_deck",
         "stronger_months": "March, April, May, July, August",
         "strong_months": "March, April, May, July, August",
         "peak_months": "March, April, May, July, August",
         "target_month": "March",
-        "target_window": "March–May",
-        "lead_time": "About 120 days ahead",
+        "target_window": "March",
+        "lead_time": "About 90 days ahead",
         "target_month_avg_share": 8.98,
-        "current_month": "November",
-        "current_month_rank": 10,
-        "current_month_avg_share": 7.88,
+        "current_month": "December",
+        "current_month_rank": 6,
+        "current_month_avg_share": 8.35,
         "years_used": [
           2025,
           2024,
           2023
         ],
         "is_fallback": false,
-        "rationale": "MJR identifies March–May as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
+        "rationale": "MJR identifies March as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
         "sales_angle": "Lead with inventory movement, service growth, trade-ins, event timing and integrated lead generation."
-      },
+      }
+    ],
+    "watch_ahead": [
       {
         "category": "Building Material & Garden Supply",
         "category_code": "444",
@@ -424,11 +286,11 @@
         "peak_months": "April, May, June, July, August, October",
         "target_month": "April",
         "target_window": "April–August",
-        "lead_time": "5 months ahead",
+        "lead_time": "About 120 days ahead",
         "target_month_avg_share": 9.06,
-        "current_month": "November",
-        "current_month_rank": 9,
-        "current_month_avg_share": 8.03,
+        "current_month": "December",
+        "current_month_rank": 10,
+        "current_month_avg_share": 7.63,
         "years_used": [
           2025,
           2024,
@@ -439,6 +301,29 @@
         "sales_angle": "Use project season, weather, home improvement, storm preparation and contractor/homeowner demand."
       },
       {
+        "category": "Motor Vehicle & Parts Dealers",
+        "category_code": "441",
+        "signal": "watch_ahead",
+        "stronger_months": "March, April, May, July, August",
+        "strong_months": "March, April, May, July, August",
+        "peak_months": "March, April, May, July, August",
+        "target_month": "April",
+        "target_window": "April–May",
+        "lead_time": "About 120 days ahead",
+        "target_month_avg_share": 8.66,
+        "current_month": "December",
+        "current_month_rank": 6,
+        "current_month_avg_share": 8.35,
+        "years_used": [
+          2025,
+          2024,
+          2023
+        ],
+        "is_fallback": false,
+        "rationale": "MJR identifies April–May as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
+        "sales_angle": "Lead with inventory movement, service growth, trade-ins, event timing and integrated lead generation."
+      },
+      {
         "category": "Miscellaneous Store Retailers",
         "category_code": "453",
         "signal": "watch_ahead",
@@ -447,11 +332,11 @@
         "peak_months": "May, June, October, December",
         "target_month": "May",
         "target_window": "May–June",
-        "lead_time": "6 months ahead",
+        "lead_time": "5 months ahead",
         "target_month_avg_share": 9.1,
-        "current_month": "November",
-        "current_month_rank": 9,
-        "current_month_avg_share": 8.14,
+        "current_month": "December",
+        "current_month_rank": 4,
+        "current_month_avg_share": 8.85,
         "years_used": [
           2025,
           2024,
@@ -470,11 +355,11 @@
         "peak_months": "May, June, July, August, October",
         "target_month": "May",
         "target_window": "May–August",
-        "lead_time": "6 months ahead",
+        "lead_time": "5 months ahead",
         "target_month_avg_share": 8.86,
-        "current_month": "November",
-        "current_month_rank": 9,
-        "current_month_avg_share": 7.93,
+        "current_month": "December",
+        "current_month_rank": 10,
+        "current_month_avg_share": 7.72,
         "years_used": [
           2025,
           2024,
@@ -493,11 +378,11 @@
         "peak_months": "May, August",
         "target_month": "May",
         "target_window": "May",
-        "lead_time": "6 months ahead",
+        "lead_time": "5 months ahead",
         "target_month_avg_share": 8.82,
-        "current_month": "November",
-        "current_month_rank": 10,
-        "current_month_avg_share": 8.14,
+        "current_month": "December",
+        "current_month_rank": 5,
+        "current_month_avg_share": 8.52,
         "years_used": [
           2025,
           2024,
@@ -516,11 +401,11 @@
         "peak_months": "May, August, November, December",
         "target_month": "May",
         "target_window": "May",
-        "lead_time": "6 months ahead",
+        "lead_time": "5 months ahead",
         "target_month_avg_share": 8.66,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.45,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 13.08,
         "years_used": [
           2025,
           2024,
@@ -539,11 +424,11 @@
         "peak_months": "March, April, May, July, August",
         "target_month": "July",
         "target_window": "July–August",
-        "lead_time": "8 months ahead",
+        "lead_time": "7 months ahead",
         "target_month_avg_share": 8.62,
-        "current_month": "November",
-        "current_month_rank": 10,
-        "current_month_avg_share": 7.88,
+        "current_month": "December",
+        "current_month_rank": 6,
+        "current_month_avg_share": 8.35,
         "years_used": [
           2025,
           2024,
@@ -562,11 +447,11 @@
         "peak_months": "August, November, December",
         "target_month": "August",
         "target_window": "August",
-        "lead_time": "9 months ahead",
+        "lead_time": "8 months ahead",
         "target_month_avg_share": 9.07,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.32,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 12.1,
         "years_used": [
           2025,
           2024,
@@ -585,11 +470,11 @@
         "peak_months": "May, August, November, December",
         "target_month": "August",
         "target_window": "August",
-        "lead_time": "9 months ahead",
+        "lead_time": "8 months ahead",
         "target_month_avg_share": 8.72,
-        "current_month": "November",
-        "current_month_rank": 2,
-        "current_month_avg_share": 9.45,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 13.08,
         "years_used": [
           2025,
           2024,
@@ -608,11 +493,11 @@
         "peak_months": "May, August",
         "target_month": "August",
         "target_window": "August",
-        "lead_time": "9 months ahead",
+        "lead_time": "8 months ahead",
         "target_month_avg_share": 8.7,
-        "current_month": "November",
-        "current_month_rank": 10,
-        "current_month_avg_share": 8.14,
+        "current_month": "December",
+        "current_month_rank": 5,
+        "current_month_avg_share": 8.52,
         "years_used": [
           2025,
           2024,
@@ -631,11 +516,11 @@
         "peak_months": "August, November, December",
         "target_month": "August",
         "target_window": "August",
-        "lead_time": "9 months ahead",
+        "lead_time": "8 months ahead",
         "target_month_avg_share": 8.66,
-        "current_month": "November",
-        "current_month_rank": 1,
-        "current_month_avg_share": 8.92,
+        "current_month": "December",
+        "current_month_rank": 2,
+        "current_month_avg_share": 8.89,
         "years_used": [
           2025,
           2024,
@@ -654,11 +539,11 @@
         "peak_months": "May, June, October, December",
         "target_month": "October",
         "target_window": "October",
-        "lead_time": "11 months ahead",
+        "lead_time": "10 months ahead",
         "target_month_avg_share": 9.06,
-        "current_month": "November",
-        "current_month_rank": 9,
-        "current_month_avg_share": 8.14,
+        "current_month": "December",
+        "current_month_rank": 4,
+        "current_month_avg_share": 8.85,
         "years_used": [
           2025,
           2024,
@@ -677,11 +562,11 @@
         "peak_months": "October, December",
         "target_month": "October",
         "target_window": "October",
-        "lead_time": "11 months ahead",
+        "lead_time": "10 months ahead",
         "target_month_avg_share": 8.9,
-        "current_month": "November",
-        "current_month_rank": 5,
-        "current_month_avg_share": 8.37,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 9.52,
         "years_used": [
           2025,
           2024,
@@ -700,11 +585,11 @@
         "peak_months": "April, May, June, July, August, October",
         "target_month": "October",
         "target_window": "October",
-        "lead_time": "11 months ahead",
+        "lead_time": "10 months ahead",
         "target_month_avg_share": 8.79,
-        "current_month": "November",
-        "current_month_rank": 9,
-        "current_month_avg_share": 8.03,
+        "current_month": "December",
+        "current_month_rank": 10,
+        "current_month_avg_share": 7.63,
         "years_used": [
           2025,
           2024,
@@ -723,11 +608,11 @@
         "peak_months": "May, June, July, August, October",
         "target_month": "October",
         "target_window": "October",
-        "lead_time": "11 months ahead",
+        "lead_time": "10 months ahead",
         "target_month_avg_share": 8.74,
-        "current_month": "November",
-        "current_month_rank": 9,
-        "current_month_avg_share": 7.93,
+        "current_month": "December",
+        "current_month_rank": 10,
+        "current_month_avg_share": 7.72,
         "years_used": [
           2025,
           2024,
@@ -736,6 +621,144 @@
         "is_fallback": false,
         "rationale": "MJR identifies October as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
         "sales_angle": "Connect to travel periods, commuter behavior, holiday weekends, convenience-store traffic and loyalty programs."
+      },
+      {
+        "category": "Electronics & Appliance Stores",
+        "category_code": "443",
+        "signal": "watch_ahead",
+        "stronger_months": "November, December",
+        "strong_months": "November, December",
+        "peak_months": "November, December",
+        "target_month": "November",
+        "target_window": "November",
+        "lead_time": "11 months ahead",
+        "target_month_avg_share": 9.56,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 11.21,
+        "years_used": [
+          2025,
+          2024,
+          2023
+        ],
+        "is_fallback": false,
+        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
+        "sales_angle": "Connect campaigns to upgrade cycles, product launches, home projects, major shopping periods and gift demand."
+      },
+      {
+        "category": "Clothing & Accessories",
+        "category_code": "448",
+        "signal": "watch_ahead",
+        "stronger_months": "May, August, November, December",
+        "strong_months": "May, August, November, December",
+        "peak_months": "May, August, November, December",
+        "target_month": "November",
+        "target_window": "November",
+        "lead_time": "11 months ahead",
+        "target_month_avg_share": 9.45,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 13.08,
+        "years_used": [
+          2025,
+          2024,
+          2023
+        ],
+        "is_fallback": false,
+        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
+        "sales_angle": "Start before key shopping periods with seasonal wardrobe, gifting, events, back-to-school and promotional urgency."
+      },
+      {
+        "category": "Nonstore Retailers",
+        "category_code": "454",
+        "signal": "watch_ahead",
+        "stronger_months": "November, December",
+        "strong_months": "November, December",
+        "peak_months": "November, December",
+        "target_month": "November",
+        "target_window": "November",
+        "lead_time": "11 months ahead",
+        "target_month_avg_share": 9.44,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 10.67,
+        "years_used": [
+          2025,
+          2024,
+          2023
+        ],
+        "is_fallback": false,
+        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
+        "sales_angle": "Use shopping peaks, gifting, promotions, digital response, retargeting and customer-acquisition timing."
+      },
+      {
+        "category": "Sporting Goods, Hobby, Book & Music Stores",
+        "category_code": "451",
+        "signal": "watch_ahead",
+        "stronger_months": "August, November, December",
+        "strong_months": "August, November, December",
+        "peak_months": "August, November, December",
+        "target_month": "November",
+        "target_window": "November",
+        "lead_time": "11 months ahead",
+        "target_month_avg_share": 9.32,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 12.1,
+        "years_used": [
+          2025,
+          2024,
+          2023
+        ],
+        "is_fallback": false,
+        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
+        "sales_angle": "Use sports seasons, hobbies, recreation, school calendars, gifting and major local events as timely hooks."
+      },
+      {
+        "category": "Furniture & Home Furnishings",
+        "category_code": "442",
+        "signal": "watch_ahead",
+        "stronger_months": "August, November, December",
+        "strong_months": "August, November, December",
+        "peak_months": "August, November, December",
+        "target_month": "November",
+        "target_window": "November",
+        "lead_time": "11 months ahead",
+        "target_month_avg_share": 8.92,
+        "current_month": "December",
+        "current_month_rank": 2,
+        "current_month_avg_share": 8.89,
+        "years_used": [
+          2025,
+          2024,
+          2023
+        ],
+        "is_fallback": false,
+        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
+        "sales_angle": "Use home projects, financing, moving activity, seasonal refreshes and promotional events as conversation starters."
+      },
+      {
+        "category": "General Merchandise Stores",
+        "category_code": "452",
+        "signal": "watch_ahead",
+        "stronger_months": "November, December",
+        "strong_months": "November, December",
+        "peak_months": "November, December",
+        "target_month": "November",
+        "target_window": "November",
+        "lead_time": "11 months ahead",
+        "target_month_avg_share": 8.86,
+        "current_month": "December",
+        "current_month_rank": 1,
+        "current_month_avg_share": 10.3,
+        "years_used": [
+          2025,
+          2024,
+          2023
+        ],
+        "is_fallback": false,
+        "rationale": "MJR identifies November as a hot selling period for this category, with each listed month averaging at least 8.6% of annual category sales across the years analyzed.",
+        "sales_angle": "Lead ahead of major shopping periods, seasonal resets, gift buying, school calendars and promotional events."
       }
     ]
   },
@@ -743,7 +766,7 @@
     {
       "category_code": "441",
       "category": "Motor Vehicle & Parts Dealers",
-      "signal": "watch_ahead",
+      "signal": "on_deck",
       "strong_months": [
         "March",
         "April",
@@ -754,13 +777,15 @@
       "windows": {
         "sell_now": [],
         "start_prospecting": [],
-        "on_deck": [],
+        "on_deck": [
+          "March"
+        ],
         "watch_ahead": [
-          "March–May",
+          "April–May",
           "July–August"
         ]
       },
-      "current_month_rank": 10,
+      "current_month_rank": 6,
       "years_used": [
         2025,
         2024,
@@ -778,17 +803,16 @@
       ],
       "windows": {
         "sell_now": [
-          "November"
-        ],
-        "start_prospecting": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
         "watch_ahead": [
-          "August"
+          "August",
+          "November"
         ]
       },
-      "current_month_rank": 1,
+      "current_month_rank": 2,
       "years_used": [
         2025,
         2024,
@@ -805,15 +829,15 @@
       ],
       "windows": {
         "sell_now": [
-          "November"
-        ],
-        "start_prospecting": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
-        "watch_ahead": []
+        "watch_ahead": [
+          "November"
+        ]
       },
-      "current_month_rank": 2,
+      "current_month_rank": 1,
       "years_used": [
         2025,
         2024,
@@ -841,7 +865,7 @@
           "October"
         ]
       },
-      "current_month_rank": 9,
+      "current_month_rank": 10,
       "years_used": [
         2025,
         2024,
@@ -851,19 +875,19 @@
     {
       "category_code": "445",
       "category": "Food & Beverage Stores",
-      "signal": "start_prospecting",
+      "signal": "sell_now",
       "strong_months": [
         "December"
       ],
       "windows": {
-        "sell_now": [],
-        "start_prospecting": [
+        "sell_now": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
         "watch_ahead": []
       },
-      "current_month_rank": 3,
+      "current_month_rank": 1,
       "years_used": [
         2025,
         2024,
@@ -873,22 +897,22 @@
     {
       "category_code": "446",
       "category": "Health & Personal Care Stores",
-      "signal": "start_prospecting",
+      "signal": "sell_now",
       "strong_months": [
         "October",
         "December"
       ],
       "windows": {
-        "sell_now": [],
-        "start_prospecting": [
+        "sell_now": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
         "watch_ahead": [
           "October"
         ]
       },
-      "current_month_rank": 5,
+      "current_month_rank": 1,
       "years_used": [
         2025,
         2024,
@@ -915,7 +939,7 @@
           "October"
         ]
       },
-      "current_month_rank": 9,
+      "current_month_rank": 10,
       "years_used": [
         2025,
         2024,
@@ -934,18 +958,17 @@
       ],
       "windows": {
         "sell_now": [
-          "November"
-        ],
-        "start_prospecting": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
         "watch_ahead": [
           "May",
-          "August"
+          "August",
+          "November"
         ]
       },
-      "current_month_rank": 2,
+      "current_month_rank": 1,
       "years_used": [
         2025,
         2024,
@@ -963,17 +986,16 @@
       ],
       "windows": {
         "sell_now": [
-          "November"
-        ],
-        "start_prospecting": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
         "watch_ahead": [
-          "August"
+          "August",
+          "November"
         ]
       },
-      "current_month_rank": 2,
+      "current_month_rank": 1,
       "years_used": [
         2025,
         2024,
@@ -990,15 +1012,15 @@
       ],
       "windows": {
         "sell_now": [
-          "November"
-        ],
-        "start_prospecting": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
-        "watch_ahead": []
+        "watch_ahead": [
+          "November"
+        ]
       },
-      "current_month_rank": 2,
+      "current_month_rank": 1,
       "years_used": [
         2025,
         2024,
@@ -1008,7 +1030,7 @@
     {
       "category_code": "453",
       "category": "Miscellaneous Store Retailers",
-      "signal": "start_prospecting",
+      "signal": "sell_now",
       "strong_months": [
         "May",
         "June",
@@ -1016,17 +1038,17 @@
         "December"
       ],
       "windows": {
-        "sell_now": [],
-        "start_prospecting": [
+        "sell_now": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
         "watch_ahead": [
           "May–June",
           "October"
         ]
       },
-      "current_month_rank": 9,
+      "current_month_rank": 4,
       "years_used": [
         2025,
         2024,
@@ -1043,15 +1065,15 @@
       ],
       "windows": {
         "sell_now": [
-          "November"
-        ],
-        "start_prospecting": [
           "December"
         ],
+        "start_prospecting": [],
         "on_deck": [],
-        "watch_ahead": []
+        "watch_ahead": [
+          "November"
+        ]
       },
-      "current_month_rank": 2,
+      "current_month_rank": 1,
       "years_used": [
         2025,
         2024,
@@ -1075,7 +1097,7 @@
           "August"
         ]
       },
-      "current_month_rank": 10,
+      "current_month_rank": 5,
       "years_used": [
         2025,
         2024,
@@ -1086,8 +1108,8 @@
   "diagnostics": [],
   "parser_debug": {
     "seasonally_adj_values": {
-      "yes": 9144,
-      "no": 10836
+      "no": 10836,
+      "yes": 9144
     },
     "chosen_series": {
       "2025:441": "SM",
@@ -1132,44 +1154,42 @@
     },
     "category_type_month_counts": {
       "2025:441": {
+        "IM": 12,
+        "E_IM": 12,
+        "IR": 12,
+        "E_IR": 12,
         "MPCIM": 4,
         "E_MPCIM": 12,
-        "IM": 12,
-        "E_IM": 12,
-        "IR": 12,
-        "E_IR": 12,
-        "E_SM": 12,
         "MPCSM": 5,
         "E_MPCSM": 12,
-        "SM": 12
+        "SM": 12,
+        "E_SM": 12
       },
       "2025:442": {
-        "SM": 12,
-        "E_SM": 12,
-        "MPCSM": 6,
-        "E_MPCSM": 12
-      },
-      "2025:443": {
-        "E_SM": 12,
         "MPCSM": 6,
         "E_MPCSM": 12,
-        "SM": 12
+        "SM": 12,
+        "E_SM": 12
+      },
+      "2025:443": {
+        "MPCSM": 6,
+        "E_MPCSM": 12,
+        "SM": 12,
+        "E_SM": 12
       },
       "2025:444": {
-        "E_IR": 12,
-        "MPCIM": 7,
         "IM": 12,
         "E_IM": 12,
         "IR": 12,
-        "SM": 12,
-        "E_SM": 12,
+        "E_IR": 12,
+        "MPCIM": 7,
         "E_MPCIM": 12,
         "MPCSM": 5,
-        "E_MPCSM": 12
+        "E_MPCSM": 12,
+        "SM": 12,
+        "E_SM": 12
       },
       "2025:445": {
-        "SM": 12,
-        "E_SM": 12,
         "IM": 12,
         "E_IM": 12,
         "IR": 12,
@@ -1177,7 +1197,9 @@
         "MPCIM": 8,
         "E_MPCIM": 12,
         "MPCSM": 5,
-        "E_MPCSM": 12
+        "E_MPCSM": 12,
+        "SM": 12,
+        "E_SM": 12
       },
       "2025:446": {
         "MPCSM": 6,
@@ -1192,16 +1214,16 @@
         "E_SM": 12
       },
       "2025:448": {
-        "E_MPCIM": 12,
-        "SM": 12,
-        "E_SM": 12,
         "IM": 12,
         "E_IM": 12,
         "IR": 12,
         "E_IR": 12,
         "MPCIM": 9,
+        "E_MPCIM": 12,
         "MPCSM": 8,
-        "E_MPCSM": 12
+        "E_MPCSM": 12,
+        "SM": 12,
+        "E_SM": 12
       },
       "2025:451": {
         "MPCSM": 7,
@@ -1212,14 +1234,14 @@
       "2025:452": {
         "MPCSM": 7,
         "E_MPCSM": 9,
+        "SM": 12,
+        "E_SM": 12,
         "IM": 12,
         "E_IM": 12,
+        "E_MPCIM": 10,
         "IR": 12,
         "E_IR": 12,
-        "MPCIM": 9,
-        "E_MPCIM": 10,
-        "SM": 12,
-        "E_SM": 12
+        "MPCIM": 9
       },
       "2025:453": {
         "MPCSM": 5,
@@ -1228,10 +1250,10 @@
         "E_SM": 12
       },
       "2025:454": {
-        "SM": 12,
-        "E_SM": 12,
+        "MPCSM": 7,
         "E_MPCSM": 12,
-        "MPCSM": 7
+        "SM": 12,
+        "E_SM": 12
       },
       "2025:722": {
         "MPCSM": 6,
@@ -1240,16 +1262,16 @@
         "E_SM": 12
       },
       "2024:441": {
-        "IR": 12,
-        "E_IR": 12,
         "E_MPCSM": 12,
+        "SM": 12,
+        "E_SM": 12,
         "IM": 12,
         "E_IM": 12,
+        "IR": 12,
+        "E_IR": 12,
         "MPCIM": 8,
         "E_MPCIM": 12,
-        "MPCSM": 7,
-        "SM": 12,
-        "E_SM": 12
+        "MPCSM": 7
       },
       "2024:442": {
         "MPCSM": 8,
@@ -1264,49 +1286,49 @@
         "E_SM": 12
       },
       "2024:444": {
+        "IM": 12,
         "E_IM": 12,
         "IR": 12,
-        "MPCSM": 6,
-        "E_MPCSM": 12,
-        "IM": 12,
         "E_IR": 12,
         "MPCIM": 9,
         "E_MPCIM": 12,
+        "MPCSM": 6,
+        "E_MPCSM": 12,
         "SM": 12,
         "E_SM": 12
       },
       "2024:445": {
-        "IR": 12,
-        "E_IR": 12,
-        "IM": 12,
-        "E_IM": 12,
-        "MPCSM": 6,
         "E_MPCSM": 12,
-        "MPCIM": 5,
-        "E_MPCIM": 12,
-        "SM": 12,
-        "E_SM": 12
-      },
-      "2024:446": {
-        "MPCSM": 6,
-        "E_MPCSM": 12,
-        "SM": 12,
-        "E_SM": 12
-      },
-      "2024:447": {
         "SM": 12,
         "E_SM": 12,
-        "E_MPCSM": 12,
+        "IM": 12,
+        "E_IM": 12,
+        "IR": 12,
+        "E_IR": 12,
+        "MPCIM": 5,
+        "E_MPCIM": 12,
         "MPCSM": 6
+      },
+      "2024:446": {
+        "SM": 12,
+        "E_SM": 12,
+        "MPCSM": 6,
+        "E_MPCSM": 12
+      },
+      "2024:447": {
+        "MPCSM": 6,
+        "E_MPCSM": 12,
+        "SM": 12,
+        "E_SM": 12
       },
       "2024:448": {
         "IM": 12,
         "E_IM": 12,
+        "E_MPCIM": 12,
+        "MPCSM": 8,
         "IR": 12,
         "E_IR": 12,
         "MPCIM": 7,
-        "E_MPCIM": 12,
-        "MPCSM": 8,
         "E_MPCSM": 12,
         "SM": 12,
         "E_SM": 12
@@ -1318,22 +1340,22 @@
         "E_SM": 12
       },
       "2024:452": {
+        "SM": 12,
+        "E_SM": 12,
+        "MPCIM": 8,
+        "E_MPCIM": 10,
         "IM": 12,
         "E_IM": 12,
         "IR": 12,
         "E_IR": 12,
-        "MPCIM": 8,
-        "E_MPCIM": 10,
         "MPCSM": 7,
-        "E_MPCSM": 10,
-        "SM": 12,
-        "E_SM": 12
+        "E_MPCSM": 10
       },
       "2024:453": {
-        "MPCSM": 7,
         "E_MPCSM": 12,
         "SM": 12,
-        "E_SM": 12
+        "E_SM": 12,
+        "MPCSM": 7
       },
       "2024:454": {
         "MPCSM": 7,
@@ -1342,48 +1364,50 @@
         "E_SM": 12
       },
       "2024:722": {
-        "SM": 12,
-        "E_SM": 12,
-        "MPCSM": 6,
-        "E_MPCSM": 12
-      },
-      "2023:441": {
-        "IM": 12,
-        "E_IM": 12,
-        "MPCIM": 11,
-        "E_MPCIM": 12,
-        "MPCSM": 5,
-        "E_MPCSM": 12,
-        "SM": 12,
-        "E_SM": 12,
-        "IR": 12,
-        "E_IR": 12
-      },
-      "2023:442": {
-        "E_SM": 12,
-        "MPCSM": 4,
-        "E_MPCSM": 12,
-        "SM": 12
-      },
-      "2023:443": {
         "MPCSM": 6,
         "E_MPCSM": 12,
         "SM": 12,
         "E_SM": 12
       },
-      "2023:444": {
-        "IM": 12,
-        "E_MPCIM": 12,
+      "2023:441": {
         "E_SM": 12,
+        "MPCIM": 11,
+        "E_MPCIM": 12,
+        "IM": 12,
         "E_IM": 12,
         "IR": 12,
         "E_IR": 12,
-        "MPCIM": 7,
         "MPCSM": 5,
         "E_MPCSM": 12,
         "SM": 12
       },
+      "2023:442": {
+        "MPCSM": 4,
+        "E_MPCSM": 12,
+        "SM": 12,
+        "E_SM": 12
+      },
+      "2023:443": {
+        "E_SM": 12,
+        "MPCSM": 6,
+        "E_MPCSM": 12,
+        "SM": 12
+      },
+      "2023:444": {
+        "E_IR": 12,
+        "SM": 12,
+        "E_SM": 12,
+        "IM": 12,
+        "E_IM": 12,
+        "IR": 12,
+        "MPCIM": 7,
+        "E_MPCIM": 12,
+        "MPCSM": 5,
+        "E_MPCSM": 12
+      },
       "2023:445": {
+        "SM": 12,
+        "E_SM": 12,
         "MPCIM": 8,
         "E_MPCIM": 12,
         "IM": 12,
@@ -1391,29 +1415,27 @@
         "IR": 12,
         "E_IR": 12,
         "MPCSM": 6,
-        "E_MPCSM": 12,
-        "SM": 12,
-        "E_SM": 12
+        "E_MPCSM": 12
       },
       "2023:446": {
+        "MPCSM": 5,
         "E_MPCSM": 12,
         "SM": 12,
-        "MPCSM": 5,
         "E_SM": 12
       },
       "2023:447": {
-        "E_SM": 12,
         "MPCSM": 5,
         "E_MPCSM": 12,
-        "SM": 12
+        "SM": 12,
+        "E_SM": 12
       },
       "2023:448": {
-        "E_MPCIM": 12,
         "IM": 12,
         "E_IM": 12,
         "IR": 12,
         "E_IR": 12,
         "MPCIM": 7,
+        "E_MPCIM": 12,
         "MPCSM": 8,
         "E_MPCSM": 12,
         "SM": 12,
@@ -1426,28 +1448,28 @@
         "E_SM": 12
       },
       "2023:452": {
-        "IR": 12,
-        "E_IR": 12,
-        "SM": 12,
-        "E_SM": 12,
         "IM": 12,
         "E_IM": 12,
+        "IR": 12,
+        "E_IR": 12,
         "MPCIM": 6,
         "E_MPCIM": 7,
         "MPCSM": 8,
-        "E_MPCSM": 9
+        "E_MPCSM": 9,
+        "SM": 12,
+        "E_SM": 12
       },
       "2023:453": {
-        "E_SM": 12,
-        "MPCSM": 5,
-        "E_MPCSM": 12,
-        "SM": 12
-      },
-      "2023:454": {
         "SM": 12,
         "E_SM": 12,
-        "MPCSM": 7,
+        "MPCSM": 5,
         "E_MPCSM": 12
+      },
+      "2023:454": {
+        "E_MPCSM": 12,
+        "SM": 12,
+        "MPCSM": 7,
+        "E_SM": 12
       },
       "2023:722": {
         "MPCSM": 5,
