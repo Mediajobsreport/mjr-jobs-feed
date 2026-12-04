@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-04T13:55:47.534Z",
+  "generated": "2026-12-04T23:19:12.319Z",
   "version": "2.4",
-  "newestDate": "2026-12-03",
+  "newestDate": "2026-12-04",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1130
+      "count": 1114
     },
     "CPSC": {
       "ok": true,
-      "count": 10105
+      "count": 10111
     },
     "USDA": {
       "ok": true,
@@ -41,6 +41,23 @@
       "score": 182
     },
     {
+      "id": "CPSC-11080-fantasia-trading-recalls-ankerwork-speakers-due-to-risk-of-serious-inj",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire…",
+      "reason": "The recalled speakers’ lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Online at Amazon.com, walmart.com, ebay.com, as well as through a limited number of smaller third-party distributors and retailers from December 2022 through August 2024 for about $220.",
+      "product": "AnkerWork S500 Portable Conference Speakers",
+      "date": "2026-12-03",
+      "units": 14000,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+      "score": 163
+    },
+    {
       "id": "NHTSA-26V765000",
       "source": "NHTSA",
       "category": "consumer",
@@ -54,8 +71,25 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V765000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V765000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V765-0225.pdf",
       "score": 160
+    },
+    {
+      "id": "CPSC-11083-yucenan-recalls-sonew-hair-dryers-due-to-risk-of-serious-injury-or-dea",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution;…",
+      "reason": "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of…",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold Online At: Amazon.com from September 2026 to October 2026 for about $30., Wuhan Youchen'an Network Technology Co., Ltd. dba Yucenan, of China",
+      "product": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+      "date": "2026-12-03",
+      "units": 1000,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+      "score": 145
     },
     {
       "id": "NHTSA-26V733000",
@@ -92,21 +126,37 @@
       "score": 152
     },
     {
-      "id": "CPSC-11074-zenara-recalls-4-in-1-plug-in-steadfast-haven-carbon-monoxide-co-and-n",
+      "id": "CPSC-11081-harppa-expands-recall-of-convertible-high-chairs-due-to-risk-of-seriou",
       "source": "CPSC",
       "category": "consumer",
-      "title": "Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to…",
-      "reason": "The detectors can fail to alert consumers to the presence of hazardous levels of CO posing a risk of serious injury or death.",
+      "title": "Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and…",
+      "reason": "The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs. Specifically, the high chairs were sold without the required attached restraint system,…",
       "brand": "",
       "company": "",
-      "retailers": "Sold Online At: truststeadfast.com from February 2026 through September 2026 for between $48 and $70., Zenara Commerce LLC, of Sheridan, Wyoming",
-      "product": "4-in-1 Plug in Steadfast Haven CO and natural gas detectors",
-      "date": "2026-11-25",
-      "units": 210410,
+      "retailers": "Sold Online At: Amazon.com from November 2023 through March 2025 for between $67 and $110.",
+      "product": "Harppa 4-in-1 Convertible High Chairs",
+      "date": "2026-12-03",
+      "units": 13299,
       "pet": false,
       "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO",
-      "score": 120
+      "url": "https://cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+      "score": 128
+    },
+    {
+      "id": "FDA-2026-12-04-suspiros-cakes-multiple-cake-products-novacab-s-a-p-i-de-c-v",
+      "source": "FDA",
+      "category": "food",
+      "title": "Suspiros Cakes Multiple cake products Recalled",
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "brand": "Suspiros Cakes",
+      "company": "Novacab S.A.P.I de C.V.",
+      "product": "Multiple cake products",
+      "date": "2026-12-04",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+      "score": 115
     },
     {
       "id": "NHTSA-26V748000",
@@ -122,25 +172,8 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V748000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V748000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V748-9000.pdf",
       "score": 142
-    },
-    {
-      "id": "CPSC-11060-allstar-recalls-sharper-image-tabletop-and-infinity-fire-pits-due-to-r",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Allstar Recalls Sharper Image Tabletop and Infinity Fire Pits Due to Risk of Serious Injury from Burn…",
-      "reason": "Ignited flammable liquid can escape from the recalled fire pits or trigger flame jetting from the fuel containers, posing a risk of serious injury from burn and fire hazards.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Ace Hardware, Burlington, Home Depot, Lowe’s, Kohl’s, Marshalls, Nordstrom, Rite Aid, Target, TJ Maxx, Walgreens, Walmart and other retailers nationwide, and online, including Amazon.com and Hsn.com from January 2023 through June 2026 for between $30 and $50.",
-      "product": "Sharper Image Tabletop Fire Pits and Sharper Image Tabletop Infinity Fire Pits",
-      "date": "2026-11-12",
-      "units": 265000,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/Allstar-Recalls-Sharper-Image-Tabletop-and-Infinity-Fire-Pits-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
-      "score": 107
     },
     {
       "id": "FDA-2026-11-27-oc-raw-freeze-dried-chicken-hearts-ocpp-llc",
@@ -159,6 +192,40 @@
       "score": 105
     },
     {
+      "id": "CPSC-11074-zenara-recalls-4-in-1-plug-in-steadfast-haven-carbon-monoxide-co-and-n",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to…",
+      "reason": "The detectors can fail to alert consumers to the presence of hazardous levels of CO posing a risk of serious injury or death.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold Online At: truststeadfast.com from February 2026 through September 2026 for between $48 and $70., Zenara Commerce LLC, of Sheridan, Wyoming",
+      "product": "4-in-1 Plug in Steadfast Haven CO and natural gas detectors",
+      "date": "2026-11-25",
+      "units": 210410,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO",
+      "score": 120
+    },
+    {
+      "id": "CPSC-11084-hunt-arsenal-recalls-climbing-stick-aiders-due-to-risk-of-serious-inju",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
+      "reason": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Scheels, Bass Pro Shops and sporting goods stores nationwide and online at huntarsenal.com and MidwayUSA.com, June 2026 through October 2026 for between $59 and $69.",
+      "product": "MAXX STEP Double and Triple Climbing Stick Aiders",
+      "date": "2026-12-03",
+      "units": 8280,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "score": 118
+    },
+    {
       "id": "FDA-2026-10-30-365-whole-foods-market-standardized-full-spectrum-blend-ashwagandha-ca",
       "source": "FDA",
       "category": "health",
@@ -172,40 +239,6 @@
       "pet": false,
       "majorBrand": true,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/vitality-works-inc-recalls-365-whole-foods-market-ashwagandha-capsules-sold-nationwide-due-potential",
-      "score": 100
-    },
-    {
-      "id": "CPSC-11079-zero-motorcycles-recalls-zero-off-road-motorcycles-due-to-risk-of-seri",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash…",
-      "reason": "The recalled motorcycles’ cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Zero Motorcycles dealers nationwide and online at zeromotorcycles.com from April 2025 through October 2026 for between $4,400 and $6,000.",
-      "product": "Zero XB and XE Electric Off-Road Motorcycles",
-      "date": "2026-11-25",
-      "units": 2371,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
-      "score": 105
-    },
-    {
-      "id": "CPSC-11051-little-giant-recalls-ladders-with-rapid-locks-due-to-risk-of-serious-i",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Little Giant Recalls Ladders with Rapid Locks Due to Risk of Serious Injury from Fall Hazard",
-      "reason": "The ladders can suddenly retract if the Rapid Locks are not fully engaged, posing a fall hazard to consumers.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Lowe’s, Costco and other stores nationwide and online at Lowes.com, Amazon.com, Costco.com, LittleGiantLadders.com and other websites from December 2015 through October 2026 for about $100 to $1,000.",
-      "product": "Little Giant ladders with Rapid Locks",
-      "date": "2026-11-05",
-      "units": 3662000,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/Little-Giant-Recalls-Ladders-with-Rapid-Locks-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
       "score": 100
     },
     {
@@ -224,39 +257,6 @@
       "campaign": "26V772000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V772-4096.pdf",
       "score": 135
-    },
-    {
-      "id": "CPSC-11068-che-us-recalls-magnetic-robot-toys-due-to-risk-of-serious-injury-or-de",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "CHE-US Recalls Magnetic Robot Toys Due to Risk of Serious Injury or Death from Magnet Ingestion;…",
-      "reason": "The recalled magnetic stick figures violate the mandatory standard for toys because when pulled apart, the figures’ arms and legs liberate high-powered magnets posing an ingestion hazard to children. When high-powered…",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold Online At: Amazon.com from April 2025 through August 2026 for between t $9 and $18., Guangzhou Shian Trading Co., Ltd., dba CHE-US/CHESLICR, of China.",
-      "product": "CHE-US Magnetic Robot Toys",
-      "date": "2026-11-19",
-      "units": 101282,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
-      "score": 98
-    },
-    {
-      "id": "FDA-2026-11-30-kind-oats-honey-with-toasted-coconut-granola-17-oz-yellow-and-black-pa",
-      "source": "FDA",
-      "category": "food",
-      "title": "KIND Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging Recalled",
-      "reason": "Potential Undeclared Peanut Allergen",
-      "brand": "KIND",
-      "company": "Mars, inc.",
-      "product": "Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging",
-      "date": "2026-11-30",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-      "score": 78
     },
     {
       "id": "USDA-2026-12-02-century-packing-corp-recalls-chicken-vienna-sausage-products-containin",
@@ -326,6 +326,40 @@
       "score": 113
     },
     {
+      "id": "CPSC-11060-allstar-recalls-sharper-image-tabletop-and-infinity-fire-pits-due-to-r",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Allstar Recalls Sharper Image Tabletop and Infinity Fire Pits Due to Risk of Serious Injury from Burn…",
+      "reason": "Ignited flammable liquid can escape from the recalled fire pits or trigger flame jetting from the fuel containers, posing a risk of serious injury from burn and fire hazards.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Ace Hardware, Burlington, Home Depot, Lowe’s, Kohl’s, Marshalls, Nordstrom, Rite Aid, Target, TJ Maxx, Walgreens, Walmart and other retailers nationwide, and online, including Amazon.com and Hsn.com from January 2023 through June 2026 for between $30 and $50.",
+      "product": "Sharper Image Tabletop Fire Pits and Sharper Image Tabletop Infinity Fire Pits",
+      "date": "2026-11-12",
+      "units": 265000,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.cpsc.gov/Recalls/2027/Allstar-Recalls-Sharper-Image-Tabletop-and-Infinity-Fire-Pits-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+      "score": 107
+    },
+    {
+      "id": "CPSC-11079-zero-motorcycles-recalls-zero-off-road-motorcycles-due-to-risk-of-seri",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash…",
+      "reason": "The recalled motorcycles’ cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Zero Motorcycles dealers nationwide and online at zeromotorcycles.com from April 2025 through October 2026 for between $4,400 and $6,000.",
+      "product": "Zero XB and XE Electric Off-Road Motorcycles",
+      "date": "2026-11-25",
+      "units": 2371,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+      "score": 105
+    },
+    {
       "id": "NHTSA-26V778000",
       "source": "NHTSA",
       "category": "consumer",
@@ -339,7 +373,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V778000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V778000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V778-0845.pdf",
       "score": 105
     },
     {
@@ -409,6 +443,40 @@
       "campaign": "26V687000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V687-5877.pdf",
       "score": 105
+    },
+    {
+      "id": "CPSC-11051-little-giant-recalls-ladders-with-rapid-locks-due-to-risk-of-serious-i",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Little Giant Recalls Ladders with Rapid Locks Due to Risk of Serious Injury from Fall Hazard",
+      "reason": "The ladders can suddenly retract if the Rapid Locks are not fully engaged, posing a fall hazard to consumers.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Lowe’s, Costco and other stores nationwide and online at Lowes.com, Amazon.com, Costco.com, LittleGiantLadders.com and other websites from December 2015 through October 2026 for about $100 to $1,000.",
+      "product": "Little Giant ladders with Rapid Locks",
+      "date": "2026-11-05",
+      "units": 3662000,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.cpsc.gov/Recalls/2027/Little-Giant-Recalls-Ladders-with-Rapid-Locks-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+      "score": 100
+    },
+    {
+      "id": "CPSC-11068-che-us-recalls-magnetic-robot-toys-due-to-risk-of-serious-injury-or-de",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "CHE-US Recalls Magnetic Robot Toys Due to Risk of Serious Injury or Death from Magnet Ingestion;…",
+      "reason": "The recalled magnetic stick figures violate the mandatory standard for toys because when pulled apart, the figures’ arms and legs liberate high-powered magnets posing an ingestion hazard to children. When high-powered…",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold Online At: Amazon.com from April 2025 through August 2026 for between t $9 and $18., Guangzhou Shian Trading Co., Ltd., dba CHE-US/CHESLICR, of China.",
+      "product": "CHE-US Magnetic Robot Toys",
+      "date": "2026-11-19",
+      "units": 101282,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+      "score": 98
     },
     {
       "id": "NHTSA-26V790000",
@@ -492,7 +560,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V726000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V726000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V726-1756.pdf",
       "score": 95
     },
     {
@@ -526,7 +594,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V691000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V691000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V691-7161.pdf",
       "score": 95
     },
     {
@@ -545,6 +613,23 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/PILLANI-Recalls-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows",
       "score": 93
+    },
+    {
+      "id": "CPSC-11085-teton-outfitters-recalls-509-and-509-for-polaris-youth-tactical-2-0-he",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious…",
+      "reason": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold Online At: Ride509.com and Polaris.com and at 509 and Polaris dealers nationwide from January 2022 through August 2026 for between $110 and $130.",
+      "product": "509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
+      "date": "2026-12-03",
+      "units": 8680,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+      "score": 90
     },
     {
       "id": "CPSC-11046-gourmia-recalls-9-slice-digital-air-fryer-ovens-due-to-burn-hazard",
@@ -594,7 +679,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V775000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V775000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V775-8219.pdf",
       "score": 85
     },
     {
@@ -611,7 +696,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V773000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V773000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V773-6406.pdf",
       "score": 85
     },
     {
@@ -628,7 +713,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E088000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E088000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E088-8455.pdf",
       "score": 85
     },
     {
@@ -713,7 +798,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V688000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V688000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V688-0857.pdf",
       "score": 85
     },
     {
@@ -783,6 +868,22 @@
       "majorBrand": false,
       "url": "https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0",
       "score": 82
+    },
+    {
+      "id": "FDA-2026-11-30-kind-oats-honey-with-toasted-coconut-granola-17-oz-yellow-and-black-pa",
+      "source": "FDA",
+      "category": "food",
+      "title": "KIND Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging Recalled",
+      "reason": "Potential Undeclared Peanut Allergen",
+      "brand": "KIND",
+      "company": "Mars, inc.",
+      "product": "Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging",
+      "date": "2026-11-30",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "score": 78
     },
     {
       "id": "FDA-2026-12-01-tzed-tiletamine-and-zolazepam-for-injection-100mg-ml-5-ml-vials-dechra",
@@ -916,6 +1017,23 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+      "score": 70
+    },
+    {
+      "id": "CPSC-11082-lemieux-recalls-children-s-horseback-riding-stirrups-due-to-risk-of-se",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
+      "reason": "The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the foot from coming free, even after the…",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Equestrian retailers nationwide and at lemieux.com from February 2025 through November 2026 for about $240.",
+      "product": "LeMieux Junior Vector Balance Stirrups",
+      "date": "2026-12-03",
+      "units": 752,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
       "score": 70
     },
     {
@@ -1187,7 +1305,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V766000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V766000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V766-7165.pdf",
       "score": 63
     },
     {
@@ -1339,7 +1457,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E080000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E080000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E080-3668.pdf",
       "score": 55
     },
     {
@@ -1588,7 +1706,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 48
     },
     {
@@ -1922,123 +2040,6 @@
       "majorBrand": false,
       "url": "https://www.cpsc.gov/Recalls/2027/Costway-Recalls-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Fall-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
       "score": 40
-    },
-    {
-      "id": "NHTSA-26V700000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Peterbilt Vehicles Recalled",
-      "reason": "PACCAR Incorporated (PACCAR) is recalling certain 2022-2023 Kenworth T370, T270, 2022-2027 Kenworth T280, Peterbilt 548, 2023-2027 Kenworth T480, T380, Peterbilt 536, 537, and 2025 Peterbilt 567 vehicles. The remote…",
-      "brand": "Peterbilt",
-      "company": "PACCAR Incorporated",
-      "product": "536, T270, T370, T280, 537, 567, T480, 548",
-      "date": "2026-10-21",
-      "units": 26729,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26V700000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V700000",
-      "score": 40
-    },
-    {
-      "id": "NHTSA-26V762000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Porsche Vehicles Recalled",
-      "reason": "Porsche Cars North America, Inc. (Porsche) is recalling certain 2024-2026 Panamera, 2025-2026 Panamera Turbo S E-Hybrid, Panamera Turbo E-Hybrid, Panamera 4S E-Hybrid, Panamera 4 E-Hybrid, 911, and 2027 Panamera…",
-      "brand": "Porsche",
-      "company": "Porsche Cars North America, Inc.",
-      "product": "911, Panamera, Panamera 4 E-Hybrid, Panamera 4S E-Hybrid, Panamera Turbo E-Hybrid, Panamera Turbo S E-Hybrid",
-      "date": "2026-11-19",
-      "units": 14345,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26V762000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V762-2261.pdf",
-      "score": 38
-    },
-    {
-      "id": "NHTSA-26E083000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Braun Wheelchair Lifts Vehicles Recalled",
-      "reason": "Braun Corporation (Braun) is recalling certain wheelchair lifts with model number NUVL855RM24, NL500M24, NUSP34S31X48RWO, NULC63S30X51MMC, NUVL855R, and NUVL603C. The handheld pendant may have incorrectly labeled…",
-      "brand": "Braun",
-      "company": "Braun Corporation",
-      "product": "Wheelchair Lifts",
-      "date": "2026-11-17",
-      "units": 10016,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26E083000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E083-3260.pdf",
-      "score": 38
-    },
-    {
-      "id": "CPSC-11059-cummins-recalls-portable-generators-due-to-risk-of-serious-injury-from",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Cummins Recalls Portable Generators Due to Risk of Serious Injury from Fire and Burn Hazards",
-      "reason": "The valves in the recalled generators were installed incorrectly, preventing fuel vapors from venting properly from the gasoline tank, causing excessive pressure to build up. This pressure can cause fuel to discharge…",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Camping World, Factory Pure, Northern Tool, AP Electric stores and online atCummins.com from May 2025 through August 2026 for between $1,640 and $1,930.",
-      "product": "Cummins Onan P5000iDF EFI Dual Fuel Portable Generators",
-      "date": "2026-11-12",
-      "units": 2960,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/Cummins-Recalls-Portable-Generators-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
-      "score": 37
-    },
-    {
-      "id": "CPSC-11061-shein-distribution-corporation-recalls-baby-rattle-and-teether-toy-set",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets Due to Risk of Serious Injury…",
-      "reason": "The recalled toy sets violate the small parts ban because they are intended for children under three years old and the purple and orange knobs can detach from the product, posing a deadly choking hazard to young…",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold Online At: US.Shein.com from November 2025 through July 2026 for about $10",
-      "product": "Baby Rattle and Teether Toy Sets",
-      "date": "2026-11-12",
-      "units": 2657,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban",
-      "score": 37
-    },
-    {
-      "id": "FDA-2026-11-23-no-brand-dried-croaker-fish-prime-food-processing-llc",
-      "source": "FDA",
-      "category": "food",
-      "title": "No Brand Dried Croaker Fish Recalled",
-      "reason": "Potential contamination with Clostridium Botulinum",
-      "brand": "No Brand",
-      "company": "Prime Food Processing LLC",
-      "product": "Dried Croaker Fish",
-      "date": "2026-11-23",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-croaker-fish",
-      "score": 36
-    },
-    {
-      "id": "FDA-2026-11-23-no-brand-dried-herring-fish-prime-food-processing-llc",
-      "source": "FDA",
-      "category": "food",
-      "title": "No Brand Dried Herring Fish Recalled",
-      "reason": "Potential contamination with Clostridium Botulinum",
-      "brand": "No Brand",
-      "company": "Prime Food Processing LLC",
-      "product": "Dried Herring Fish",
-      "date": "2026-11-23",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish",
-      "score": 36
     }
   ]
 }
