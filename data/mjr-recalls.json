@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-04T23:19:12.319Z",
+  "generated": "2026-12-05T07:58:58.722Z",
   "version": "2.4",
   "newestDate": "2026-12-04",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1114
+      "count": 1115
     },
     "CPSC": {
       "ok": true,
@@ -14,7 +14,7 @@
     },
     "USDA": {
       "ok": true,
-      "count": 2036
+      "count": 2037
     },
     "NHTSA": {
       "ok": true,
@@ -71,7 +71,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V765000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V765-0225.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V765000",
       "score": 160
     },
     {
@@ -172,7 +172,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V748000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V748-9000.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V748000",
       "score": 142
     },
     {
@@ -259,20 +259,20 @@
       "score": 135
     },
     {
-      "id": "USDA-2026-12-02-century-packing-corp-recalls-chicken-vienna-sausage-products-containin",
+      "id": "USDA-2026-12-04-fsis-issues-public-health-alert-for-ready-to-eat-sweet-italian-chicken",
       "source": "USDA",
       "category": "food",
-      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient…",
-      "reason": "Import Violation",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to…",
+      "reason": "Misbranding,Unreported Allergens",
       "brand": "",
-      "company": "Century Packing Corp.",
+      "company": "Amylu Foods, LLC",
       "product": "",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "http://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
-      "score": 64
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-not-ready-eat-ham-croquette-product-due-misbranding",
+      "score": 70
     },
     {
       "id": "NHTSA-26V690000",
@@ -373,7 +373,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V778000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V778-0845.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V778000",
       "score": 105
     },
     {
@@ -560,7 +560,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V726000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V726-1756.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V726000",
       "score": 95
     },
     {
@@ -594,7 +594,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V691000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V691-7161.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V691000",
       "score": 95
     },
     {
@@ -679,7 +679,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V775000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V775-8219.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V775000",
       "score": 85
     },
     {
@@ -696,7 +696,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V773000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V773-6406.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V773000",
       "score": 85
     },
     {
@@ -713,7 +713,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E088000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E088-8455.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E088000",
       "score": 85
     },
     {
@@ -798,7 +798,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V688000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V688-0857.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V688000",
       "score": 85
     },
     {
@@ -1004,6 +1004,22 @@
       "score": 71
     },
     {
+      "id": "FDA-2026-12-04-augason-farms-dehydrated-vegetable-medley-blend-net-wt-32-5-oz-2lb-0-5",
+      "source": "FDA",
+      "category": "food",
+      "title": "Augason Farms Dehydrated Vegetable Medley Blend, Recalled",
+      "reason": "Undeclared wheat allergen",
+      "brand": "Augason Farms",
+      "company": "Blue Chip Group",
+      "product": "Dehydrated Vegetable Medley Blend, Net Wt. 32.5 oz (2lb. 0.5oz) 920 g",
+      "date": "2026-12-04",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 70
+    },
+    {
       "id": "FDA-2026-12-03-raw-shrooms-rest-blend-gummies-raw-shrooms",
       "source": "FDA",
       "category": "food",
@@ -1152,7 +1168,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E076000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E076-8231.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E076000",
       "score": 67
     },
     {
@@ -1205,6 +1221,22 @@
       "majorBrand": false,
       "url": "https://www.cpsc.gov/Recalls/2027/Baby-Brezza-Enterprises-Recalls-SuperFast-Sterilizer-Dryers-Due-to-Overheating-and-Burn-Hazards",
       "score": 65
+    },
+    {
+      "id": "USDA-2026-12-02-century-packing-corp-recalls-chicken-vienna-sausage-products-containin",
+      "source": "USDA",
+      "category": "food",
+      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient…",
+      "reason": "Import Violation",
+      "brand": "",
+      "company": "Century Packing Corp.",
+      "product": "",
+      "date": "2026-12-02",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fsis.usda.gov/index%2ephp/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+      "score": 64
     },
     {
       "id": "NHTSA-26E084000",
@@ -1305,7 +1337,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V766000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V766-7165.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V766000",
       "score": 63
     },
     {
@@ -1457,7 +1489,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E080000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E080-3668.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E080000",
       "score": 55
     },
     {
@@ -1678,6 +1710,22 @@
       "score": 50
     },
     {
+      "id": "FDA-2026-11-24-gsms-ibuprofen-800-mg-tablets-golden-state-medical-supply-inc",
+      "source": "FDA",
+      "category": "health",
+      "title": "GSMS Ibuprofen 800 mg Tablets Recalled",
+      "reason": "Potential contamination with aluminum particulate.",
+      "brand": "GSMS",
+      "company": "Golden State Medical Supply, Inc.",
+      "product": "Ibuprofen 800 mg Tablets",
+      "date": "2026-11-24",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
+      "score": 48
+    },
+    {
       "id": "FDA-2026-11-24-par-pharmaceutical-and-endo-usa-injectable-drug-products-par-health",
       "source": "FDA",
       "category": "health",
@@ -1691,22 +1739,6 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-certain-lots-six-injectable-drug-products-due-presence",
-      "score": 48
-    },
-    {
-      "id": "FDA-2026-11-24-gsms-ibuprofen-800-mg-tablets-golden-state-medical-supply-inc",
-      "source": "FDA",
-      "category": "health",
-      "title": "GSMS Ibuprofen 800 mg Tablets Recalled",
-      "reason": "Potential contamination with aluminum particulate.",
-      "brand": "GSMS",
-      "company": "Golden State Medical Supply, Inc.",
-      "product": "Ibuprofen 800 mg Tablets",
-      "date": "2026-11-24",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 48
     },
     {
@@ -2005,40 +2037,6 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
-      "score": 40
-    },
-    {
-      "id": "CPSC-11040-nti-and-htp-brand-gas-boilers-recalled-due-to-risk-of-serious-injury-o",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "NTI and HTP Brand Gas Boilers Recalled Due to Risk of Serious Injury or Death from Fire, Carbon…",
-      "reason": "The condensate dish inside the boiler can crack during a delayed ignition, allowing unburned gas to build up inside the sealed cabinet. If the gas ignites, the front cover can suddenly detach, posing a risk of serious…",
-      "brand": "Ariston Canada Inc. (Formerly NTI Boilers Inc.), of Canada",
-      "company": "Ariston Canada Inc. (Formerly NTI Boilers Inc.), of Canada",
-      "retailers": "Sold At: Independent heating and plumbing contractors and wholesale distributors nationwide from May 2021 through July 2026 for between $3,200 and $7,700.",
-      "product": "NTI and HTP residential gas boilers",
-      "date": "2026-10-29",
-      "units": 4726,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/NTI-and-HTP-Brand-Gas-Boilers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Carbon-Monoxide-CO-Poisoning-and-Impact-Hazards-Manufactured-by-Ariston-formerly-NTI-Boilers",
-      "score": 40
-    },
-    {
-      "id": "CPSC-11030-costway-recalls-convertible-high-chairs-due-to-risk-of-serious-injury-",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Costway Recalls Convertible High Chairs Due to Risk of Serious Injury or Death from Entrapment and Fall…",
-      "reason": "The convertible high chairs violate the mandatory safety standard for high chairs because they do not contain a passive restraint system and a child can slip through the opening between the feeding tray and seat and…",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Walmart and Target stores nationwide and online at Costway.com from May 2023 through July 2026 for between $84 and $100., Goplus Corporation, dba Costway, of Fontana, California",
-      "product": "Costway Convertible High Chairs",
-      "date": "2026-10-22",
-      "units": 3332,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/Costway-Recalls-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Fall-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
       "score": 40
     }
   ]
