@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-05T17:16:52.146Z",
+  "generated": "2026-12-06T01:50:33.066Z",
   "version": "2.4",
   "newestDate": "2026-12-05",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1115
+      "count": 1132
     },
     "CPSC": {
       "ok": true,
@@ -14,7 +14,7 @@
     },
     "USDA": {
       "ok": true,
-      "count": 2036
+      "count": 2037
     },
     "NHTSA": {
       "ok": true,
@@ -242,6 +242,22 @@
       "score": 93
     },
     {
+      "id": "USDA-2026-12-04-fsis-issues-public-health-alert-for-ready-to-eat-sweet-italian-chicken",
+      "source": "USDA",
+      "category": "food",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to…",
+      "reason": "Misbranding,Unreported Allergens",
+      "brand": "",
+      "company": "Amylu Foods, LLC",
+      "product": "",
+      "date": "2026-12-04",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-not-ready-eat-ham-croquette-product-due-misbranding",
+      "score": 70
+    },
+    {
       "id": "NHTSA-26V772000",
       "source": "NHTSA",
       "category": "consumer",
@@ -257,22 +273,6 @@
       "campaign": "26V772000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V772-4096.pdf",
       "score": 123
-    },
-    {
-      "id": "FDA-2026-11-30-kind-oats-honey-with-toasted-coconut-granola-17-oz-yellow-and-black-pa",
-      "source": "FDA",
-      "category": "food",
-      "title": "KIND Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging Recalled",
-      "reason": "Potential Undeclared Peanut Allergen",
-      "brand": "KIND",
-      "company": "Mars, inc.",
-      "product": "Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging",
-      "date": "2026-11-30",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-      "score": 78
     },
     {
       "id": "NHTSA-26V781000",
@@ -734,6 +734,22 @@
       "score": 82
     },
     {
+      "id": "FDA-2026-11-30-kind-oats-honey-with-toasted-coconut-granola-17-oz-yellow-and-black-pa",
+      "source": "FDA",
+      "category": "food",
+      "title": "KIND Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging Recalled",
+      "reason": "Potential Undeclared Peanut Allergen",
+      "brand": "KIND",
+      "company": "Mars, inc.",
+      "product": "Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging",
+      "date": "2026-11-30",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "score": 78
+    },
+    {
       "id": "NHTSA-26V761000",
       "source": "NHTSA",
       "category": "consumer",
@@ -916,7 +932,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
       "score": 70
     },
     {
@@ -1286,7 +1302,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+      "url": "http://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
       "score": 58
     },
     {
@@ -1896,22 +1912,6 @@
       "score": 37
     },
     {
-      "id": "FDA-2026-11-24-gsms-ibuprofen-800-mg-tablets-golden-state-medical-supply-inc",
-      "source": "FDA",
-      "category": "health",
-      "title": "GSMS Ibuprofen 800 mg Tablets Recalled",
-      "reason": "Potential contamination with aluminum particulate.",
-      "brand": "GSMS",
-      "company": "Golden State Medical Supply, Inc.",
-      "product": "Ibuprofen 800 mg Tablets",
-      "date": "2026-11-24",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
-      "score": 36
-    },
-    {
       "id": "FDA-2026-11-24-par-pharmaceutical-and-endo-usa-injectable-drug-products-par-health",
       "source": "FDA",
       "category": "health",
@@ -1920,6 +1920,22 @@
       "brand": "Par Pharmaceutical and Endo USA",
       "company": "Par Health",
       "product": "Injectable Drug Products",
+      "date": "2026-11-24",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 36
+    },
+    {
+      "id": "FDA-2026-11-24-gsms-ibuprofen-800-mg-tablets-golden-state-medical-supply-inc",
+      "source": "FDA",
+      "category": "health",
+      "title": "GSMS Ibuprofen 800 mg Tablets Recalled",
+      "reason": "Potential contamination with aluminum particulate.",
+      "brand": "GSMS",
+      "company": "Golden State Medical Supply, Inc.",
+      "product": "Ibuprofen 800 mg Tablets",
       "date": "2026-11-24",
       "units": 0,
       "pet": false,
@@ -2018,22 +2034,6 @@
       "company": "Rocky Mountain Nutrition, LLC",
       "product": "Santa Cruz Paleo Pineapple Caffeine and Island Punch Caffeine Pre-Workout Powder",
       "date": "2026-11-18",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "score": 36
-    },
-    {
-      "id": "FDA-2026-11-17-naia-chocolate-banana-bar-sorbetto-naia-inc",
-      "source": "FDA",
-      "category": "food",
-      "title": "Naia Chocolate Banana Bar Sorbetto Recalled",
-      "reason": "Undeclared Allergen – milk, eggs, tree nut (pistachio)",
-      "brand": "Naia",
-      "company": "Naia, Inc.",
-      "product": "Chocolate Banana Bar Sorbetto",
-      "date": "2026-11-17",
       "units": 0,
       "pet": false,
       "majorBrand": false,
