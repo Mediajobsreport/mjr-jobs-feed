@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T13:47:29.020Z",
+  "generated": "2026-12-06T22:49:28.770Z",
   "version": "2.4",
   "newestDate": "2026-12-05",
   "stale": false,
@@ -1451,7 +1451,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "http://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
       "score": 50
     },
     {
