@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-06T22:49:28.770Z",
+  "generated": "2026-12-07T08:22:45.390Z",
   "version": "2.4",
   "newestDate": "2026-12-05",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1132
+      "count": 1115
     },
     "CPSC": {
       "ok": true,
@@ -82,7 +82,7 @@
       "reason": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4…",
       "brand": "BMW",
       "company": "BMW of North America, LLC",
-      "product": "X4, 528XI, 528I, X5, 228I, 228XI, 328XI, 328I",
+      "product": "528XI, 528I, X5, 228I, 228XI, X4, 328XI, 328I",
       "date": "2026-11-04",
       "units": 720796,
       "pet": false,
@@ -112,11 +112,11 @@
       "id": "NHTSA-26V721000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Acura Vehicles Recalled",
+      "title": "Honda Vehicles Recalled",
       "reason": "Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2022-2024 Acura MDX, and 2023-2025 Pilot vehicles. The software for the electric power steering (EPS) assist may cause the EPS system to enter…",
-      "brand": "Acura",
+      "brand": "Honda",
       "company": "Honda (American Honda Motor Co.)",
-      "product": "Tlx, Pilot, Mdx",
+      "product": "Pilot, Tlx, Mdx",
       "date": "2026-10-29",
       "units": 635808,
       "pet": false,
@@ -242,20 +242,20 @@
       "score": 107
     },
     {
-      "id": "NHTSA-26V781000",
+      "id": "NHTSA-26V772000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Ford Vehicles Recalled",
-      "reason": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces. 56,384…",
-      "brand": "Ford",
-      "company": "Ford Motor Company",
-      "product": "Transit, Explorer",
+      "title": "Jeep Compass Vehicles Recalled",
+      "reason": "Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire…",
+      "brand": "Jeep",
+      "company": "Chrysler (FCA US, LLC)",
+      "product": "Compass",
       "date": "2026-11-24",
-      "units": 56384,
+      "units": 81541,
       "pet": false,
       "majorBrand": true,
-      "campaign": "26V781000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V781-7294.pdf",
+      "campaign": "26V772000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V772-4096.pdf",
       "score": 123
     },
     {
@@ -275,20 +275,20 @@
       "score": 64
     },
     {
-      "id": "NHTSA-26V772000",
+      "id": "NHTSA-26V781000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Jeep Compass Vehicles Recalled",
-      "reason": "Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire…",
-      "brand": "Jeep",
-      "company": "Chrysler (FCA US, LLC)",
-      "product": "Compass",
+      "title": "Ford Vehicles Recalled",
+      "reason": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces. 56,384…",
+      "brand": "Ford",
+      "company": "Ford Motor Company",
+      "product": "Explorer, Transit",
       "date": "2026-11-24",
-      "units": 81541,
+      "units": 56384,
       "pet": false,
       "majorBrand": true,
-      "campaign": "26V772000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V772-4096.pdf",
+      "campaign": "26V781000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V781-7294.pdf",
       "score": 123
     },
     {
@@ -305,7 +305,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V756000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V756-7526.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V756000",
       "score": 113
     },
     {
@@ -339,7 +339,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V750000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V750-5940.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V750000",
       "score": 105
     },
     {
@@ -356,7 +356,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V727000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V727-7124.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V727000",
       "score": 105
     },
     {
@@ -390,7 +390,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V774000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V774000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V774-9157.pdf",
       "score": 103
     },
     {
@@ -560,7 +560,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V790000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V790000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V790-4878.pdf",
       "score": 85
     },
     {
@@ -577,7 +577,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V777000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V777000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V777-3684.pdf",
       "score": 85
     },
     {
@@ -594,7 +594,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V749000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V749000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V749-2638.pdf",
       "score": 85
     },
     {
@@ -802,6 +802,23 @@
       "score": 73
     },
     {
+      "id": "NHTSA-26V775000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "BMW Vehicles Recalled",
+      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil. 3 vehicles or units may be affected.",
+      "brand": "BMW",
+      "company": "BMW of North America, LLC",
+      "product": "M3 Competition, M4 Competition",
+      "date": "2026-11-24",
+      "units": 3,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26V775000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V775-8219.pdf",
+      "score": 73
+    },
+    {
       "id": "NHTSA-26E088000",
       "source": "NHTSA",
       "category": "consumer",
@@ -809,7 +826,7 @@
       "reason": "Ford Motor Company (Ford) is recalling certain Integrated Park Modules (IPM) with part number PZ18-7P236-MC, and certain HF55 transmissions with part number PZ18-7000-FC, sold as replacement parts for 2024-2027 Lincoln…",
       "brand": "Ford Accessory Parts",
       "company": "Ford Motor Company",
-      "product": "Integrated Park Module, HF55 Transmission",
+      "product": "HF55 Transmission, Integrated Park Module",
       "date": "2026-11-24",
       "units": 151,
       "pet": false,
@@ -833,23 +850,6 @@
       "majorBrand": true,
       "campaign": "26V776000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V776-8664.pdf",
-      "score": 73
-    },
-    {
-      "id": "NHTSA-26V775000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "BMW Vehicles Recalled",
-      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil. 3 vehicles or units may be affected.",
-      "brand": "BMW",
-      "company": "BMW of North America, LLC",
-      "product": "M3 Competition, M4 Competition",
-      "date": "2026-11-24",
-      "units": 3,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V775000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V775-8219.pdf",
       "score": 73
     },
     {
@@ -982,7 +982,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V746000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V746000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V746-1563.pdf",
       "score": 67
     },
     {
@@ -999,7 +999,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V732000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V732-3786.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V732000",
       "score": 67
     },
     {
@@ -1088,23 +1088,6 @@
       "score": 63
     },
     {
-      "id": "NHTSA-26V757000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "BMW Vehicles Recalled",
-      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 M4 Convertible, and 430i, 430i xDrive, M440i, M440i xDrive convertible vehicles. The rearview mirror may be insufficiently attached. During a crash, the front…",
-      "brand": "BMW",
-      "company": "BMW of North America, LLC",
-      "product": "430I Xdrive Convertible, M4 Competition Xdrive Convertible, 430I Convertible, M440I Convertible, M440I Xdrive Convertible",
-      "date": "2026-11-19",
-      "units": 83,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V757000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V757-5441.pdf",
-      "score": 63
-    },
-    {
       "id": "NHTSA-26E084000",
       "source": "NHTSA",
       "category": "consumer",
@@ -1152,7 +1135,24 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V758000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V758000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V758-6215.pdf",
+      "score": 63
+    },
+    {
+      "id": "NHTSA-26V757000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "BMW Vehicles Recalled",
+      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 M4 Convertible, and 430i, 430i xDrive, M440i, M440i xDrive convertible vehicles. The rearview mirror may be insufficiently attached. During a crash, the front…",
+      "brand": "BMW",
+      "company": "BMW of North America, LLC",
+      "product": "M440I Convertible, 430I Convertible, 430I Xdrive Convertible, M4 Competition Xdrive Convertible, M440I Xdrive Convertible",
+      "date": "2026-11-19",
+      "units": 83,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26V757000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V757-5441.pdf",
       "score": 63
     },
     {
@@ -1331,7 +1331,7 @@
       "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 i7 50xDrive, i7 60xDrive, 2026-2027 i5 xDrive40, i5 eDrive40, and i5 M60 vehicles. The high voltage battery charging software may be incorrect. 286 vehicles or…",
       "brand": "BMW",
       "company": "BMW of North America, LLC",
-      "product": "I5 M60 Xdrive, I7 XDRIVE60, I7 XDRIVE50, I5 XDRIVE40, I5 EDRIVE40",
+      "product": "I5 XDRIVE40, I5 EDRIVE40, I5 M60 Xdrive, I7 XDRIVE50, I7 XDRIVE60",
       "date": "2026-11-04",
       "units": 286,
       "pet": false,
@@ -1354,7 +1354,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V725000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V725000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V725-3904.pdf",
       "score": 55
     },
     {
@@ -1451,7 +1451,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+      "url": "http://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
       "score": 50
     },
     {
@@ -1619,7 +1619,7 @@
       "pet": false,
       "majorBrand": false,
       "campaign": "26V792000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V792-6717.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V792000",
       "score": 42
     },
     {
@@ -1776,22 +1776,6 @@
       "score": 37
     },
     {
-      "id": "FDA-2026-11-24-par-pharmaceutical-and-endo-usa-injectable-drug-products-par-health",
-      "source": "FDA",
-      "category": "health",
-      "title": "Par Pharmaceutical and Endo USA Injectable Drug Products Recalled",
-      "reason": "Due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum.",
-      "brand": "Par Pharmaceutical and Endo USA",
-      "company": "Par Health",
-      "product": "Injectable Drug Products",
-      "date": "2026-11-24",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-certain-lots-six-injectable-drug-products-due-presence",
-      "score": 36
-    },
-    {
       "id": "FDA-2026-11-24-gsms-ibuprofen-800-mg-tablets-golden-state-medical-supply-inc",
       "source": "FDA",
       "category": "health",
@@ -1800,6 +1784,22 @@
       "brand": "GSMS",
       "company": "Golden State Medical Supply, Inc.",
       "product": "Ibuprofen 800 mg Tablets",
+      "date": "2026-11-24",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
+      "score": 36
+    },
+    {
+      "id": "FDA-2026-11-24-par-pharmaceutical-and-endo-usa-injectable-drug-products-par-health",
+      "source": "FDA",
+      "category": "health",
+      "title": "Par Pharmaceutical and Endo USA Injectable Drug Products Recalled",
+      "reason": "Due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum.",
+      "brand": "Par Pharmaceutical and Endo USA",
+      "company": "Par Health",
+      "product": "Injectable Drug Products",
       "date": "2026-11-24",
       "units": 0,
       "pet": false,
@@ -2019,20 +2019,20 @@
       "score": 30
     },
     {
-      "id": "NHTSA-26V786000",
+      "id": "NHTSA-26V784000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Ic Bus Evsb Vehicles Recalled",
-      "reason": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power. 2,286 vehicles or units may be affected.",
-      "brand": "Ic Bus",
-      "company": "International Motors, LLC",
-      "product": "Evsb",
+      "title": "Zeekr Rt (ojai) Vehicles Recalled",
+      "reason": "Zeekr intelligent Technology US, LLC (Zeekr) is recalling certain 2026 RT (Ojai) vehicles. The third brake light may be too bright. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle…",
+      "brand": "Zeekr",
+      "company": "ZEEKR TECHNOLOGY US, LLC",
+      "product": "Rt (ojai)",
       "date": "2026-11-25",
-      "units": 2286,
+      "units": 2577,
       "pet": false,
       "majorBrand": false,
-      "campaign": "26V786000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V786-0662.pdf",
+      "campaign": "26V784000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V784-2368.pdf",
       "score": 30
     }
   ]
