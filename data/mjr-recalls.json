@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-07T08:22:45.390Z",
+  "generated": "2026-12-08T02:07:32.479Z",
   "version": "2.4",
-  "newestDate": "2026-12-05",
+  "newestDate": "2026-12-07",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1115
+      "count": 1134
     },
     "CPSC": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "NHTSA": {
       "ok": true,
-      "count": 105
+      "count": 100
     }
   },
   "count": 120,
@@ -58,6 +58,22 @@
       "score": 160
     },
     {
+      "id": "FDA-2026-12-07-millville-malt-o-meal-great-value-mom-s-best-cereals-chestnut-hill-ama",
+      "source": "FDA",
+      "category": "food",
+      "title": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden…",
+      "reason": "Due to a Potential Choking Hazard",
+      "brand": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,",
+      "company": "Post Consumer Brands",
+      "product": "Cereal",
+      "date": "2026-12-07",
+      "units": 0,
+      "pet": false,
+      "majorBrand": true,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+      "score": 150
+    },
+    {
       "id": "CPSC-11080-fantasia-trading-recalls-ankerwork-speakers-due-to-risk-of-serious-inj",
       "source": "CPSC",
       "category": "consumer",
@@ -72,7 +88,7 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
-      "score": 151
+      "score": 143
     },
     {
       "id": "NHTSA-26V733000",
@@ -92,23 +108,6 @@
       "score": 152
     },
     {
-      "id": "CPSC-11083-yucenan-recalls-sonew-hair-dryers-due-to-risk-of-serious-injury-or-dea",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution;…",
-      "reason": "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of…",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold Online At: Amazon.com from September 2026 to October 2026 for about $30., Wuhan Youchen'an Network Technology Co., Ltd. dba Yucenan, of China",
-      "product": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
-      "date": "2026-12-03",
-      "units": 1000,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
-      "score": 133
-    },
-    {
       "id": "NHTSA-26V721000",
       "source": "NHTSA",
       "category": "consumer",
@@ -124,6 +123,23 @@
       "campaign": "26V721000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V721-7592.pdf",
       "score": 152
+    },
+    {
+      "id": "CPSC-11083-yucenan-recalls-sonew-hair-dryers-due-to-risk-of-serious-injury-or-dea",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution;…",
+      "reason": "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of…",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold Online At: Amazon.com from September 2026 to October 2026 for about $30., Wuhan Youchen'an Network Technology Co., Ltd. dba Yucenan, of China",
+      "product": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+      "date": "2026-12-03",
+      "units": 1000,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+      "score": 125
     },
     {
       "id": "NHTSA-26V748000",
@@ -156,7 +172,7 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
-      "score": 109
+      "score": 103
     },
     {
       "id": "CPSC-11081-harppa-expands-recall-of-convertible-high-chairs-due-to-risk-of-seriou",
@@ -173,7 +189,7 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
-      "score": 116
+      "score": 108
     },
     {
       "id": "FDA-2026-10-30-365-whole-foods-market-standardized-full-spectrum-blend-ashwagandha-ca",
@@ -209,22 +225,6 @@
       "score": 108
     },
     {
-      "id": "FDA-2026-11-27-oc-raw-freeze-dried-chicken-hearts-ocpp-llc",
-      "source": "FDA",
-      "category": "food",
-      "title": "OC Raw Freeze Dried Chicken Hearts Recalled",
-      "reason": "Potential to be contaminated with Salmonella",
-      "brand": "OC Raw",
-      "company": "OCPP, LLC",
-      "product": "Freeze Dried Chicken Hearts",
-      "date": "2026-11-27",
-      "units": 0,
-      "pet": true,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
-      "score": 93
-    },
-    {
       "id": "CPSC-11060-allstar-recalls-sharper-image-tabletop-and-infinity-fire-pits-due-to-r",
       "source": "CPSC",
       "category": "consumer",
@@ -242,6 +242,22 @@
       "score": 107
     },
     {
+      "id": "FDA-2026-12-07-rabbit-creek-rabbit-creek-premium-baking-butterscotch-cookie-mix-sunfl",
+      "source": "FDA",
+      "category": "food",
+      "title": "Rabbit Creek Rabbit Creek Premium Baking Butterscotch Cookie Mix Recalled",
+      "reason": "Due to Undeclared Peanut",
+      "brand": "Rabbit Creek",
+      "company": "Sunflower Food Company",
+      "product": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
+      "date": "2026-12-07",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 98
+    },
+    {
       "id": "NHTSA-26V772000",
       "source": "NHTSA",
       "category": "consumer",
@@ -257,22 +273,6 @@
       "campaign": "26V772000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V772-4096.pdf",
       "score": 123
-    },
-    {
-      "id": "USDA-2026-12-04-fsis-issues-public-health-alert-for-ready-to-eat-sweet-italian-chicken",
-      "source": "USDA",
-      "category": "food",
-      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to…",
-      "reason": "Misbranding,Unreported Allergens",
-      "brand": "",
-      "company": "Amylu Foods, LLC",
-      "product": "",
-      "date": "2026-12-04",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-not-ready-eat-ham-croquette-product-due-misbranding",
-      "score": 64
     },
     {
       "id": "NHTSA-26V781000",
@@ -309,23 +309,6 @@
       "score": 113
     },
     {
-      "id": "CPSC-11084-hunt-arsenal-recalls-climbing-stick-aiders-due-to-risk-of-serious-inju",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
-      "reason": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Scheels, Bass Pro Shops and sporting goods stores nationwide and online at huntarsenal.com and MidwayUSA.com, June 2026 through October 2026 for between $59 and $69.",
-      "product": "MAXX STEP Double and Triple Climbing Stick Aiders",
-      "date": "2026-12-03",
-      "units": 8280,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
-      "score": 106
-    },
-    {
       "id": "NHTSA-26V750000",
       "source": "NHTSA",
       "category": "consumer",
@@ -339,7 +322,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V750000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V750000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V750-5940.pdf",
       "score": 105
     },
     {
@@ -356,7 +339,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V727000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V727000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V727-7124.pdf",
       "score": 105
     },
     {
@@ -409,6 +392,23 @@
       "majorBrand": false,
       "url": "https://www.cpsc.gov/Recalls/2027/Little-Giant-Recalls-Ladders-with-Rapid-Locks-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
       "score": 100
+    },
+    {
+      "id": "CPSC-11084-hunt-arsenal-recalls-climbing-stick-aiders-due-to-risk-of-serious-inju",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
+      "reason": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Scheels, Bass Pro Shops and sporting goods stores nationwide and online at huntarsenal.com and MidwayUSA.com, June 2026 through October 2026 for between $59 and $69.",
+      "product": "MAXX STEP Double and Triple Climbing Stick Aiders",
+      "date": "2026-12-03",
+      "units": 8280,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "score": 98
     },
     {
       "id": "CPSC-11068-che-us-recalls-magnetic-robot-toys-due-to-risk-of-serious-injury-or-de",
@@ -477,6 +477,22 @@
       "campaign": "26V726000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V726-1756.pdf",
       "score": 95
+    },
+    {
+      "id": "FDA-2026-11-27-oc-raw-freeze-dried-chicken-hearts-ocpp-llc",
+      "source": "FDA",
+      "category": "food",
+      "title": "OC Raw Freeze Dried Chicken Hearts Recalled",
+      "reason": "Potential to be contaminated with Salmonella",
+      "brand": "OC Raw",
+      "company": "OCPP, LLC",
+      "product": "Freeze Dried Chicken Hearts",
+      "date": "2026-11-27",
+      "units": 0,
+      "pet": true,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
+      "score": 93
     },
     {
       "id": "CPSC-11079-zero-motorcycles-recalls-zero-off-road-motorcycles-due-to-risk-of-seri",
@@ -632,23 +648,6 @@
       "score": 85
     },
     {
-      "id": "NHTSA-26V701000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Dodge Durango Vehicles Recalled",
-      "reason": "Chrysler (FCA US, LLC) is recalling certain 2026 Dodge Durango vehicles. The terminals in the tail light wiring harness may be damaged and cause the tail lights to fail. As such, these vehicles fail to comply with the…",
-      "brand": "Dodge",
-      "company": "Chrysler (FCA US, LLC)",
-      "product": "Durango",
-      "date": "2026-10-22",
-      "units": 13330,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V701000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V701-2086.pdf",
-      "score": 85
-    },
-    {
       "id": "CPSC-11047-kikea-store-recalls-x-vesolje-nursing-pillows-due-to-risk-of-serious-i",
       "source": "CPSC",
       "category": "consumer",
@@ -715,23 +714,6 @@
       "majorBrand": false,
       "url": "https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0",
       "score": 82
-    },
-    {
-      "id": "CPSC-11085-teton-outfitters-recalls-509-and-509-for-polaris-youth-tactical-2-0-he",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious…",
-      "reason": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold Online At: Ride509.com and Polaris.com and at 509 and Polaris dealers nationwide from January 2022 through August 2026 for between $110 and $130.",
-      "product": "509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
-      "date": "2026-12-03",
-      "units": 8680,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
-      "score": 78
     },
     {
       "id": "NHTSA-26V761000",
@@ -887,19 +869,20 @@
       "score": 71
     },
     {
-      "id": "FDA-2026-12-05-augason-farm-dehydrated-vegetable-medley-blend-net-wt-32-5-oz-2lb-0-5o",
-      "source": "FDA",
-      "category": "food",
-      "title": "Augason Farm Dehydrated Vegetable Medley Blend, Recalled",
-      "reason": "Undeclared wheat allergen",
-      "brand": "Augason Farm",
-      "company": "Blue Chip Group AF",
-      "product": "Dehydrated Vegetable Medley Blend, Net Wt. 32.5 oz (2lb. 0.5oz) 920 g",
-      "date": "2026-12-05",
-      "units": 0,
+      "id": "CPSC-11085-teton-outfitters-recalls-509-and-509-for-polaris-youth-tactical-2-0-he",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious…",
+      "reason": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold Online At: Ride509.com and Polaris.com and at 509 and Polaris dealers nationwide from January 2022 through August 2026 for between $110 and $130.",
+      "product": "509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
+      "date": "2026-12-03",
+      "units": 8680,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+      "url": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
       "score": 70
     },
     {
@@ -934,22 +917,6 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
       "score": 70
-    },
-    {
-      "id": "FDA-2026-12-01-tzed-tiletamine-and-zolazepam-for-injection-100mg-ml-5-ml-vials-dechra",
-      "source": "FDA",
-      "category": "health",
-      "title": "Tzed Tiletamine and zolazepam for injection, 100mg/mL, 5 mL vials Recalled",
-      "reason": "Due to a Potential Presence of Particulate Matter",
-      "brand": "Tzed",
-      "company": "Dechra Veterinary Products, LLC",
-      "product": "Tiletamine and zolazepam for injection, 100mg/mL, 5 mL vials",
-      "date": "2026-12-01",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
-      "score": 68
     },
     {
       "id": "CPSC-11042-yinklev-recalls-jocoevol-6-drawer-dressers-due-to-risk-of-serious-inju",
@@ -999,24 +966,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V732000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V732000",
-      "score": 67
-    },
-    {
-      "id": "NHTSA-26E076000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Mopar Tail Light Assembly Vehicles Recalled",
-      "reason": "Chrysler (FCA US, LLC) is recalling certain MOPAR tail lights with part numbers 68272126AC, and 68272127AC. The terminals in the tail light wiring harness may be damaged and cause the tail lights to fail. As such, this…",
-      "brand": "Mopar",
-      "company": "Chrysler (FCA US, LLC)",
-      "product": "Tail Light Assembly",
-      "date": "2026-10-22",
-      "units": 2921,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26E076000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E076-8231.pdf",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V732-3786.pdf",
       "score": 67
     },
     {
@@ -1052,6 +1002,22 @@
       "majorBrand": false,
       "url": "https://www.cpsc.gov/Recalls/2027/Baby-Brezza-Enterprises-Recalls-SuperFast-Sterilizer-Dryers-Due-to-Overheating-and-Burn-Hazards",
       "score": 65
+    },
+    {
+      "id": "FDA-2026-12-05-augason-farm-dehydrated-vegetable-medley-blend-net-wt-32-5-oz-2lb-0-5o",
+      "source": "FDA",
+      "category": "food",
+      "title": "Augason Farm Dehydrated Vegetable Medley Blend, Recalled",
+      "reason": "Undeclared wheat allergen",
+      "brand": "Augason Farm",
+      "company": "Blue Chip Group AF",
+      "product": "Dehydrated Vegetable Medley Blend, Net Wt. 32.5 oz (2lb. 0.5oz) 920 g",
+      "date": "2026-12-05",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+      "score": 64
     },
     {
       "id": "NHTSA-26V760000",
@@ -1206,36 +1172,35 @@
       "score": 63
     },
     {
-      "id": "FDA-2026-12-03-raw-shrooms-rest-blend-gummies-raw-shrooms",
+      "id": "FDA-2026-12-01-tzed-tiletamine-and-zolazepam-for-injection-100mg-ml-5-ml-vials-dechra",
       "source": "FDA",
-      "category": "food",
-      "title": "Raw Shrooms Rest Blend Gummies Recalled",
-      "reason": "Contain Amanita muscaria.",
-      "brand": "Raw Shrooms",
-      "company": "Raw Shrooms",
-      "product": "Rest Blend Gummies",
-      "date": "2026-12-03",
+      "category": "health",
+      "title": "Tzed Tiletamine and zolazepam for injection, 100mg/mL, 5 mL vials Recalled",
+      "reason": "Due to a Potential Presence of Particulate Matter",
+      "brand": "Tzed",
+      "company": "Dechra Veterinary Products, LLC",
+      "product": "Tiletamine and zolazepam for injection, 100mg/mL, 5 mL vials",
+      "date": "2026-12-01",
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
-      "score": 58
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+      "score": 60
     },
     {
-      "id": "CPSC-11082-lemieux-recalls-children-s-horseback-riding-stirrups-due-to-risk-of-se",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
-      "reason": "The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the foot from coming free, even after the…",
+      "id": "USDA-2026-12-04-fsis-issues-public-health-alert-for-ready-to-eat-sweet-italian-chicken",
+      "source": "USDA",
+      "category": "food",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to…",
+      "reason": "Misbranding,Unreported Allergens",
       "brand": "",
-      "company": "",
-      "retailers": "Sold At: Equestrian retailers nationwide and at lemieux.com from February 2025 through November 2026 for about $240.",
-      "product": "LeMieux Junior Vector Balance Stirrups",
-      "date": "2026-12-03",
-      "units": 752,
+      "company": "Amylu Foods, LLC",
+      "product": "",
+      "date": "2026-12-04",
+      "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-not-ready-eat-ham-croquette-product-due-misbranding",
       "score": 58
     },
     {
@@ -1422,21 +1387,37 @@
       "score": 53
     },
     {
-      "id": "CPSC-11028-vqqq-gas-patio-heaters-recalled-due-to-risk-of-serious-injury-or-death",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "VQQQ Gas Patio Heaters Recalled Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
-      "reason": "Components on the recalled patio heaters can malfunction, causing gas to be released, posing a risk of serious injury or death from fire and burn hazards.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold Online At: Amazon.com from July 2024 through August 2026 for about $346., Shanxi Yuhe Sheng Maoyi Youxian Gongsi, dba VQQQ, of China",
-      "product": "VQQQ Natural Gas Patio Heaters",
-      "date": "2026-10-22",
-      "units": 100,
+      "id": "FDA-2026-12-03-raw-shrooms-rest-blend-gummies-raw-shrooms",
+      "source": "FDA",
+      "category": "food",
+      "title": "Raw Shrooms Rest Blend Gummies Recalled",
+      "reason": "Contain Amanita muscaria.",
+      "brand": "Raw Shrooms",
+      "company": "Raw Shrooms",
+      "product": "Rest Blend Gummies",
+      "date": "2026-12-03",
+      "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/VQQQ-Gas-Patio-Heaters-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
-      "score": 53
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+      "score": 50
+    },
+    {
+      "id": "CPSC-11082-lemieux-recalls-children-s-horseback-riding-stirrups-due-to-risk-of-se",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
+      "reason": "The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the foot from coming free, even after the…",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Equestrian retailers nationwide and at lemieux.com from February 2025 through November 2026 for about $240.",
+      "product": "LeMieux Junior Vector Balance Stirrups",
+      "date": "2026-12-03",
+      "units": 752,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+      "score": 50
     },
     {
       "id": "USDA-2026-12-02-century-packing-corp-recalls-chicken-vienna-sausage-products-containin",
@@ -1452,40 +1433,6 @@
       "pet": false,
       "majorBrand": false,
       "url": "http://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
-      "score": 50
-    },
-    {
-      "id": "NHTSA-26V793000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Entegra Vehicles Recalled",
-      "reason": "Jayco, Inc. (Jayco) is recalling certain 2024-2026 Entegra Anthem, Aspire, and 2025 Reatta XL recreational vehicles equipped with certain L9 diesel engines. The remote fuel filter hoses may separate from the fitting,…",
-      "brand": "Entegra",
-      "company": "Jayco, Inc.",
-      "product": "Anthem, Aspire, Reatta Xl",
-      "date": "2026-12-01",
-      "units": 142,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26V793000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V793-7529.pdf",
-      "score": 50
-    },
-    {
-      "id": "NHTSA-26V794000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Kme Vehicles Recalled",
-      "reason": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and…",
-      "brand": "Kme",
-      "company": "Kovatch Mobile Equipment Corp.",
-      "product": "Panther, Severe Service, Predator, Fc-94",
-      "date": "2026-12-01",
-      "units": 16,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26V794000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V794-2145.pdf",
       "score": 50
     },
     {
@@ -1520,23 +1467,6 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.cpsc.gov/Recalls/2027/Magnetopia-Recalls-Magnetic-Building-Cubes-and-Blocks-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard",
-      "score": 48
-    },
-    {
-      "id": "CPSC-11031-bamamon-recalls-led-projecting-finger-light-toys-due-to-risk-of-seriou",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "BAMAMON Recalls LED Projecting Finger Light Toys Due to Risk of Serious Injury or Death from Battery…",
-      "reason": "None reported.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Amazon.com from March 2025 through August 2026 for about $13 to $14., Shenzhen Maiduoduo Trading Technology Co., Ltd., dba Bamamon, of China",
-      "product": "Bamamon LED Projecting Finger Light Toys",
-      "date": "2026-10-22",
-      "units": 6533,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/BAMAMON-Recalls-LED-Projecting-Finger-Light-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
       "score": 48
     },
     {
@@ -1604,6 +1534,40 @@
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
       "score": 45
+    },
+    {
+      "id": "NHTSA-26V793000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Entegra Vehicles Recalled",
+      "reason": "Jayco, Inc. (Jayco) is recalling certain 2024-2026 Entegra Anthem, Aspire, and 2025 Reatta XL recreational vehicles equipped with certain L9 diesel engines. The remote fuel filter hoses may separate from the fitting,…",
+      "brand": "Entegra",
+      "company": "Jayco, Inc.",
+      "product": "Anthem, Aspire, Reatta Xl",
+      "date": "2026-12-01",
+      "units": 142,
+      "pet": false,
+      "majorBrand": false,
+      "campaign": "26V793000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V793-7529.pdf",
+      "score": 42
+    },
+    {
+      "id": "NHTSA-26V794000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Kme Vehicles Recalled",
+      "reason": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and…",
+      "brand": "Kme",
+      "company": "Kovatch Mobile Equipment Corp.",
+      "product": "Panther, Severe Service, Predator, Fc-94",
+      "date": "2026-12-01",
+      "units": 16,
+      "pet": false,
+      "majorBrand": false,
+      "campaign": "26V794000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V794-2145.pdf",
+      "score": 42
     },
     {
       "id": "NHTSA-26V792000",
@@ -1691,23 +1655,6 @@
       "score": 40
     },
     {
-      "id": "CPSC-11030-costway-recalls-convertible-high-chairs-due-to-risk-of-serious-injury-",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Costway Recalls Convertible High Chairs Due to Risk of Serious Injury or Death from Entrapment and Fall…",
-      "reason": "The convertible high chairs violate the mandatory safety standard for high chairs because they do not contain a passive restraint system and a child can slip through the opening between the feeding tray and seat and…",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Walmart and Target stores nationwide and online at Costway.com from May 2023 through July 2026 for between $84 and $100., Goplus Corporation, dba Costway, of Fontana, California",
-      "product": "Costway Convertible High Chairs",
-      "date": "2026-10-22",
-      "units": 3332,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/Costway-Recalls-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Fall-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
-      "score": 40
-    },
-    {
       "id": "NHTSA-26V762000",
       "source": "NHTSA",
       "category": "consumer",
@@ -1776,22 +1723,6 @@
       "score": 37
     },
     {
-      "id": "FDA-2026-11-24-gsms-ibuprofen-800-mg-tablets-golden-state-medical-supply-inc",
-      "source": "FDA",
-      "category": "health",
-      "title": "GSMS Ibuprofen 800 mg Tablets Recalled",
-      "reason": "Potential contamination with aluminum particulate.",
-      "brand": "GSMS",
-      "company": "Golden State Medical Supply, Inc.",
-      "product": "Ibuprofen 800 mg Tablets",
-      "date": "2026-11-24",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
-      "score": 36
-    },
-    {
       "id": "FDA-2026-11-24-par-pharmaceutical-and-endo-usa-injectable-drug-products-par-health",
       "source": "FDA",
       "category": "health",
@@ -1800,6 +1731,22 @@
       "brand": "Par Pharmaceutical and Endo USA",
       "company": "Par Health",
       "product": "Injectable Drug Products",
+      "date": "2026-11-24",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 36
+    },
+    {
+      "id": "FDA-2026-11-24-gsms-ibuprofen-800-mg-tablets-golden-state-medical-supply-inc",
+      "source": "FDA",
+      "category": "health",
+      "title": "GSMS Ibuprofen 800 mg Tablets Recalled",
+      "reason": "Potential contamination with aluminum particulate.",
+      "brand": "GSMS",
+      "company": "Golden State Medical Supply, Inc.",
+      "product": "Ibuprofen 800 mg Tablets",
       "date": "2026-11-24",
       "units": 0,
       "pet": false,
@@ -2033,6 +1980,57 @@
       "majorBrand": false,
       "campaign": "26V784000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V784-2368.pdf",
+      "score": 30
+    },
+    {
+      "id": "NHTSA-26V786000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Ic Bus Evsb Vehicles Recalled",
+      "reason": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power. 2,286 vehicles or units may be affected.",
+      "brand": "Ic Bus",
+      "company": "International Motors, LLC",
+      "product": "Evsb",
+      "date": "2026-11-25",
+      "units": 2286,
+      "pet": false,
+      "majorBrand": false,
+      "campaign": "26V786000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V786-0662.pdf",
+      "score": 30
+    },
+    {
+      "id": "NHTSA-26E089000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Tulsa Winch, Inc. Dp Winch Vehicles Recalled",
+      "reason": "Tulsa Winch, Inc. (TWG) is recalling certain DP Winch models 81130, 81132, 81133, 81134, and 81135 with part number 57152. The clutch may may have been manufactured incorrectly, resulting in the winch free spooling…",
+      "brand": "Tulsa Winch, Inc.",
+      "company": "Tulsa Winch, Inc.",
+      "product": "Dp Winch",
+      "date": "2026-11-24",
+      "units": 2842,
+      "pet": false,
+      "majorBrand": false,
+      "campaign": "26E089000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E089-4489.pdf",
+      "score": 30
+    },
+    {
+      "id": "NHTSA-26E078000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Hendrickson Steertek Nxt Vehicles Recalled",
+      "reason": "Hendrickson USA. L.L.C. (Hendrickson) is recalling certain STEERTEK NXT front steer axle assemblies. The huck collars may not have been properly connected to the mating pins. 14,238 vehicles or units may be affected.",
+      "brand": "Hendrickson",
+      "company": "Hendrickson USA. L.L.C.",
+      "product": "Steertek Nxt",
+      "date": "2026-11-11",
+      "units": 14238,
+      "pet": false,
+      "majorBrand": false,
+      "campaign": "26E078000",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E078000",
       "score": 30
     }
   ]
