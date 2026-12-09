@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-08T15:34:55.743Z",
+  "generated": "2026-12-09T01:54:44.625Z",
   "version": "2.4",
-  "newestDate": "2026-12-07",
+  "newestDate": "2026-12-08",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1134
+      "count": 1135
     },
     "CPSC": {
       "ok": true,
@@ -869,6 +869,22 @@
       "score": 71
     },
     {
+      "id": "FDA-2026-12-08-glenmark-phytonadione-injectable-emulsion-usp-10mg-ml-gland-pharma-ltd",
+      "source": "FDA",
+      "category": "health",
+      "title": "Glenmark Phytonadione Injectable Emulsion, USP 10mg/mL Recalled",
+      "reason": "Difficulty breaking open the Phytonadione Injectable Emulsion resulting in reported instances of glass shattering and user injury.",
+      "brand": "Glenmark",
+      "company": "Gland Pharma Ltd.",
+      "product": "Phytonadione Injectable Emulsion, USP 10mg/mL",
+      "date": "2026-12-08",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+      "score": 70
+    },
+    {
       "id": "CPSC-11085-teton-outfitters-recalls-509-and-509-for-polaris-youth-tactical-2-0-he",
       "source": "CPSC",
       "category": "consumer",
@@ -1549,7 +1565,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+      "url": "http://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
       "score": 42
     },
     {
@@ -2018,23 +2034,6 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/bioquad-life-sciences-issues-allergy-alert-undeclared-milk-osteodenxr-dietary-supplement",
-      "score": 28
-    },
-    {
-      "id": "CPSC-11057-kakgold-recalls-4wd-remote-controlled-car-toys-due-to-risk-of-serious-",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Kakgold Recalls 4WD Remote-Controlled Car Toys Due to Risk of Serious Injury or Death from Battery…",
-      "reason": "The recalled remote-controlled cars violate the mandatory standard for toys because they contain button cell and lithium-ion batteries in the remote control that can be easily accessed by children, posing a deadly…",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold Online At: Amazon.com from July 2026 throughSeptember 2026 for between $34 and $50., Shenzhenshi Juteng Lechuang Technology Co., Ltd., dba Kakgold, of China",
-      "product": "Kakgold 4WD Stunt Vehicle Toys",
-      "date": "2026-11-12",
-      "units": 294,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/Kakgold-Recalls-4WD-Remote-Controlled-Car-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
       "score": 28
     }
   ]
