@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-09T20:24:29.413Z",
+  "generated": "2026-12-10T08:52:40.393Z",
   "version": "2.4",
   "newestDate": "2026-12-08",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1118
+      "count": 1135
     },
     "CPSC": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "NHTSA": {
       "ok": true,
-      "count": 104
+      "count": 106
     }
   },
   "count": 120,
@@ -81,7 +81,7 @@
       "reason": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4…",
       "brand": "BMW",
       "company": "BMW of North America, LLC",
-      "product": "X3, X5, Z4, X1, 428I, 428XI, 328XI, 328I",
+      "product": "528XI, 528I, X5, 228I, 228XI, X4, 328XI, 328I",
       "date": "2026-11-04",
       "units": 720796,
       "pet": false,
@@ -111,11 +111,11 @@
       "id": "NHTSA-26V721000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Honda Vehicles Recalled",
+      "title": "Acura Vehicles Recalled",
       "reason": "Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2022-2024 Acura MDX, and 2023-2025 Pilot vehicles. The software for the electric power steering (EPS) assist may cause the EPS system to enter…",
-      "brand": "Honda",
+      "brand": "Acura",
       "company": "Honda (American Honda Motor Co.)",
-      "product": "Pilot, Tlx, Mdx",
+      "product": "Tlx, Pilot, Mdx",
       "date": "2026-10-29",
       "units": 635808,
       "pet": false,
@@ -149,7 +149,7 @@
       "reason": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2002-2010 Lexus SC430, 2011 IS250, 2017 GX460, 2003-2008 Toyota Corolla, 2005-2006 Tundra, 2005-2007 Sequoia, and 2016-2017 4Runner vehicles…",
       "brand": "Toyota",
       "company": "Toyota Motor Engineering & Manufacturing",
-      "product": "4RUNNER, Corolla, Sequoia, Tundra, Sc, Is, Gx",
+      "product": "Sequoia, Sc, Is, Gx, 4RUNNER, Corolla, Tundra",
       "date": "2026-11-12",
       "units": 314029,
       "pet": false,
@@ -265,7 +265,7 @@
       "reason": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces. 56,384…",
       "brand": "Ford",
       "company": "Ford Motor Company",
-      "product": "Explorer, Transit",
+      "product": "Transit, Explorer",
       "date": "2026-11-24",
       "units": 56384,
       "pet": false,
@@ -339,7 +339,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V727000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V727-7124.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V727000",
       "score": 105
     },
     {
@@ -537,7 +537,7 @@
       "reason": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2027 CLA 250+ (EV) and CLA 350 4MATIC (EV) vehicles. The locking pawl on the mechanically adjustable steering column may be damaged. 145 vehicles or units may be…",
       "brand": "Mercedes-Benz",
       "company": "Mercedes-Benz USA, LLC",
-      "product": "Cla 250+ (ev), Cla 350 4MATIC (ev)",
+      "product": "Cla 350 4MATIC (ev), Cla 250+ (ev)",
       "date": "2026-11-30",
       "units": 145,
       "pet": false,
@@ -584,11 +584,11 @@
       "id": "NHTSA-26V718000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "GMC Vehicles Recalled",
+      "title": "Chevrolet Vehicles Recalled",
       "reason": "General Motors, LLC (GM) is recalling certain 2025-2026 Chevrolet Express and GMC Savana vehicles. The steering gear assembly may have a nut that was not properly tightened. 12,760 vehicles or units may be affected.",
-      "brand": "GMC",
+      "brand": "Chevrolet",
       "company": "General Motors, LLC",
-      "product": "Savana, Express",
+      "product": "Express, Savana",
       "date": "2026-10-29",
       "units": 12760,
       "pet": false,
@@ -774,7 +774,7 @@
       "reason": "Rivian Automotive, LLC (Rivian) is recalling certain 2025-2026 Rivian R1S and R1T vehicles. An improperly tightened grounding fastener connected to the Eastern Zone Controller (EZC) module may cause the doors or front…",
       "brand": "Rivian",
       "company": "Rivian Automotive, LLC",
-      "product": "R1T, R1S",
+      "product": "R1S, R1T",
       "date": "2026-11-27",
       "units": 114,
       "pet": false,
@@ -898,7 +898,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V732000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V732-3786.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V732000",
       "score": 67
     },
     {
@@ -953,6 +953,23 @@
       "score": 63
     },
     {
+      "id": "NHTSA-26E088000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Ford Accessory Parts Vehicles Recalled",
+      "reason": "Ford Motor Company (Ford) is recalling certain Integrated Park Modules (IPM) with part number PZ18-7P236-MC, and certain HF55 transmissions with part number PZ18-7000-FC, sold as replacement parts for 2024-2027 Lincoln…",
+      "brand": "Ford Accessory Parts",
+      "company": "Ford Motor Company",
+      "product": "Integrated Park Module, HF55 Transmission",
+      "date": "2026-11-24",
+      "units": 151,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26E088000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E088-8455.pdf",
+      "score": 63
+    },
+    {
       "id": "NHTSA-26V773000",
       "source": "NHTSA",
       "category": "consumer",
@@ -987,23 +1004,6 @@
       "score": 63
     },
     {
-      "id": "NHTSA-26E088000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Ford Accessory Parts Vehicles Recalled",
-      "reason": "Ford Motor Company (Ford) is recalling certain Integrated Park Modules (IPM) with part number PZ18-7P236-MC, and certain HF55 transmissions with part number PZ18-7000-FC, sold as replacement parts for 2024-2027 Lincoln…",
-      "brand": "Ford Accessory Parts",
-      "company": "Ford Motor Company",
-      "product": "Integrated Park Module, HF55 Transmission",
-      "date": "2026-11-24",
-      "units": 151,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26E088000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E088-8455.pdf",
-      "score": 63
-    },
-    {
       "id": "NHTSA-26V758000",
       "source": "NHTSA",
       "category": "consumer",
@@ -1028,30 +1028,13 @@
       "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 M4 Convertible, and 430i, 430i xDrive, M440i, M440i xDrive convertible vehicles. The rearview mirror may be insufficiently attached. During a crash, the front…",
       "brand": "BMW",
       "company": "BMW of North America, LLC",
-      "product": "430I Xdrive Convertible, M4 Competition Xdrive Convertible, M440I Convertible, 430I Convertible, M440I Xdrive Convertible",
+      "product": "M440I Convertible, M440I Xdrive Convertible, 430I Convertible, 430I Xdrive Convertible, M4 Competition Xdrive Convertible",
       "date": "2026-11-19",
       "units": 83,
       "pet": false,
       "majorBrand": true,
       "campaign": "26V757000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V757-5441.pdf",
-      "score": 63
-    },
-    {
-      "id": "NHTSA-26V766000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Genesis GV80 Vehicles Recalled",
-      "reason": "Hyundai Motor America (Genesis) is recalling certain 2026 Genesis GV80 vehicles. Due to a manufacturing error, the front-left upper control arm ball joint may detach from the steering knuckle, which can result in a…",
-      "brand": "Genesis",
-      "company": "Hyundai Motor America",
-      "product": "GV80",
-      "date": "2026-11-19",
-      "units": 188,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V766000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V766-7165.pdf",
       "score": 63
     },
     {
@@ -1086,6 +1069,23 @@
       "majorBrand": true,
       "campaign": "26E084000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E084-7790.pdf",
+      "score": 63
+    },
+    {
+      "id": "NHTSA-26V766000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Genesis GV80 Vehicles Recalled",
+      "reason": "Hyundai Motor America (Genesis) is recalling certain 2026 Genesis GV80 vehicles. Due to a manufacturing error, the front-left upper control arm ball joint may detach from the steering knuckle, which can result in a…",
+      "brand": "Genesis",
+      "company": "Hyundai Motor America",
+      "product": "GV80",
+      "date": "2026-11-19",
+      "units": 188,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26V766000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V766-7165.pdf",
       "score": 63
     },
     {
@@ -1287,7 +1287,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V731000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V731-8682.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V731000",
       "score": 55
     },
     {
@@ -1419,6 +1419,23 @@
       "majorBrand": false,
       "campaign": "26V798000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V798-0778.pdf",
+      "score": 50
+    },
+    {
+      "id": "NHTSA-26V800000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "E-One Vehicles Recalled",
+      "reason": "E-One Incorporated (E-One) is recalling certain 2016-2017, 2019-2021 Typhoon, 2017 Cyclone II, 2017 Quest II, 2024 Vector, 2017 and 2025 Comm, 2022-2026 Typhoon N, and Cyclone N emergency vehicles. The rear cover may…",
+      "brand": "E-One",
+      "company": "E-One Incorporated",
+      "product": "Typhoon, Cyclone Ii, Quest Ii, Cyclone N, Typhoon N, Vector, Commercial",
+      "date": "2026-12-04",
+      "units": 88,
+      "pet": false,
+      "majorBrand": false,
+      "campaign": "26V800000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V800-3720.pdf",
       "score": 50
     },
     {
@@ -1587,23 +1604,6 @@
       "score": 42
     },
     {
-      "id": "NHTSA-26V795000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Holiday Rambler Vehicles Recalled",
-      "reason": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights. 250 vehicles…",
-      "brand": "Holiday Rambler",
-      "company": "REV Recreation Group",
-      "product": "Incline, Altitude",
-      "date": "2026-12-03",
-      "units": 250,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26V795000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V795-8800.pdf",
-      "score": 42
-    },
-    {
       "id": "NHTSA-26V796000",
       "source": "NHTSA",
       "category": "consumer",
@@ -1618,6 +1618,23 @@
       "majorBrand": false,
       "campaign": "26V796000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V796-9542.pdf",
+      "score": 42
+    },
+    {
+      "id": "NHTSA-26V795000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Holiday Rambler Vehicles Recalled",
+      "reason": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights. 250 vehicles…",
+      "brand": "Holiday Rambler",
+      "company": "REV Recreation Group",
+      "product": "Incline, Altitude",
+      "date": "2026-12-03",
+      "units": 250,
+      "pet": false,
+      "majorBrand": false,
+      "campaign": "26V795000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V795-8800.pdf",
       "score": 42
     },
     {
@@ -1861,7 +1878,7 @@
       "reason": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and…",
       "brand": "Kme",
       "company": "Kovatch Mobile Equipment Corp.",
-      "product": "Predator, Severe Service, Fc-94, Panther",
+      "product": "Panther, Fc-94, Predator, Severe Service",
       "date": "2026-12-01",
       "units": 16,
       "pet": false,
@@ -2003,7 +2020,7 @@
       "pet": false,
       "majorBrand": false,
       "campaign": "26E078000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E078-3212.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E078000",
       "score": 30
     },
     {
@@ -2021,23 +2038,6 @@
       "majorBrand": false,
       "campaign": "26V730000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V730-3248.pdf",
-      "score": 30
-    },
-    {
-      "id": "NHTSA-26V711000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Icon EV Vehicles Recalled",
-      "reason": "ICON EV, LLC (ICON EV) is recalling certain 2026 ICON I20X, I20UX, I40FX, I40X, I60LX, 2025-2026 EPIC E20FX, EPIC E60FX, and 2024-2026 EPIC E40FX low-speed vehicles (LSV). The LSV may have been built without an…",
-      "brand": "Icon EV",
-      "company": "Icon EV, LLC",
-      "product": "Icon I40X, Icon I20UX, Epic E40FX, Icon I60LX, Icon I40FX, Icon I20X, Epic E60FX, Epic E20FX",
-      "date": "2026-10-27",
-      "units": 24191,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26V711000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V711-5948.pdf",
       "score": 30
     }
   ]
