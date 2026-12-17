@@ -2,6 +2,12 @@ name: Build MJR Recall Feed
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "recalls/build-recalls.js"
+      - ".github/workflows/recalls.yml"
   schedule:
     - cron: "17 */4 * * *"
 
