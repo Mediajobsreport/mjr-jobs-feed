@@ -53,6 +53,34 @@ const MIN_SOURCE_COUNTS = {
   NHTSA: 50
 };
 
+const MAJOR_RETAILER_ALIASES = [
+  { name: "Walmart", aliases: ["walmart", "wal-mart", "wal mart"] },
+  { name: "Target", aliases: ["target"] },
+  { name: "Costco", aliases: ["costco"] },
+  { name: "Sam's Club", aliases: ["sam's club", "sams club", "sam’s club"] },
+  { name: "Amazon", aliases: ["amazon", "amazon.com"] },
+  { name: "Kroger", aliases: ["kroger"] },
+  { name: "Publix", aliases: ["publix"] },
+  { name: "Aldi", aliases: ["aldi"] },
+  { name: "Trader Joe's", aliases: ["trader joe's", "trader joes"] },
+  { name: "Whole Foods", aliases: ["whole foods"] },
+  { name: "Lowe's", aliases: ["lowe's", "lowes"] },
+  { name: "The Home Depot", aliases: ["home depot"] },
+  { name: "CVS", aliases: ["cvs"] },
+  { name: "Walgreens", aliases: ["walgreens"] },
+  { name: "Dollar General", aliases: ["dollar general"] },
+  { name: "Dollar Tree", aliases: ["dollar tree"] },
+  { name: "Best Buy", aliases: ["best buy"] },
+  { name: "Menards", aliases: ["menards"] },
+  { name: "BJ's Wholesale Club", aliases: ["bj's", "bjs", "bj's wholesale"] },
+  { name: "Meijer", aliases: ["meijer"] },
+  { name: "Macy's", aliases: ["macy's", "macys"] },
+  { name: "Sears", aliases: ["sears"] },
+  { name: "Big Lots", aliases: ["big lots"] },
+  { name: "Tractor Supply", aliases: ["tractor supply"] },
+  { name: "Wayfair", aliases: ["wayfair"] }
+];
+
 const MAJOR_BRANDS = [
   "great value", "walmart", "mainstays", "costco", "kirkland",
   "target", "amazon", "aldi", "kroger", "publix",
@@ -165,6 +193,22 @@ function hasMajorBrand(text) {
   return MAJOR_BRANDS.some(brand => containsBrand(text, brand));
 }
 
+function getMajorRetailers(value) {
+  const text = Array.isArray(value)
+    ? value.join(" ")
+    : String(value == null ? "" : value);
+
+  return MAJOR_RETAILER_ALIASES
+    .filter(retailer =>
+      retailer.aliases.some(alias => containsBrand(text, alias))
+    )
+    .map(retailer => retailer.name);
+}
+
+function hasMajorRetailer(value) {
+  return getMajorRetailers(value).length > 0;
+}
+
 function isPetRecall(v) {
   return /pet food|dog food|cat food|dog treat|cat treat|feline|canine|milk replacer|animal feed|pet treat/i.test(v);
 }
@@ -247,6 +291,7 @@ function totalScore(item) {
     scaleScore(item.units);
 
   if (hasMajorBrand(brandText)) n += 55;
+  if (item.majorRetailer || hasMajorRetailer(item.majorRetailers || item.retailers)) n += 55;
   if (item.pet) n += 18;
   if (item.source === "NHTSA" && item.units >= 100000) n += 15;
 
@@ -1727,6 +1772,12 @@ async function loadCPSC() {
 
       retailers:
         retailers.join(", "),
+
+      majorRetailers:
+        getMajorRetailers(retailers),
+
+      majorRetailer:
+        hasMajorRetailer(retailers),
 
       product:
         products.join(", "),
