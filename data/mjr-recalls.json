@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-17T15:37:07.506Z",
-  "version": "2.4",
+  "generated": "2026-12-17T15:39:06.170Z",
+  "version": "2.5",
   "newestDate": "2026-12-16",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1129
+      "count": 1146
     },
     "CPSC": {
       "ok": true,
@@ -810,22 +810,6 @@
       "score": 105
     },
     {
-      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
-      "source": "FDA",
-      "category": "food",
-      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
-      "reason": "May contain undeclared milk.",
-      "brand": "Amy’s",
-      "company": "Amy’s Kitchen",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "score": 98
-    },
-    {
       "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
       "source": "FDA",
       "category": "food",
@@ -839,6 +823,22 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "score": 98
+    },
+    {
+      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
+      "source": "FDA",
+      "category": "food",
+      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
+      "reason": "May contain undeclared milk.",
+      "brand": "Amy’s",
+      "company": "Amy’s Kitchen",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "score": 98
     },
     {
@@ -1097,22 +1097,6 @@
       "score": 87
     },
     {
-      "id": "FDA-2026-12-10-nuwati-herbals-toxaway-teas-net-wt-6oz-170g-toxaway-teas-net-wt-3oz-85",
-      "source": "FDA",
-      "category": "food",
-      "title": "Nuwati Herbals Toxaway Teas Recalled",
-      "reason": "Potential to be contaminated with Salmonella",
-      "brand": "Nuwati Herbals",
-      "company": "Nuwati Herbals",
-      "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-      "date": "2026-12-10",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-      "score": 87
-    },
-    {
       "id": "FDA-2026-12-10-iyasa-holistics-organic-neem-leaf-powder-iyasa-holistics-llc",
       "source": "FDA",
       "category": "food",
@@ -1126,6 +1110,22 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/foods-alive-recalls-organic-moringa-leaf-powder-because-possible-health-risk",
+      "score": 87
+    },
+    {
+      "id": "FDA-2026-12-10-nuwati-herbals-toxaway-teas-net-wt-6oz-170g-toxaway-teas-net-wt-3oz-85",
+      "source": "FDA",
+      "category": "food",
+      "title": "Nuwati Herbals Toxaway Teas Recalled",
+      "reason": "Potential to be contaminated with Salmonella",
+      "brand": "Nuwati Herbals",
+      "company": "Nuwati Herbals",
+      "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+      "date": "2026-12-10",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "score": 87
     },
     {
