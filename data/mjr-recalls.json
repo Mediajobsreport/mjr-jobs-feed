@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T22:02:09.782Z",
+  "generated": "2026-12-17T05:59:46.225Z",
   "version": "2.4",
   "newestDate": "2026-12-16",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1127
+      "count": 1129
     },
     "CPSC": {
       "ok": true,
@@ -109,6 +109,22 @@
       "score": 152
     },
     {
+      "id": "FDA-2026-12-16-country-kitchen-dave-s-killer-bread-great-value-hannaford-harris-teete",
+      "source": "FDA",
+      "category": "food",
+      "title": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh,…",
+      "reason": "Potential presence of aluminum metal fragments",
+      "brand": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh, Nature’s Own",
+      "company": "Flowers Foods, Inc.",
+      "product": "Multiple types of bread loaves",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": true,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "score": 125
+    },
+    {
       "id": "CPSC-11096-bestway-recalls-certain-bestway-and-coleman-above-ground-pools-with-co",
       "source": "CPSC",
       "category": "consumer",
@@ -209,22 +225,6 @@
       "score": 111
     },
     {
-      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
-      "source": "FDA",
-      "category": "food",
-      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
-      "reason": "May contain undeclared milk.",
-      "brand": "Amy’s",
-      "company": "Amy’s Kitchen",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "score": 98
-    },
-    {
       "id": "CPSC-11090-coleman-recalls-camping-stoves-due-to-risk-of-serious-injury-or-death-",
       "source": "CPSC",
       "category": "consumer",
@@ -242,36 +242,36 @@
       "score": 107
     },
     {
-      "id": "FDA-2026-12-11-san-francisco-herb-company-yellow-dock-root-hanscomb-marra-inc",
+      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
       "source": "FDA",
       "category": "food",
-      "title": "San Francisco Herb Company Yellow Dock Root Recalled",
-      "reason": "Potential to be contaminated with Salmonella",
-      "brand": "San Francisco Herb Company",
-      "company": "Hanscomb & Marra, Inc.",
-      "product": "Yellow Dock Root",
-      "date": "2026-12-11",
+      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
+      "reason": "May contain undeclared milk.",
+      "brand": "Amy’s",
+      "company": "Amy’s Kitchen",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "date": "2026-12-16",
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "score": 95
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "score": 98
     },
     {
-      "id": "FDA-2026-12-14-rize-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
+      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
       "source": "FDA",
       "category": "food",
-      "title": "Rize Chocolate Bars Recalled",
-      "reason": "Contains undeclared milk",
-      "brand": "Rize",
-      "company": "South Prime Enterprises, DBA Rize of Hope",
+      "title": "Rize of Hope Chocolate Bars Recalled",
+      "reason": "Undeclared milk, wheat, and soy allergens",
+      "brand": "Rize of Hope",
+      "company": "South Prime Enterprises dba Rize of Hope",
       "product": "Chocolate Bars",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
-      "score": 92
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "score": 98
     },
     {
       "id": "NHTSA-26E094000",
@@ -287,7 +287,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E094000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E094-7884.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E094000",
       "score": 109
     },
     {
@@ -338,7 +338,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V772000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V772-4096.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V772000",
       "score": 105
     },
     {
@@ -478,6 +478,22 @@
       "score": 97
     },
     {
+      "id": "FDA-2026-12-11-san-francisco-herb-company-yellow-dock-root-hanscomb-marra-inc",
+      "source": "FDA",
+      "category": "food",
+      "title": "San Francisco Herb Company Yellow Dock Root Recalled",
+      "reason": "Potential to be contaminated with Salmonella",
+      "brand": "San Francisco Herb Company",
+      "company": "Hanscomb & Marra, Inc.",
+      "product": "Yellow Dock Root",
+      "date": "2026-12-11",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "score": 95
+    },
+    {
       "id": "NHTSA-26V728000",
       "source": "NHTSA",
       "category": "consumer",
@@ -527,6 +543,22 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
       "score": 93
+    },
+    {
+      "id": "FDA-2026-12-14-rize-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
+      "source": "FDA",
+      "category": "food",
+      "title": "Rize Chocolate Bars Recalled",
+      "reason": "Contains undeclared milk",
+      "brand": "Rize",
+      "company": "South Prime Enterprises, DBA Rize of Hope",
+      "product": "Chocolate Bars",
+      "date": "2026-12-14",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+      "score": 92
     },
     {
       "id": "CPSC-11086-shein-distribution-corporation-recalls-magnetic-balls-due-to-risk-of-s",
@@ -591,7 +623,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 87
     },
     {
@@ -1098,7 +1130,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V791000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V791-4434.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V791000",
       "score": 63
     },
     {
@@ -1604,7 +1636,7 @@
       "pet": false,
       "majorBrand": false,
       "campaign": "26V811000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V811-1971.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V811000",
       "score": 50
     },
     {
@@ -1953,7 +1985,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 30
     },
     {
@@ -2006,39 +2038,6 @@
       "campaign": "26E078000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E078-3212.pdf",
       "score": 30
-    },
-    {
-      "id": "NHTSA-26V730000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Harley-Davidson Vehicles Recalled",
-      "reason": "Harley-Davidson Motor Company (Harley-Davidson) is recalling certain 2026 FLHXLSE, FLTRXSTSE, FLHXSTSE, FLHXSE, FLHXL, FLTRXP, FLTRX, FLTRXL, and FLHX motorcycles. The engine control module (ECM) may communicate the…",
-      "brand": "Harley-Davidson",
-      "company": "Harley-Davidson Motor Company",
-      "product": "Flhx, Flhxl, Flhxse, Flhxstse, Fltrx, Fltrxl, Fltrxp, Flhxlse",
-      "date": "2026-11-03",
-      "units": 21643,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26V730000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V730-3248.pdf",
-      "score": 30
-    },
-    {
-      "id": "FDA-2026-11-20-sanniu-sanniu-evergreen-biscuits-and-sanniu-salt-and-pepper-soda-biscu",
-      "source": "FDA",
-      "category": "food",
-      "title": "Sanniu Sanniu Evergreen Biscuits and Sanniu Salt and Pepper Soda Biscuits Recalled",
-      "reason": "Undeclared Milk and Shrimp",
-      "brand": "Sanniu",
-      "company": "Shanghai San Niu Food Co., Ltd",
-      "product": "Sanniu Evergreen Biscuits and Sanniu Salt and Pepper Soda Biscuits",
-      "date": "2026-11-20",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "score": 28
     }
   ]
 }
