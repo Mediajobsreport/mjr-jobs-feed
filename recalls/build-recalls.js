@@ -86,7 +86,7 @@ const MAJOR_RETAILER_STORE_BRANDS = [
   { name: "Sam's Club", aliases: ["member's mark", "members mark"] },
   { name: "Target", aliases: ["good & gather", "good and gather", "market pantry", "favorite day", "up & up", "up and up"] },
   { name: "Costco", aliases: ["kirkland signature", "kirkland"] },
-  { name: "Aldi", aliases: ["millville", "l'oven fresh", "lov en fresh", "simply nature", "specially selected", "friendly farms", "mama cozzi's", "burman's", "clancy's", "priano"] },
+  { name: "Aldi", aliases: ["millville", "l'oven fresh", "l’oven fresh", "lov en fresh", "simply nature", "specially selected", "friendly farms", "mama cozzi's", "burman's", "clancy's", "priano"] },
   { name: "Amazon", aliases: ["amazon grocery", "amazon fresh", "aplenty", "happy belly"] },
   { name: "Wegmans", aliases: ["wegmans"] },
   { name: "Hannaford", aliases: ["hannaford"] },
@@ -3086,7 +3086,7 @@ async function run() {
         .toISOString(),
 
     version:
-      "2.6",
+      "2.7",
 
     newestDate,
 
