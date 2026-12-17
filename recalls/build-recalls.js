@@ -81,6 +81,22 @@ const MAJOR_RETAILER_ALIASES = [
   { name: "Wayfair", aliases: ["wayfair"] }
 ];
 
+const MAJOR_RETAILER_STORE_BRANDS = [
+  { name: "Walmart", aliases: ["great value", "marketside", "equate", "parent's choice", "parents choice", "bettergoods", "freshness guaranteed"] },
+  { name: "Sam's Club", aliases: ["member's mark", "members mark"] },
+  { name: "Target", aliases: ["good & gather", "good and gather", "market pantry", "favorite day", "up & up", "up and up"] },
+  { name: "Costco", aliases: ["kirkland signature", "kirkland"] },
+  { name: "Aldi", aliases: ["millville", "l'oven fresh", "lov en fresh", "simply nature", "specially selected", "friendly farms", "mama cozzi's", "burman's", "clancy's", "priano"] },
+  { name: "Amazon", aliases: ["amazon grocery", "amazon fresh", "aplenty", "happy belly"] },
+  { name: "Wegmans", aliases: ["wegmans"] },
+  { name: "Hannaford", aliases: ["hannaford"] },
+  { name: "Harris Teeter", aliases: ["harris teeter"] },
+  { name: "ShopRite", aliases: ["bowl & basket", "bowl and basket", "wholesome pantry"] },
+  { name: "Kroger", aliases: ["private selection", "simple truth", "kroger brand"] },
+  { name: "Publix", aliases: ["publix brand"] },
+  { name: "Safeway / Albertsons", aliases: ["signature select", "signature cafe", "lucerne", "o organics", "open nature"] }
+];
+
 const MAJOR_BRANDS = [
   "great value", "walmart", "mainstays", "costco", "kirkland",
   "target", "amazon", "aldi", "kroger", "publix",
@@ -209,6 +225,18 @@ function hasMajorRetailer(value) {
   return getMajorRetailers(value).length > 0;
 }
 
+function getMajorRetailersFromStoreBrands(value) {
+  const text = Array.isArray(value)
+    ? value.join(" ")
+    : String(value == null ? "" : value);
+
+  return MAJOR_RETAILER_STORE_BRANDS
+    .filter(retailer =>
+      retailer.aliases.some(alias => containsBrand(text, alias))
+    )
+    .map(retailer => retailer.name);
+}
+
 function isPetRecall(v) {
   return /pet food|dog food|cat food|dog treat|cat treat|feline|canine|milk replacer|animal feed|pet treat/i.test(v);
 }
@@ -291,7 +319,12 @@ function totalScore(item) {
     scaleScore(item.units);
 
   if (hasMajorBrand(brandText)) n += 55;
-  if (item.majorRetailer || hasMajorRetailer(item.majorRetailers || item.retailers)) n += 55;
+  if (
+    item.majorRetailer ||
+    hasMajorRetailer(item.majorRetailers) ||
+    hasMajorRetailer(item.retailers) ||
+    getMajorRetailersFromStoreBrands(brandText).length
+  ) n += 55;
   if (item.pet) n += 18;
   if (item.source === "NHTSA" && item.units >= 100000) n += 15;
 
@@ -1512,6 +1545,18 @@ async function loadFDA() {
             hasMajorBrand(
               `${brand} ${company} ${product}`
             ),
+
+          majorRetailers:
+            getMajorRetailersFromStoreBrands(
+              `${brand} ${product}`
+            ),
+
+          majorRetailer:
+            getMajorRetailersFromStoreBrands(
+              `${brand} ${product}`
+            ).length > 0,
+
+          retailerMatchType: "store-brand",
 
           url:
             directSpreadsheetUrl ||
@@ -3041,7 +3086,7 @@ async function run() {
         .toISOString(),
 
     version:
-      "2.5",
+      "2.6",
 
     newestDate,
 
