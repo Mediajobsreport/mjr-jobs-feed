@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T15:39:06.170Z",
-  "version": "2.5",
+  "generated": "2026-12-17T15:49:29.384Z",
+  "version": "2.6",
   "newestDate": "2026-12-16",
   "stale": false,
   "sources": {
@@ -45,6 +45,29 @@
       "score": 212
     },
     {
+      "id": "FDA-2026-12-16-country-kitchen-dave-s-killer-bread-great-value-hannaford-harris-teete",
+      "source": "FDA",
+      "category": "food",
+      "title": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh,…",
+      "reason": "Potential presence of aluminum metal fragments",
+      "brand": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh, Nature’s Own",
+      "company": "Flowers Foods, Inc.",
+      "product": "Multiple types of bread loaves",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": true,
+      "majorRetailers": [
+        "Walmart",
+        "Hannaford",
+        "Harris Teeter"
+      ],
+      "majorRetailer": true,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "score": 180
+    },
+    {
       "id": "CPSC-11096-bestway-recalls-certain-bestway-and-coleman-above-ground-pools-with-co",
       "source": "CPSC",
       "category": "consumer",
@@ -85,7 +108,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V809000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V809-2764.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V809000",
       "score": 174
     },
     {
@@ -110,6 +133,32 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
       "score": 175
+    },
+    {
+      "id": "FDA-2026-12-07-millville-malt-o-meal-great-value-mom-s-best-cereals-chestnut-hill-ama",
+      "source": "FDA",
+      "category": "food",
+      "title": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden…",
+      "reason": "Due to a Potential Choking Hazard",
+      "brand": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,",
+      "company": "Post Consumer Brands",
+      "product": "Cereal",
+      "date": "2026-12-07",
+      "units": 0,
+      "pet": false,
+      "majorBrand": true,
+      "majorRetailers": [
+        "Walmart",
+        "Aldi",
+        "Amazon",
+        "Wegmans",
+        "Harris Teeter",
+        "ShopRite"
+      ],
+      "majorRetailer": true,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 165
     },
     {
       "id": "NHTSA-26V782000",
@@ -210,22 +259,6 @@
       "score": 152
     },
     {
-      "id": "FDA-2026-12-16-country-kitchen-dave-s-killer-bread-great-value-hannaford-harris-teete",
-      "source": "FDA",
-      "category": "food",
-      "title": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh,…",
-      "reason": "Potential presence of aluminum metal fragments",
-      "brand": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh, Nature’s Own",
-      "company": "Flowers Foods, Inc.",
-      "product": "Multiple types of bread loaves",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": true,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-      "score": 125
-    },
-    {
       "id": "NHTSA-26V805000",
       "source": "NHTSA",
       "category": "consumer",
@@ -255,24 +288,11 @@
       "units": 0,
       "pet": false,
       "majorBrand": true,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
       "score": 113
-    },
-    {
-      "id": "FDA-2026-12-07-millville-malt-o-meal-great-value-mom-s-best-cereals-chestnut-hill-ama",
-      "source": "FDA",
-      "category": "food",
-      "title": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden…",
-      "reason": "Due to a Potential Choking Hazard",
-      "brand": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,",
-      "company": "Post Consumer Brands",
-      "product": "Cereal",
-      "date": "2026-12-07",
-      "units": 0,
-      "pet": false,
-      "majorBrand": true,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "score": 110
     },
     {
       "id": "CPSC-11051-little-giant-recalls-ladders-with-rapid-locks-due-to-risk-of-serious-i",
@@ -298,21 +318,25 @@
       "score": 155
     },
     {
-      "id": "NHTSA-26V748000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Toyota Vehicles Recalled",
-      "reason": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2002-2010 Lexus SC430, 2011 IS250, 2017 GX460, 2003-2008 Toyota Corolla, 2005-2006 Tundra, 2005-2007 Sequoia, and 2016-2017 4Runner vehicles…",
-      "brand": "Toyota",
-      "company": "Toyota Motor Engineering & Manufacturing",
-      "product": "4RUNNER, Corolla, Sequoia, Tundra, Sc, Is, Gx",
-      "date": "2026-11-12",
-      "units": 314029,
+      "id": "FDA-2026-11-17-priano-protein-carbonara-tortelloni-and-protein-herb-cheese-tortelloni",
+      "source": "FDA",
+      "category": "food",
+      "title": "Priano Protein Carbonara Tortelloni and Protein Herb & Cheese Tortelloni Recalled",
+      "reason": "Potential to be contaminated with Clostridium botulinum",
+      "brand": "Priano",
+      "company": "ALDI",
+      "product": "Protein Carbonara Tortelloni and Protein Herb & Cheese Tortelloni",
+      "date": "2026-11-17",
+      "units": 0,
       "pet": false,
       "majorBrand": true,
-      "campaign": "26V748000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V748-9000.pdf",
-      "score": 142
+      "majorRetailers": [
+        "Aldi"
+      ],
+      "majorRetailer": true,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 110
     },
     {
       "id": "CPSC-11088-make-believe-ideas-recalls-i-spy-a-fly-board-books-due-to-choking-haza",
@@ -376,6 +400,23 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
       "score": 145
+    },
+    {
+      "id": "NHTSA-26V748000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Toyota Vehicles Recalled",
+      "reason": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2002-2010 Lexus SC430, 2011 IS250, 2017 GX460, 2003-2008 Toyota Corolla, 2005-2006 Tundra, 2005-2007 Sequoia, and 2016-2017 4Runner vehicles…",
+      "brand": "Toyota",
+      "company": "Toyota Motor Engineering & Manufacturing",
+      "product": "4RUNNER, Corolla, Sequoia, Tundra, Sc, Is, Gx",
+      "date": "2026-11-12",
+      "units": 314029,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26V748000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V748-9000.pdf",
+      "score": 142
     },
     {
       "id": "CPSC-11046-gourmia-recalls-9-slice-digital-air-fryer-ovens-due-to-burn-hazard",
@@ -477,7 +518,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V807000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V807-0717.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V807000",
       "score": 127
     },
     {
@@ -772,7 +813,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V756000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V756-7526.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V756000",
       "score": 105
     },
     {
@@ -810,22 +851,6 @@
       "score": 105
     },
     {
-      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
-      "source": "FDA",
-      "category": "food",
-      "title": "Rize of Hope Chocolate Bars Recalled",
-      "reason": "Undeclared milk, wheat, and soy allergens",
-      "brand": "Rize of Hope",
-      "company": "South Prime Enterprises dba Rize of Hope",
-      "product": "Chocolate Bars",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
-      "score": 98
-    },
-    {
       "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
       "source": "FDA",
       "category": "food",
@@ -838,7 +863,29 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "score": 98
+    },
+    {
+      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
+      "source": "FDA",
+      "category": "food",
+      "title": "Rize of Hope Chocolate Bars Recalled",
+      "reason": "Undeclared milk, wheat, and soy allergens",
+      "brand": "Rize of Hope",
+      "company": "South Prime Enterprises dba Rize of Hope",
+      "product": "Chocolate Bars",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
       "score": 98
     },
     {
@@ -1093,23 +1140,10 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "score": 87
-    },
-    {
-      "id": "FDA-2026-12-10-iyasa-holistics-organic-neem-leaf-powder-iyasa-holistics-llc",
-      "source": "FDA",
-      "category": "food",
-      "title": "Iyasa Holistics Organic Neem Leaf Powder Recalled",
-      "reason": "Potential to be contaminated with Salmonella",
-      "brand": "Iyasa Holistics",
-      "company": "Iyasa Holistics, LLC.",
-      "product": "Organic Neem Leaf Powder",
-      "date": "2026-12-10",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/foods-alive-recalls-organic-moringa-leaf-powder-because-possible-health-risk",
       "score": 87
     },
     {
@@ -1125,7 +1159,29 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+      "score": 87
+    },
+    {
+      "id": "FDA-2026-12-10-iyasa-holistics-organic-neem-leaf-powder-iyasa-holistics-llc",
+      "source": "FDA",
+      "category": "food",
+      "title": "Iyasa Holistics Organic Neem Leaf Powder Recalled",
+      "reason": "Potential to be contaminated with Salmonella",
+      "brand": "Iyasa Holistics",
+      "company": "Iyasa Holistics, LLC.",
+      "product": "Organic Neem Leaf Powder",
+      "date": "2026-12-10",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/foods-alive-recalls-organic-moringa-leaf-powder-because-possible-health-risk",
       "score": 87
     },
     {
@@ -1141,6 +1197,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
       "score": 86
     },
@@ -1158,7 +1217,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V802000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V802-6437.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V802000",
       "score": 85
     },
     {
@@ -1479,6 +1538,9 @@
       "units": 0,
       "pet": true,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
       "score": 71
     },
@@ -1495,6 +1557,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
       "score": 70
     },
@@ -1586,7 +1651,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V761000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V761-4945.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V761000",
       "score": 67
     },
     {
@@ -1655,6 +1720,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 63
     },
@@ -1743,6 +1811,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 58
     },
@@ -1953,23 +2024,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V760000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V760-8139.pdf",
-      "score": 55
-    },
-    {
-      "id": "FDA-2026-11-17-priano-protein-carbonara-tortelloni-and-protein-herb-cheese-tortelloni",
-      "source": "FDA",
-      "category": "food",
-      "title": "Priano Protein Carbonara Tortelloni and Protein Herb & Cheese Tortelloni Recalled",
-      "reason": "Potential to be contaminated with Clostridium botulinum",
-      "brand": "Priano",
-      "company": "ALDI",
-      "product": "Protein Carbonara Tortelloni and Protein Herb & Cheese Tortelloni",
-      "date": "2026-11-17",
-      "units": 0,
-      "pet": false,
-      "majorBrand": true,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V760000",
       "score": 55
     },
     {
@@ -2106,6 +2161,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 45
     },
@@ -2122,6 +2180,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
       "score": 45
     },
@@ -2138,6 +2199,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 45
     },
@@ -2154,6 +2218,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and",
       "score": 45
     },
@@ -2170,6 +2237,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
       "score": 45
     },
@@ -2186,6 +2256,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
       "score": 42
     },
@@ -2202,6 +2275,9 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
       "score": 42
     },
