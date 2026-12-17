@@ -3041,7 +3041,7 @@ async function run() {
         .toISOString(),
 
     version:
-      "2.4",
+      "2.5",
 
     newestDate,
 
