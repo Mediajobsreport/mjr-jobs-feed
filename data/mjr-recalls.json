@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-17T19:34:07.068Z",
+  "generated": "2026-12-17T20:37:57.597Z",
   "version": "2.7",
   "newestDate": "2026-12-17",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1129
+      "count": 1146
     },
     "CPSC": {
       "ok": true,
-      "count": 10018
+      "count": 10144
     },
     "USDA": {
       "ok": true,
@@ -126,7 +126,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V809000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V809-2764.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V809000",
       "score": 174
     },
     {
@@ -770,7 +770,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V807000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V807-0717.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V807000",
       "score": 127
     },
     {
@@ -1122,7 +1122,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V756000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V756-7526.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V756000",
       "score": 105
     },
     {
@@ -1583,7 +1583,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V802000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V802-6437.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V802000",
       "score": 85
     },
     {
@@ -2017,7 +2017,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V761000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V761-4945.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V761000",
       "score": 67
     },
     {
