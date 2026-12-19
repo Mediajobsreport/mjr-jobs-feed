@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T21:38:57.667Z",
+  "generated": "2026-12-19T05:20:11.333Z",
   "version": "2.7",
-  "newestDate": "2026-12-17",
+  "newestDate": "2026-12-18",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1146
+      "count": 1130
     },
     "CPSC": {
       "ok": true,
@@ -14,7 +14,7 @@
     },
     "USDA": {
       "ok": true,
-      "count": 2037
+      "count": 2038
     },
     "NHTSA": {
       "ok": true,
@@ -268,7 +268,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V733000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V733-8273.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V733000",
       "score": 152
     },
     {
@@ -1137,7 +1137,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V756000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V756-7526.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V756000",
       "score": 105
     },
     {
@@ -1154,7 +1154,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V750000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V750-5940.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V750000",
       "score": 105
     },
     {
@@ -1211,6 +1211,25 @@
       "campaign": "26E094000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E094-7884.pdf",
       "score": 97
+    },
+    {
+      "id": "FDA-2026-12-18-gomacro-cherries-berries-macrobar-breakfast-variety-pack-gomacro",
+      "source": "FDA",
+      "category": "food",
+      "title": "GoMacro Cherries + Berries MacroBar & Breakfast Variety Pack Recalled",
+      "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+      "brand": "GoMacro",
+      "company": "GoMacro",
+      "product": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+      "date": "2026-12-18",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+      "score": 95
     },
     {
       "id": "CPSC-11090-coleman-recalls-camping-stoves-due-to-risk-of-serious-injury-or-death-",
@@ -1337,25 +1356,6 @@
       "score": 95
     },
     {
-      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
-      "source": "FDA",
-      "category": "food",
-      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
-      "reason": "May contain undeclared milk.",
-      "brand": "Amy’s",
-      "company": "Amy’s Kitchen",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "score": 92
-    },
-    {
       "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
       "source": "FDA",
       "category": "food",
@@ -1372,6 +1372,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "score": 92
+    },
+    {
+      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
+      "source": "FDA",
+      "category": "food",
+      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
+      "reason": "May contain undeclared milk.",
+      "brand": "Amy’s",
+      "company": "Amy’s Kitchen",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "score": 92
     },
     {
@@ -1856,6 +1875,22 @@
       "score": 71
     },
     {
+      "id": "USDA-2026-12-18-fsis-issues-public-health-alert-for-ready-to-eat-meatloaf-products-due",
+      "source": "USDA",
+      "category": "food",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared…",
+      "reason": "Misbranding,Unreported Allergens",
+      "brand": "",
+      "company": "Roth Premium Foods, LLC",
+      "product": "",
+      "date": "2026-12-18",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-pulled-pork-products-due-misbranding-and",
+      "score": 70
+    },
+    {
       "id": "NHTSA-26V818000",
       "source": "NHTSA",
       "category": "consumer",
@@ -2013,7 +2048,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V732000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V732-3786.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V732000",
       "score": 67
     },
     {
@@ -2319,40 +2354,6 @@
       "majorBrand": true,
       "campaign": "26V764000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V764-8823.pdf",
-      "score": 55
-    },
-    {
-      "id": "NHTSA-26E084000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Mopar Anti-Lock Brake System Vehicles Recalled",
-      "reason": "Chrysler (FCA US, LLC) is recalling certain MOPAR anti-lock braking system (ABS) control modules with part numbers 68630789AA and 68630302AA. The ABS software may misread inputs from the brake pedal and pedal sensor,…",
-      "brand": "Mopar",
-      "company": "Chrysler (FCA US, LLC)",
-      "product": "Anti-Lock Brake System",
-      "date": "2026-11-19",
-      "units": 669,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26E084000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E084-7790.pdf",
-      "score": 55
-    },
-    {
-      "id": "NHTSA-26V760000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Dodge Durango Vehicles Recalled",
-      "reason": "Chrysler (FCA US, LLC) is recalling certain 2026 Dodge Durango vehicles. The vehicles were manufactured with an incorrect engine that may cause a loss of drive power. 15 vehicles or units may be affected.",
-      "brand": "Dodge",
-      "company": "Chrysler (FCA US, LLC)",
-      "product": "Durango",
-      "date": "2026-11-19",
-      "units": 15,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V760000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V760-8139.pdf",
       "score": 55
     }
   ]
