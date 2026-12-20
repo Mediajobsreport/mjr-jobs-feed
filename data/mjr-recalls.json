@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-19T23:06:38.754Z",
+  "generated": "2026-12-20T05:10:33.689Z",
   "version": "2.7",
   "newestDate": "2026-12-18",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1130
+      "count": 1147
     },
     "CPSC": {
       "ok": true,
