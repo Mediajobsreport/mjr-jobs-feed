@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T20:40:28.233Z",
+  "generated": "2026-12-20T23:45:24.032Z",
   "version": "2.7",
   "newestDate": "2026-12-19",
   "stale": false,
@@ -10,7 +10,7 @@
     },
     "CPSC": {
       "ok": true,
-      "count": 10131
+      "count": 10124
     },
     "USDA": {
       "ok": true,
