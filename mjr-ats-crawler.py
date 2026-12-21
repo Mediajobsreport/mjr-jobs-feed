@@ -3518,7 +3518,11 @@ def _job_from_detail(src, url, html_text):
     if json_jobs:
         jp = json_jobs[0]
         organization = jp.get("hiringOrganization") or {}
-        if _is_disney_url(url) and isinstance(organization, dict) and clean(organization.get("name")):
+        if (
+            (_is_disney_url(url) or clean(src.get("Company", "")).casefold() == "rtdna")
+            and isinstance(organization, dict)
+            and clean(organization.get("name"))
+        ):
             src = {**src, "Company": clean(organization["name"])}
         title = clean(jp.get("title") or "")
         desc_html = jp.get("description") or ""
@@ -3541,6 +3545,7 @@ def _job_from_detail(src, url, html_text):
         if not desc:
             main = soup.find("main") or soup.find("article") or soup
             desc = clean(main.get_text(" "))
+        title = _clean_import_title(title, src["Company"], desc or str(soup))
 
         if pd and (pd >= CUTOFF or clean(src.get("Company", "")).casefold() in LIVE_JOB_BOARD_COMPANIES) and title and len(desc) >= 200:
             return Job(
@@ -3596,6 +3601,7 @@ def _job_from_detail(src, url, html_text):
         or soup
     )
     desc = clean(main.get_text(" "))
+    title = _clean_import_title(title, src["Company"], str(main))
     if not title or len(desc) < 200:
         return None
 
@@ -5340,6 +5346,12 @@ def jazzhr_active_board(src):
         )
         desc = format_description(str(main))
         plain = clean(main.get_text(" "))
+        title = _clean_import_title(title, src["Company"], str(main))
+        if _generic_job_title(title, src["Company"]):
+            og = ss.find("meta", attrs={"property": "og:title"})
+            alt = clean(og.get("content", "")) if og else ""
+            if alt and not _generic_job_title(alt, src["Company"]):
+                title = _clean_import_title(alt, src["Company"], str(main))
         if not title or len(strip_html(desc)) < 200:
             continue
 
@@ -7648,6 +7660,39 @@ def company_scope_rejection_reason(job_or_dict):
         or title in {"pilot", "customer service lead"}
     ):
         return "Studio facilities, retail or guest operations role outside media scope"
+    # High-confidence non-media functions, not words such as "sales",
+    # "production", "engineering" or "HR" on their own.
+    if re.search(
+        r"\b(?:youth soccer coach|ride operator|attractions? operator|"
+        r"restaurant server|banquet server|bartender|dishwasher|housekeeper|"
+        r"forklift operator|construction superintendent|construction estimator|"
+        r"real estate portfolio manager)\b", title,
+    ) and not re.search(r"\b(?:on[- ]air|broadcast|news|television|radio)\b", title):
+        return "Clearly non-media hospitality, recreation, construction or retail role"
+
+    # Live entertainment companies also advertise unrelated venue/customer
+    # operations. Keep concert/media production, booking and marketing.
+    venue_company = (
+        company in {"aeg", "aeg worldwide", "live nation entertainment", "live nation", "ticketmaster"}
+        or company.startswith(("aeg ", "live nation ", "ticketmaster "))
+    )
+    if venue_company:
+        if re.search(
+            r"\b(?:box office|ticket (?:sales|agent|seller|taker|representative)|"
+            r"ticketing (?:sales|agent|representative|associate|specialist|coordinator|supervisor)|"
+            r"guest services?|guest experience|customer care|customer service representative|"
+            r"call cent(?:er|re)|contact cent(?:er|re)|"
+            r"venue maintenance|building maintenance|private events? (?:sales|rental)|"
+            r"event rentals?|parking attendant|usher|concessions)\b",
+            title,
+        ):
+            return "Venue ticketing, guest/customer service or non-media facilities/rental role"
+        if re.search(r"\bworkforce (?:planning|management|analyst|scheduler)\b", title) and re.search(
+            r"\b(?:call cent(?:er|re)|contact cent(?:er|re)|customer care|customer support|ticketing operations)\b",
+            description[:2200],
+        ):
+            return "Venue/ticketing contact-center workforce role outside media scope"
+
     location = clean(" ".join(
         str(get(field, "") or "") for field in ("city", "state")
     )).lower()
@@ -12728,29 +12773,25 @@ def stingray_jobs(src):
             detail = BeautifulSoup(page.text, "html.parser")
             headings = [clean(h.get_text(" ")) for h in detail.find_all(["h1", "h2", "h3"])]
             title = next(
-                (h for h in headings if h and h.lower() != "open position at stingray"),
+                (h for h in headings if h and not _generic_job_title(h, src["Company"])
+                 and not re.fullmatch(r"(?:department|location|apply(?: now)?|responsibilities|qualifications|requirements|about us)", h, re.I)),
                 "",
             )
             if not title and detail.title:
                 title = clean(detail.title.get_text(" ")).split(" – ")[0]
-            if not title:
-                continue
             main = detail.find("main") or detail.find("article") or detail
             description = format_description(str(main))
             plain = clean(main.get_text(" "))
-            if re.fullmatch(r"(?:stingray\s+)?(?:jobs?|careers?|open positions?)", title, re.I):
+            if _generic_job_title(title, src["Company"]):
                 # Stingray detail pages can expose only a generic page heading.
                 # Recover the position from the posting's own opening sentence.
                 title = ""
                 for meta in detail.find_all("meta"):
                     meta_title = clean(meta.get("content", ""))
                     if meta.get("property") == "og:title" or meta.get("name") == "twitter:title":
-                        if meta_title and not re.fullmatch(
-                            r"(?:stingray\s+)?(?:jobs?|careers?|open positions?)",
-                            meta_title,
-                            re.I,
-                        ):
-                            title = re.split(r"\s+[|–—-]\s+", meta_title)[0]
+                        candidate = re.split(r"\s+[|–—-]\s+", meta_title)[0]
+                        if candidate and not _generic_job_title(candidate, src["Company"]):
+                            title = candidate
                             break
                 if not title:
                     title_match = re.search(
@@ -13812,6 +13853,18 @@ def jobvite_rendered(src):
                 description_text = clean(" ".join(lines[desc_index + 1:end_index]))
                 if len(description_text) < 200:
                     continue
+                if _generic_job_title(title, src["Company"]):
+                    # Card text is linked to this exact detail URL. Only use
+                    # plausible role labels, then fall back to job-level headings.
+                    title = _clean_import_title(title, src["Company"], page.content())
+                    if _generic_job_title(title, src["Company"]) and (
+                        3 <= len(label) <= 120
+                        and not _generic_job_title(label, src["Company"])
+                        and not re.fullmatch(r"apply(?: now)?|learn more|view (?:job|details)|read more", label, re.I)
+                    ):
+                        title = label
+                    if _generic_job_title(title, src["Company"]):
+                        title = _clean_import_title(title, src["Company"], description_text)
 
                 date_match = re.search(
                     r"(?:posted|date posted|posted date)\s*:?\s*"
@@ -14103,124 +14156,58 @@ def load_state():
         return {}
 
 
-def stateful(jobs):
+def stateful(jobs, industries=None, events=None):
     st = load_state()
     now = {j.url.rstrip("/").lower(): j for j in jobs}
     ret = list(jobs)
 
-    for k, j in now.items():
-        st[k] = {
-            "misses": 0,
-            "last_seen": TODAY.isoformat(),
-            "job": {
-                x: (
-                    getattr(j, x).isoformat()
-                    if isinstance(getattr(j, x), date)
-                    else getattr(j, x)
-                )
-                for x in j.__dataclass_fields__
-            },
+    def serialize(j):
+        return {
+            x: (getattr(j, x).isoformat() if isinstance(getattr(j, x), date) else getattr(j, x))
+            for x in j.__dataclass_fields__
         }
+
+    for k, j in now.items():
+        st[k] = {"misses": 0, "last_seen": TODAY.isoformat(), "job": serialize(j)}
 
     for k, r in list(st.items()):
         if k in now:
             continue
+        stored = r.get("job", {})
+        try:
+            x = dict(stored)
+            x["date"] = date.fromisoformat(x["date"])
+            x["employer_deadline"] = (
+                date.fromisoformat(x["employer_deadline"]) if x.get("employer_deadline") else None
+            )
+            job = Job(**x)
+        except (ValueError, TypeError, KeyError):
+            del st[k]
+            continue
 
-        # A targeted production crawl only reconciles the selected employers.
-        # Keep unrelated state entries untouched so a partial run cannot count
-        # them as missing or remove their current jobs from the published feed.
-        stored_job = r.get("job", {})
-        if (
+        # Apply the same pre-import rules to retained state even during a
+        # targeted crawl; rejected jobs must not survive a one-run miss grace.
+        kept, rejected = apply_preimport_rules([job], industries, events)
+        if rejected or not job_is_fresh(job) or job.category not in APPROVED:
+            del st[k]
+            continue
+
+        unrelated_target = (
             MJR_TARGET_COMPANY_KEYS
-            and _company_test_key(stored_job.get("company", "")) not in MJR_TARGET_COMPANY_KEYS
-        ):
-            try:
-                x = dict(stored_job)
-                pd = date.fromisoformat(x["date"])
-                if (TODAY - pd).days >= retention_days(x.get("jobtype")):
-                    del st[k]
-                    continue
-                x["date"] = pd
-                x["employer_deadline"] = (
-                    date.fromisoformat(x["employer_deadline"])
-                    if x.get("employer_deadline")
-                    else None
-                )
-                ret.append(Job(**x))
-            except Exception:
-                del st[k]
-            continue
-
-        # Purge previously retained conglomerate jobs as soon as a new scope
-        # filter identifies them. Do not let the normal one-run miss grace
-        # period reintroduce rejected Disney/ESPN or Meruelo positions.
-        if company_scope_rejection_reason(stored_job):
-            del st[k]
-            continue
-
-        r["misses"] = int(r.get("misses", 0)) + 1
-
-        if r["misses"] >= 2:
-            del st[k]
-            continue
-
-        x = stored_job
-
-        try:
-            pd = date.fromisoformat(x["date"])
-        except Exception:
-            del st[k]
-            continue
-
-        life = retention_days(x.get("jobtype"))
-
-        if (TODAY - pd).days >= life:
-            del st[k]
-            continue
-
-        dl = (
-            date.fromisoformat(x["employer_deadline"])
-            if x.get("employer_deadline")
-            else None
+            and _company_test_key(stored.get("company", "")) not in MJR_TARGET_COMPANY_KEYS
         )
-
-        x["date"] = pd
-        x["employer_deadline"] = dl
-
-        try:
-            # Recalculate category for retained jobs too, so a classifier
-            # improvement takes effect immediately instead of waiting for
-            # the state entry to disappear.
-            x["category"] = category(
-                x.get("title", ""),
-                x.get("description", ""),
-                "",
-                x.get("company", ""),
+        if not unrelated_target:
+            r["misses"] = int(r.get("misses", 0)) + 1
+            if r["misses"] >= 2:
+                del st[k]
+                continue
+            job.country = infer_country(job.city, job.company, job.description)
+            retained_location = ", ".join(part for part in [job.city, job.state] if part)
+            job.work_arrangement = normalize_work_arrangement(
+                job.description, retained_location, job.title
             )
-            # v73: employment-type parser improvements also apply immediately
-            # to jobs retained from state.
-            x["jobtype"] = jobtype(
-                x.get("title", ""),
-                x.get("description", ""),
-            )
-            x["country"] = infer_country(
-                x.get("city", ""),
-                x.get("company", ""),
-                x.get("description", ""),
-            )
-            # v81: recalculate retained jobs too. Older state entries may carry
-            # a false Remote/Hybrid value from an earlier classifier.
-            retained_location = ", ".join(
-                part for part in [x.get("city", ""), x.get("state", "")] if part
-            )
-            x["work_arrangement"] = normalize_work_arrangement(
-                x.get("description", ""),
-                retained_location,
-                x.get("title", ""),
-            )
-            ret.append(Job(**x))
-        except Exception:
-            pass
+        r["job"] = serialize(job)
+        ret.append(job)
 
     STATE_FILE.write_text(json.dumps(st, indent=2, default=str))
     return ret
@@ -14387,6 +14374,302 @@ def _clean_lotus_description(title, description):
     return cleaned if len(strip_html(cleaned)) >= 200 else description
 
 
+
+def _employer_key(value):
+    return re.sub(r"\b(?:incorporated|inc|llc|ltd|corp|corporation)\.?$", "",
+                  clean(value).casefold()).strip(" ,.")
+
+
+def _generic_job_title(title, company):
+    title_low = clean(title).casefold().strip(" -|–—")
+    employer = clean(company).casefold()
+    if not title_low or title_low == employer:
+        return True
+    if re.fullmatch(
+        r"(?:jobs?|careers?|career page|job openings?|career opportunities|"
+        r"open positions?|current openings?|job opportunities|job details?|"
+        r"open position at .+|employment opportunities)", title_low,
+    ):
+        return True
+    return bool(employer and re.fullmatch(
+        re.escape(employer) + r"\s*(?:[-|–—:]\s*)?(?:jobs?|careers?|career page|job openings?|career opportunities)",
+        title_low,
+    ))
+
+
+def _clean_import_title(title, company, description=""):
+    title = clean(title)
+    # Strip generic page chrome, but preserve a real specialty, station or market.
+    title, removed_page = re.subn(r"\s*[-|–—:]\s*career page\s*$", "", title, flags=re.I)
+    parts = re.split(r"\s+[-|–—]\s+", title)
+    if removed_page and len(parts) > 1:
+        suffix = _employer_key(parts[-1])
+        employer = _employer_key(company)
+        if suffix == employer or suffix == employer + " group":
+            title = " - ".join(parts[:-1])
+
+    if _generic_job_title(title, company):
+        # Recover only explicitly labelled job titles or specific role headings,
+        # never a guessed title from a generic employer page or URL slug.
+        soup = BeautifulSoup(description or "", "html.parser")
+        candidates = []
+        for node in soup.select("h1, h2, h3, h4"):
+            candidates.append(clean(node.get_text(" ")))
+        for node in soup.select("p, li"):
+            line = clean(node.get_text(" "))
+            match = re.match(r"^(?:job title|position title|job position)\s*:\s*(.{3,120})$", line, re.I)
+            if match:
+                candidates.insert(0, match.group(1))
+        signal = r"\b(?:intern(?:ship)?s?|producer|reporter|anchor|writer|editor|host|announcer|engineer|developer|technician|director|manager|coordinator|assistant|specialist|analyst|executive|associate|photographer|designer|artist|accountant|recruiter|consultant|journalist|operator|personality|officer)\b"
+        # On NYPR's Jobvite pages the old parser flattened the individual
+        # job title followed by its station/organization into one paragraph.
+        # Recover the role only from that specific, observed layout.
+        if clean(company).casefold() == "new york public radio":
+            first = clean(soup.get_text(" "))
+            match = re.match(
+                r"^(?:Description\s+)?(.{3,100}?)\s+(?:New York Public Radio|WNYC(?:\s|/)|The WNYC\b)",
+                first, re.I,
+            )
+            if match:
+                candidates.insert(0, clean(match.group(1)))
+        for candidate in candidates:
+            if (
+                3 <= len(candidate) <= 120
+                and not _generic_job_title(candidate, company)
+                and re.search(signal, candidate, re.I)
+                and not re.search(r"\b(?:responsibilities|qualifications|requirements|benefits|about us|how to apply)\b", candidate, re.I)
+            ):
+                return candidate
+    return title
+
+
+def _source_industry_map(sources):
+    result = {}
+    for row in sources:
+        industry = clean(row.get("Industry", ""))
+        if industry:
+            result[("source", clean(row.get("URL", "")).rstrip("/").casefold())] = industry
+            result[("company", _employer_key(row.get("Company", "")))] = industry
+    return result
+
+
+def _import_industry(job, industries):
+    # Job-level employer is more precise than a third-party board's industry.
+    return industries.get(("company", _employer_key(job.company))) or industries.get(
+        ("source", clean(job.source).rstrip("/").casefold()), ""
+    )
+
+
+def _preimport_category(job, industry):
+    title = clean(job.title).casefold()
+    desc = strip_html(job.description)[:2500].casefold()
+    company = clean(job.company).casefold()
+    ind = clean(industry).casefold()
+
+    if job.jobtype == "Internship" or re.search(
+        r"\b(?:intern|internship|internships|fellowship|trainee program)\b", title
+    ):
+        return "Internships"
+
+    # Technical systems support is an engineering function even when the
+    # system serves the finance office. HRIS itself follows MJR's HR rule.
+    if re.search(r"\b(?:finance systems support|financial systems support|data platform engineer|software engineer|software developer|systems engineer|network engineer)\b", title) and not re.search(r"\bhris\b", title):
+        return "Engineering"
+
+    # HR/finance at qualifying media employers is kept, even if the title
+    # mentions marketing/sales or the description contains those words.
+    if re.search(
+        r"\b(?:human resources|hris|hr (?:business partner|manager|director|coordinator|specialist|analyst)|"
+        r"people operations|people & culture|talent acquisition|recruit(?:er|ing|ment)|"
+        r"compensation(?: and benefits)?|benefits (?:manager|specialist|analyst)|"
+        r"payroll|accountant|accounting|accounts payable|accounts receivable|"
+        r"controllership|controller|finance|financial planning|financial analyst|fp&a|treasury|"
+        r"chief financial officer|cfo)\b", title,
+    ):
+        return "Business Office"
+
+    if re.search(r"\b(?:master control)\b", title):
+        return "Television"
+
+    if re.search(
+        r"\b(?:news technology coordinator|news technology manager|news technology specialist|"
+        r"data platform engineer|broadcast engineer|chief engineer|software engineer|software developer|"
+        r"systems engineer|systems administrator|network engineer|network administrator|"
+        r"information technology|it support|it technician|it manager|help desk|desktop support|"
+        r"cybersecurity|information security|devops|data engineer|cloud engineer|"
+        r"transmission engineer|transmitter technician)\b", title,
+    ):
+        return "Engineering"
+
+    # A sales account executive stays Sales even when selling podcasts or digital.
+    if re.search(r"\b(?:account executive|account manager|account coordinator|sales|advertising sales|business development|"
+                 r"sponsorship sales|brand activation|activation group|non[- ]traditional revenue|ntr|"
+                 r"marketing (?:manager|director|specialist|coordinator|executive)|advertising operations|ad operations)\b", title) and not re.search(
+        r"\b(?:salesforce|producer|news anchor|news reporter)\b", title,
+    ):
+        return "Sales & Marketing"
+
+    if re.search(r"\b(?:cleanup artist|clean[- ]up artist|storyboard artist|"
+                 r"animation artist|animator|vfx artist|visual effects artist)\b", title) and (
+        ind == "television" or any(x in company for x in ("disney", "animation", "studio", "pixar", "lionsgate", "warner bros"))
+        or re.search(r"\b(?:animation|film|motion picture)\b", desc)
+    ):
+        return "Film Production"
+
+    # Use platform-specific titles and actual job opening, not incidental
+    # employer boilerplate. Mixed Radio/TV employers need role-level signals.
+    tv_title = re.search(r"\b(?:television|tv|newscast|on[- ]camera|master control)\b", title)
+    radio_title = re.search(r"\b(?:radio|board operator|radio personality|air personality|disc jockey)\b", title)
+    tv_desc = re.search(r"\b(?:television station|tv station|newscast|on[- ]camera|television news|television production)\b", desc)
+    radio_desc = re.search(r"\b(?:radio station|radio news|radio programming|radio network|broadcast radio|audio broadcast)\b", desc)
+    platform = ""
+    if tv_title and not radio_title:
+        platform = "Television"
+    elif radio_title and not tv_title:
+        platform = "Radio"
+    elif ind == "journalism" and not tv_title and not radio_title:
+        platform = ""
+    elif tv_desc and not radio_desc:
+        platform = "Television"
+    elif radio_desc and not tv_desc:
+        platform = "Radio"
+    elif ind in {"radio", "television"}:
+        platform = ind.title()
+    elif job.category in {"Radio", "Television"}:
+        platform = job.category
+
+    if re.search(r"\b(?:traffic (?:anchor|reporter)|news (?:anchor|writer|reporter|producer)|"
+                 r"anchor(?:/reporter)?|reporter|meteorologist|photojournalist|multimedia journalist|"
+                 r"assignment (?:editor|desk)|producer|technical director|production technician|"
+                 r"broadcast operations manager)\b", title):
+        # Explicit digital, web, social and podcast production remains digital,
+        # not a default on-air job. Preserve existing film/animation categories.
+        explicit_digital = re.search(r"\b(?:digital|web|social|podcast|streaming)\b", title)
+        if explicit_digital and re.search(r"\b(?:producer|editor)\b", title):
+            return "Digital"
+        if not explicit_digital and job.category != "Film Production" and not re.search(r"\b(?:effects|vfx|animation|pipeline|lighting)\b", title):
+            if platform:
+                # On-air traffic should follow TV/radio context, not commercial traffic.
+                return platform
+            if ind == "journalism" and not re.search(r"\btechnical director\b", title):
+                return "Journalism"
+            if re.search(r"\btraffic (?:anchor|reporter)\b", title):
+                return "Radio"
+
+    # Clear digital and business-office roles must not inherit a station's
+    # fallback classification simply because the source is radio/television.
+    if re.search(r"\b(?:social media|web editor|web producer|digital content|digital editor|"
+                 r"product manager|product owner|ux designer|ui designer)\b", title):
+        return "Digital"
+    if re.search(r"\b(?:executive assistant|administrative assistant|office manager|"
+                 r"legal counsel|attorney|paralegal|traffic coordinator|traffic director|"
+                 r"continuity coordinator|accounts payable|accounts receivable)\b", title):
+        return "Business Office"
+
+    # Do not allow wrong generic classifications to displace known source
+    # categories. A previously unapproved category still needs a valid fallback.
+    if job.category in APPROVED:
+        return job.category
+    return category(job.title, job.description, industry, job.company)
+
+
+def apply_preimport_rules(jobs, industries=None, events=None):
+    industries = industries or {}
+    kept, rejected = [], []
+    for job in jobs:
+        old_title, old_category, old_type = job.title, job.category, job.jobtype
+        job.title = _clean_import_title(job.title, job.company, job.description)
+        _normalize_disney_metadata(job)
+        reason = company_scope_rejection_reason(job)
+        if not reason and _generic_job_title(job.title, job.company):
+            reason = "Generic career page or employer name, not a verified job title"
+        if reason:
+            rejected.append((job, reason))
+            if events is not None:
+                events.append(("preimport_rejected", job, reason))
+            continue
+        # If the source supplied a generic page title, the old category was
+        # inferred from the wrong role. Re-run the classifier on the real title.
+        industry = _import_industry(job, industries)
+        if _generic_job_title(old_title, job.company) and old_title != job.title:
+            job.category = category(job.title, job.description, industry, job.company)
+        # Respect structured type except an unambiguous internship title.
+        if re.search(r"\b(?:intern|internships?)\b", job.title, re.I):
+            job.jobtype = "Internship"
+        job.category = _preimport_category(job, industry)
+        if events is not None:
+            for field, old, new in (
+                ("title", old_title, job.title), ("category", old_category, job.category),
+                ("jobtype", old_type, job.jobtype),
+            ):
+                if old != new:
+                    events.append(("preimport_" + field + "_corrected", job, f"Changed {old!r} to {new!r}"))
+        kept.append(job)
+    return kept, rejected
+
+
+def _third_party_job(job):
+    return (
+        clean(job.company).casefold() == "rtdna"
+        or (urlparse(job.source).hostname or "").casefold().endswith(".rtdna.org")
+        or (urlparse(job.url).hostname or "").casefold().endswith(".rtdna.org")
+    )
+
+
+def _prefer_direct_urls(jobs):
+    chosen = {}
+    for job in jobs:
+        key = job.url.rstrip("/").lower()
+        prior = chosen.get(key)
+        if prior is None or not _third_party_job(job) or _third_party_job(prior):
+            chosen[key] = job
+    return list(chosen.values())
+
+
+def _verified_cross_source_duplicates(jobs):
+    """Prefer the direct employer only when independently corroborated.
+
+    Same title alone is not enough: separate markets and separate direct
+    requisitions must remain in the feed.
+    """
+    direct = {}
+    def key(job):
+        if not clean(job.city) or not clean(job.country) or " / " in job.city:
+            return None
+        city, state, country = job.city, job.state, job.country
+        if not state and "," in city:
+            city, state, country = _split_adp_location(city)
+        if not state:
+            return None
+        # Normalize a US state name and code to the same value. For other
+        # geography, retain the exact source region if there is no mapping.
+        if country.upper() == "US":
+            norm_city, norm_state, _ = _siriusxm_location_parts(city, state, country)
+            city, state = norm_city or city, norm_state or state
+        location = (clean(city).casefold(), clean(state).casefold(), clean(country).casefold())
+        return (_employer_key(job.company), clean(job.title).casefold(), location)
+    for job in jobs:
+        if not _third_party_job(job) and key(job):
+            direct.setdefault(key(job), []).append(job)
+    kept, duplicates = [], []
+    for job in jobs:
+        candidates = direct.get(key(job), []) if _third_party_job(job) else []
+        description = strip_html(job.description).casefold()
+        # Require substantial identical or contained description and exactly
+        # one matching direct vacancy. Never infer duplicates from title alone.
+        matches = []
+        if len(description) >= 300:
+            for candidate in candidates:
+                other = strip_html(candidate.description).casefold()
+                if len(other) >= 300 and (description in other or other in description):
+                    matches.append(candidate)
+        if len(matches) == 1:
+            duplicates.append((job, matches[0], "verified direct-employer duplicate"))
+        else:
+            kept.append(job)
+    return kept, duplicates
+
+
 def finalize_jobs(jobs):
     """Apply feed-wide corrections after fresh and retained jobs are combined."""
     recovered = set()
@@ -14395,12 +14678,7 @@ def finalize_jobs(jobs):
         j.description = format_description(j.description)
         # Some ATS page titles append the employer and a generic "Career Page"
         # label. Keep the actual role name in the feed and in JBoard.
-        j.title = re.sub(
-            r"\s*(?:[-|]\s*[^-|]+)?\s*[-|]\s*Career Page\s*$",
-            "",
-            clean(j.title),
-            flags=re.I,
-        )
+        j.title = _clean_import_title(j.title, j.company, j.description)
         _normalize_disney_metadata(j)
         if clean(j.company).lower() == "lotus":
             j.description = _clean_lotus_description(j.title, j.description)
@@ -14431,11 +14709,13 @@ def finalize_jobs(jobs):
         chosen[key] = keep
         duplicate_warnings.append((drop, keep, key))
 
-    kept_urls = {j.url for j in chosen.values()}
+    final, cross_source_duplicates = _verified_cross_source_duplicates(list(chosen.values()))
+    duplicate_warnings.extend(cross_source_duplicates)
+    kept_urls = {j.url for j in final}
     arrangement_corrections = [
         item for item in arrangement_corrections if item[0].url in kept_urls
     ]
-    return list(chosen.values()), recovered, duplicate_warnings, arrangement_corrections
+    return final, recovered, duplicate_warnings, arrangement_corrections
 
 
 def write_quality_report(
@@ -14443,6 +14723,7 @@ def write_quality_report(
     recovered_locations,
     duplicate_warnings,
     arrangement_corrections,
+    preimport_events=(),
 ):
     rows = []
 
@@ -14459,6 +14740,9 @@ def write_quality_report(
             j.url,
             detail,
         ])
+
+    for kind, job, detail in preimport_events:
+        add(kind, "info", job, detail)
 
     for dropped, kept, key in duplicate_warnings:
         add(
@@ -14519,6 +14803,7 @@ def write_quality_report(
             re.search(r"\b(?:account executive|sales manager|director of sales|sales director)\b", title_low)
             and j.jobtype != "Internship"
             and j.category != "Sales & Marketing"
+            and not re.search(r"\b(?:data platform engineer|software engineer|systems engineer)\b", title_low)
         ):
             add("category_conflict", "warning", j, "Sales title may belong in Sales & Marketing")
 
@@ -17385,6 +17670,9 @@ def main():
             row["URL"] = "https://careers.cmg.com/go/All-Jobs/9298500/"
             row["Active"] = "True"
 
+    industries = _source_industry_map(sources)
+    preimport_events = []
+
     # Also accept legacy names when they are entered manually.
     if "cox radio" in MJR_TEST_COMPANIES:
         MJR_TEST_COMPANIES.discard("cox radio")
@@ -17655,7 +17943,7 @@ def main():
             # Apply the narrow source/employer scope filters before state
             # reconciliation so rejected postings never enter retained state.
             scope_rejected = []
-            got, scope_rejected = apply_company_scope_filters(got)
+            got, scope_rejected = apply_preimport_rules(got, industries, preimport_events)
             if scope_rejected:
                 print(
                     f"{s['Company']} scope filter rejected "
@@ -17766,29 +18054,18 @@ def main():
         jobs += voiceover_jobs
         audit.extend(voiceover_audit)
 
-    ded = {
-        j.url.rstrip("/").lower(): j
-        for j in jobs
-        if j.url
-        and len(j.description) >= 200
-        and job_is_fresh(j)
-        and j.category in APPROVED
-    }
+    jobs, _ = apply_preimport_rules(jobs, industries, preimport_events)
+    fresh = [
+        j for j in jobs if j.url and len(j.description) >= 200
+        and job_is_fresh(j) and j.category in APPROVED
+    ]
+    jobs = stateful(_prefer_direct_urls(fresh), industries, preimport_events)
 
-    jobs = stateful(list(ded.values()))
-
-    # Final defense after state reconciliation: no previously cached or newly
-    # collected out-of-scope conglomerate job may reach the XML.
-    jobs, final_scope_rejected = apply_company_scope_filters(jobs)
+    # Final defense covers all fresh and retained jobs, including special sources.
+    jobs, final_scope_rejected = apply_preimport_rules(jobs, industries, preimport_events)
     if final_scope_rejected:
-        print(f"Final scope filter rejected {len(final_scope_rejected)} non-media jobs")
-
-    ded = {
-        j.url.rstrip("/").lower(): j
-        for j in jobs
-    }
-
-    jobs = list(ded.values())
+        print(f"Final quality filter rejected {len(final_scope_rejected)} jobs")
+    jobs = _prefer_direct_urls(jobs)
     jobs, recovered_locations, duplicate_warnings, arrangement_corrections = finalize_jobs(jobs)
 
     write_xml(jobs)
@@ -17797,6 +18074,7 @@ def main():
         recovered_locations,
         duplicate_warnings,
         arrangement_corrections,
+        preimport_events,
     )
 
     with AUDITFILE.open(
