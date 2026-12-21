@@ -2,6 +2,7 @@
 import json
 import tempfile
 import unittest
+from datetime import timedelta
 from pathlib import Path
 from unittest.mock import patch
 
@@ -152,12 +153,14 @@ class PreimportQualityTests(unittest.TestCase):
         old_bad = job("Ticket Sales Representative", "AEG Worldwide", url="https://example.test/bad")
         old_good = job("Master Control Operator", "TEGNA", "Engineering", url="https://example.test/good")
         old_hr = job("HRIS Analyst", "Audacy", "Radio", url="https://example.test/hr")
+        expired = job("News Producer", "Audacy", "Radio", url="https://example.test/expired")
+        expired.date = crawler.TODAY - timedelta(days=14)
         with tempfile.TemporaryDirectory() as d:
             state = Path(d) / "state.json"
             def record(j):
                 return {"misses": 0, "last_seen": crawler.TODAY.isoformat(),
                         "job": {**j.__dict__, "date": j.date.isoformat()}}
-            state.write_text(json.dumps({j.url: record(j) for j in (old_bad, old_good, old_hr)}))
+            state.write_text(json.dumps({j.url: record(j) for j in (old_bad, old_good, old_hr, expired)}))
             events = []
             with patch.object(crawler, "STATE_FILE", state), patch.object(crawler, "MJR_TARGET_COMPANY_KEYS", {"unrelated"}):
                 jobs = crawler.stateful([], {}, events)
@@ -165,6 +168,7 @@ class PreimportQualityTests(unittest.TestCase):
                     "Master Control Operator": "Television", "HRIS Analyst": "Business Office"})
                 saved = json.loads(state.read_text())
                 self.assertNotIn(old_bad.url, saved)
+                self.assertNotIn(expired.url, saved)
                 self.assertEqual(saved[old_good.url]["misses"], 0)
                 self.assertEqual(saved[old_good.url]["job"]["category"], "Television")
                 self.assertTrue(any(e[0] == "preimport_rejected" for e in events))

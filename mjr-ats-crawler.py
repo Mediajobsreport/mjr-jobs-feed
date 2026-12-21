@@ -14188,7 +14188,12 @@ def stateful(jobs, industries=None, events=None):
         # Apply the same pre-import rules to retained state even during a
         # targeted crawl; rejected jobs must not survive a one-run miss grace.
         kept, rejected = apply_preimport_rules([job], industries, events)
-        if rejected or not job_is_fresh(job) or job.category not in APPROVED:
+        # Preserve the existing retention window for cached jobs, including
+        # employers with live job boards (fresh enumerations use job_is_fresh).
+        if (
+            rejected or (TODAY - job.date).days >= retention_days(job.jobtype)
+            or job.category not in APPROVED
+        ):
             del st[k]
             continue
 
