@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T23:45:24.032Z",
+  "generated": "2026-12-21T05:52:39.790Z",
   "version": "2.7",
   "newestDate": "2026-12-19",
   "stale": false,
@@ -10,7 +10,7 @@
     },
     "CPSC": {
       "ok": true,
-      "count": 10124
+      "count": 8013
     },
     "USDA": {
       "ok": true,
@@ -1031,7 +1031,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V813000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V813000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V813-0142.pdf",
       "score": 109
     },
     {
@@ -1048,7 +1048,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E092000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E092000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E092-5795.pdf",
       "score": 105
     },
     {
@@ -1670,25 +1670,6 @@
       "score": 78
     },
     {
-      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
-      "source": "FDA",
-      "category": "food",
-      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
-      "reason": "May contain undeclared milk.",
-      "brand": "Amy’s",
-      "company": "Amy’s Kitchen",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "score": 78
-    },
-    {
       "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
       "source": "FDA",
       "category": "food",
@@ -1705,6 +1686,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "score": 78
+    },
+    {
+      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
+      "source": "FDA",
+      "category": "food",
+      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
+      "reason": "May contain undeclared milk.",
+      "brand": "Amy’s",
+      "company": "Amy’s Kitchen",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "score": 78
     },
     {
@@ -1746,25 +1746,6 @@
       "score": 75
     },
     {
-      "id": "FDA-2026-12-10-nuwati-herbals-toxaway-teas-net-wt-6oz-170g-toxaway-teas-net-wt-3oz-85",
-      "source": "FDA",
-      "category": "food",
-      "title": "Nuwati Herbals Toxaway Teas Recalled",
-      "reason": "Potential to be contaminated with Salmonella",
-      "brand": "Nuwati Herbals",
-      "company": "Nuwati Herbals",
-      "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-      "date": "2026-12-10",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-      "score": 75
-    },
-    {
       "id": "FDA-2026-12-10-iyasa-holistics-organic-neem-leaf-powder-iyasa-holistics-llc",
       "source": "FDA",
       "category": "food",
@@ -1781,6 +1762,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
+      "score": 75
+    },
+    {
+      "id": "FDA-2026-12-10-nuwati-herbals-toxaway-teas-net-wt-6oz-170g-toxaway-teas-net-wt-3oz-85",
+      "source": "FDA",
+      "category": "food",
+      "title": "Nuwati Herbals Toxaway Teas Recalled",
+      "reason": "Potential to be contaminated with Salmonella",
+      "brand": "Nuwati Herbals",
+      "company": "Nuwati Herbals",
+      "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+      "date": "2026-12-10",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "score": 75
     },
     {
@@ -2000,7 +2000,7 @@
       "majorRetailers": [],
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
       "score": 64
     },
     {
@@ -2124,7 +2124,7 @@
       "pet": false,
       "majorBrand": false,
       "campaign": "26V803000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V803000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V803-1873.pdf",
       "score": 58
     },
     {
