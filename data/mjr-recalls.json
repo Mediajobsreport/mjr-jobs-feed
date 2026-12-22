@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T17:59:06.637Z",
+  "generated": "2026-12-22T02:13:34.660Z",
   "version": "2.7",
   "newestDate": "2026-12-21",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1150
+      "count": 1134
     },
     "CPSC": {
       "ok": true,
@@ -972,6 +972,25 @@
       "score": 101
     },
     {
+      "id": "FDA-2026-12-21-klein-s-chocolate-lentils-klein-s-naturals",
+      "source": "FDA",
+      "category": "food",
+      "title": "Klein’s Chocolate Lentils Recalled",
+      "reason": "Contains undeclared milk",
+      "brand": "Klein’s",
+      "company": "Klein’s Naturals",
+      "product": "Chocolate Lentils",
+      "date": "2026-12-21",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+      "score": 98
+    },
+    {
       "id": "FDA-2026-12-14-b-braun-b3-low-volume-bloodlines-with-no-chamber-and-either-a-2-6mm-or",
       "source": "FDA",
       "category": "health",
@@ -1006,7 +1025,7 @@
       "majorRetailers": [],
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
       "score": 95
     },
     {
@@ -1379,25 +1398,6 @@
       "score": 78
     },
     {
-      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
-      "source": "FDA",
-      "category": "food",
-      "title": "Rize of Hope Chocolate Bars Recalled",
-      "reason": "Undeclared milk, wheat, and soy allergens",
-      "brand": "Rize of Hope",
-      "company": "South Prime Enterprises dba Rize of Hope",
-      "product": "Chocolate Bars",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
-      "score": 78
-    },
-    {
       "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
       "source": "FDA",
       "category": "food",
@@ -1414,6 +1414,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "score": 78
+    },
+    {
+      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
+      "source": "FDA",
+      "category": "food",
+      "title": "Rize of Hope Chocolate Bars Recalled",
+      "reason": "Undeclared milk, wheat, and soy allergens",
+      "brand": "Rize of Hope",
+      "company": "South Prime Enterprises dba Rize of Hope",
+      "product": "Chocolate Bars",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
       "score": 78
     },
     {
@@ -1602,7 +1621,7 @@
       "majorRetailers": [],
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 70
     },
     {
@@ -2307,25 +2326,6 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
-      "score": 45
-    },
-    {
-      "id": "FDA-2026-11-10-family-farmstead-raw-mild-cheddar-raw-sharp-cheddar-family-farmstead-d",
-      "source": "FDA",
-      "category": "food",
-      "title": "Family Farmstead Raw Mild Cheddar; Raw Sharp Cheddar Recalled",
-      "reason": "Potential to be contaminated with Listeria monocytogenes.",
-      "brand": "Family Farmstead",
-      "company": "Family Farmstead Dairy",
-      "product": "Raw Mild Cheddar; Raw Sharp Cheddar",
-      "date": "2026-11-10",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and",
       "score": 45
     }
   ]
