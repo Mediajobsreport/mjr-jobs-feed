@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T20:47:34.190Z",
+  "generated": "2026-12-23T00:33:03.649Z",
   "version": "2.7",
   "newestDate": "2026-12-22",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1152
+      "count": 1136
     },
     "CPSC": {
       "ok": true,
@@ -102,7 +102,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V821000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V821000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V821-3705.pdf",
       "score": 174
     },
     {
@@ -955,6 +955,25 @@
       "score": 101
     },
     {
+      "id": "FDA-2026-12-22-church-brothers-farms-little-gems-salad-kit-champagne-church-brothers-",
+      "source": "FDA",
+      "category": "food",
+      "title": "Church Brothers Farms Little Gems Salad Kit, Champagne Recalled",
+      "reason": "Undeclared Allergen –eggs",
+      "brand": "Church Brothers Farms",
+      "company": "Church Brothers Farms",
+      "product": "Little Gems Salad Kit, Champagne",
+      "date": "2026-12-22",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "score": 98
+    },
+    {
       "id": "FDA-2026-12-21-klein-s-chocolate-lentils-klein-s-naturals",
       "source": "FDA",
       "category": "food",
@@ -1004,7 +1023,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V820000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V820000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V820-1358.pdf",
       "score": 97
     },
     {
@@ -1038,7 +1057,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V815000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V815000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V815-8032.pdf",
       "score": 97
     },
     {
@@ -1543,7 +1562,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V808000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V808-0784.pdf",
       "score": 73
     },
     {
@@ -1560,7 +1579,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E093000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E093000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E093-8059.pdf",
       "score": 73
     },
     {
@@ -1619,25 +1638,6 @@
       "score": 70
     },
     {
-      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
-      "source": "FDA",
-      "category": "food",
-      "title": "Rize of Hope Chocolate Bars Recalled",
-      "reason": "Undeclared milk, wheat, and soy allergens",
-      "brand": "Rize of Hope",
-      "company": "South Prime Enterprises dba Rize of Hope",
-      "product": "Chocolate Bars",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
-      "score": 70
-    },
-    {
       "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
       "source": "FDA",
       "category": "food",
@@ -1654,6 +1654,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "score": 70
+    },
+    {
+      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
+      "source": "FDA",
+      "category": "food",
+      "title": "Rize of Hope Chocolate Bars Recalled",
+      "reason": "Undeclared milk, wheat, and soy allergens",
+      "brand": "Rize of Hope",
+      "company": "South Prime Enterprises dba Rize of Hope",
+      "product": "Chocolate Bars",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 70
     },
     {
@@ -1892,7 +1911,7 @@
       "majorRetailers": [],
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 58
     },
     {
@@ -2298,24 +2317,7 @@
       "units": 0,
       "pet": false,
       "majorBrand": false,
-      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-pulled-pork-products-due-misbranding-and",
-      "score": 50
-    },
-    {
-      "id": "NHTSA-26V835000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Highland Ridge Tt Colt Vehicles Recalled",
-      "reason": "Highland Ridge RV (Highland Ridge) is recalling certain 2027 Colt travel trailers. The Federal Certification and Tire and Loading Information labels may list the incorrect tire size and/or GAWR. As such, these vehicles…",
-      "brand": "Highland Ridge Tt",
-      "company": "Highland Ridge RV",
-      "product": "Colt",
-      "date": "2026-12-18",
-      "units": 213,
-      "pet": false,
-      "majorBrand": false,
-      "campaign": "26V835000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V835-9825.pdf",
+      "url": "https://www.fsis.usda.gov/index%2Ephp/recalls-alerts/fsis-issues-public-health-alert-ready-eat-meatloaf-products-due-misbranding-and",
       "score": 50
     }
   ]
