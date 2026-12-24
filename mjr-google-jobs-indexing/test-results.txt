@@ -1,0 +1,29 @@
+{"mode":"dry-run","liveSubmissions":0,"active":1,"queued":1,"simulatedAttemptsToday":1,"cap":150,"results":[{"at":"2026-12-23T15:00:00.000Z","url":"https://jobs.mediajobsreport.com/jobs/1-test","type":"URL_UPDATED","result":"eligible","mode":"dry-run"}]}
+{"mode":"dry-run","liveSubmissions":0,"active":1,"queued":1,"simulatedAttemptsToday":1,"cap":150,"results":[]}
+{"mode":"dry-run","liveSubmissions":0,"active":1,"queued":1,"simulatedAttemptsToday":150,"cap":150,"results":[]}
+✔ only job sitemap files are selected (3.984776ms)
+✔ malformed index and duplicate component fail closed (0.821981ms)
+✔ sitemap whitelist rejects category, external host, duplicate, empty (1.977942ms)
+✔ complete scan merges valid parts (6.813698ms)
+✔ failed child aborts complete scan (1.520586ms)
+✔ valid job passes preflight (2.551945ms)
+✔ noindex, canonical and expired job rejected (3.008072ms)
+✔ remote location malformed object rejected (0.656015ms)
+✔ removal must return 404/410, not redirect or 200 (1.868156ms)
+✔ initial baseline queues only verified backlog, not all listings (3.479727ms)
+✔ new and changed jobs deduplicate (1.739705ms)
+✔ missing job needs two scans separated by time and reappearance cancels deletion (1.84544ms)
+✔ large sitemap drop cannot cause deletion storm (0.232767ms)
+✔ dry-run persists dedup and quota, never sends Google calls (45.257744ms)
+✔ daily budget stops further simulated checks (1.089623ms)
+✔ pause and live lock before website access (3.065988ms)
+✔ full catalog scale: 3,833 unique URLs across two components (83.850293ms)
+✔ duplicate across component sitemaps fails closed (1.195325ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 375.045185
