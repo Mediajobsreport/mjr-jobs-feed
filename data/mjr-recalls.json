@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T20:12:51.206Z",
+  "generated": "2026-12-24T00:27:52.742Z",
   "version": "2.7",
   "newestDate": "2026-12-23",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1154
+      "count": 1138
     },
     "CPSC": {
       "ok": true,
@@ -160,8 +160,52 @@
       ],
       "majorRetailer": true,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 152
+    },
+    {
+      "id": "FDA-2026-12-23-rawr-chicken-eats-frozen-raw-cat-food-like-a-lion-llc-dba-rawr",
+      "source": "FDA",
+      "category": "food",
+      "title": "RAWR Chicken Eats frozen raw cat food Recalled",
+      "reason": "Salmonella contamination",
+      "brand": "RAWR",
+      "company": "Like A Lion LLC dba RAWR",
+      "product": "Chicken Eats frozen raw cat food",
+      "date": "2026-12-23",
+      "units": 0,
+      "pet": true,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+      "score": 151
+    },
+    {
+      "id": "CPSC-11060-allstar-recalls-sharper-image-tabletop-and-infinity-fire-pits-due-to-r",
+      "source": "CPSC",
+      "category": "consumer",
+      "title": "Allstar Recalls Sharper Image Tabletop and Infinity Fire Pits Due to Risk of Serious Injury from Burn…",
+      "reason": "Ignited flammable liquid can escape from the recalled fire pits or trigger flame jetting from the fuel containers, posing a risk of serious injury from burn and fire hazards.",
+      "brand": "",
+      "company": "",
+      "retailers": "Sold At: Ace Hardware, Burlington, Home Depot, Lowe’s, Kohl’s, Marshalls, Nordstrom, Rite Aid, Target, TJ Maxx, Walgreens, Walmart and other retailers nationwide, and online, including Amazon.com and Hsn.com from January 2023 through June 2026 for between $30 and $50.",
+      "majorRetailers": [
+        "Walmart",
+        "Target",
+        "Amazon",
+        "The Home Depot",
+        "Walgreens"
+      ],
+      "majorRetailer": true,
+      "product": "Sharper Image Tabletop Fire Pits and Sharper Image Tabletop Infinity Fire Pits",
+      "date": "2026-11-12",
+      "units": 265000,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.cpsc.gov/Recalls/2027/Allstar-Recalls-Sharper-Image-Tabletop-and-Infinity-Fire-Pits-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+      "score": 162
     },
     {
       "id": "FDA-2026-12-07-millville-malt-o-meal-great-value-mom-s-best-cereals-chestnut-hill-ama",
@@ -188,31 +232,6 @@
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
       "score": 143
-    },
-    {
-      "id": "CPSC-11060-allstar-recalls-sharper-image-tabletop-and-infinity-fire-pits-due-to-r",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Allstar Recalls Sharper Image Tabletop and Infinity Fire Pits Due to Risk of Serious Injury from Burn…",
-      "reason": "Ignited flammable liquid can escape from the recalled fire pits or trigger flame jetting from the fuel containers, posing a risk of serious injury from burn and fire hazards.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold At: Ace Hardware, Burlington, Home Depot, Lowe’s, Kohl’s, Marshalls, Nordstrom, Rite Aid, Target, TJ Maxx, Walgreens, Walmart and other retailers nationwide, and online, including Amazon.com and Hsn.com from January 2023 through June 2026 for between $30 and $50.",
-      "majorRetailers": [
-        "Walmart",
-        "Target",
-        "Amazon",
-        "The Home Depot",
-        "Walgreens"
-      ],
-      "majorRetailer": true,
-      "product": "Sharper Image Tabletop Fire Pits and Sharper Image Tabletop Infinity Fire Pits",
-      "date": "2026-11-12",
-      "units": 265000,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/Allstar-Recalls-Sharper-Image-Tabletop-and-Infinity-Fire-Pits-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
-      "score": 162
     },
     {
       "id": "NHTSA-26V782000",
@@ -269,25 +288,6 @@
       "campaign": "26V765000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V765-0225.pdf",
       "score": 152
-    },
-    {
-      "id": "FDA-2026-12-19-organicgirl-baby-spring-mix-organicgirl",
-      "source": "FDA",
-      "category": "food",
-      "title": "organicgirl Baby Spring Mix Recalled",
-      "reason": "Potential contamination with Listeria monocytogenes.",
-      "brand": "organicgirl",
-      "company": "Organicgirl",
-      "product": "Baby Spring Mix",
-      "date": "2026-12-19",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-      "score": 113
     },
     {
       "id": "CPSC-11096-bestway-recalls-certain-bestway-and-coleman-above-ground-pools-with-co",
@@ -741,6 +741,25 @@
       "score": 115
     },
     {
+      "id": "FDA-2026-12-19-organicgirl-baby-spring-mix-organicgirl",
+      "source": "FDA",
+      "category": "food",
+      "title": "organicgirl Baby Spring Mix Recalled",
+      "reason": "Potential contamination with Listeria monocytogenes.",
+      "brand": "organicgirl",
+      "company": "Organicgirl",
+      "product": "Baby Spring Mix",
+      "date": "2026-12-19",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+      "score": 113
+    },
+    {
       "id": "FDA-2026-11-17-priano-protein-carbonara-tortelloni-and-protein-herb-cheese-tortelloni",
       "source": "FDA",
       "category": "food",
@@ -1036,7 +1055,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V828000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V828000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V828-7890.pdf",
       "score": 97
     },
     {
@@ -1349,7 +1368,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V774000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V774000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V774-9157.pdf",
       "score": 85
     },
     {
@@ -1366,7 +1385,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V749000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V749000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V749-2638.pdf",
       "score": 85
     },
     {
@@ -1811,7 +1830,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V777000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V777000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V777-3684.pdf",
       "score": 67
     },
     {
@@ -1845,7 +1864,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V746000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V746000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V746-1563.pdf",
       "score": 67
     },
     {
@@ -1993,7 +2012,7 @@
       "pet": false,
       "majorBrand": false,
       "campaign": "26V837000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V837000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V837-0494.pdf",
       "score": 62
     },
     {
@@ -2209,7 +2228,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V776000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V776000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V776-8664.pdf",
       "score": 55
     },
     {
@@ -2299,23 +2318,6 @@
       "majorBrand": true,
       "campaign": "26V764000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V764-8823.pdf",
-      "score": 55
-    },
-    {
-      "id": "NHTSA-26V758000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Volvo Vehicles Recalled",
-      "reason": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VNL (4), VNR (4), and VN vehicles. Due to a manufacturing error, the front steering knuckles may crack and break, which can result in a loss of…",
-      "brand": "Volvo",
-      "company": "Volvo Trucks North America",
-      "product": "Vnl (4), Vnr (4), Vn",
-      "date": "2026-11-19",
-      "units": 755,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V758000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V758000",
       "score": 55
     }
   ]
