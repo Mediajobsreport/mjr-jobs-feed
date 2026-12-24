@@ -1,0 +1,38 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parseIndex,parseJobs,scan,eligible,check,reconcile,newState,runPilot} from './worker.mjs';
+const host='https://jobs.mediajobsreport.com';
+const job=n=>host+'/jobs/'+n+'-test';
+const map=n=>host+'/sitemap-jobs-'+n+'.xml';
+const index=(...maps)=>'<sitemapindex>'+maps.map(u=>'<sitemap><loc>'+u+'</loc></sitemap>').join('')+'</sitemapindex>';
+const xml=entries=>'<urlset>'+Object.entries(entries).map(([u,d])=>'<url><loc>'+u+'</loc><lastmod>'+d+'</lastmod></url>').join('')+'</urlset>';
+const date='2026-12-22', now=Date.parse('2026-12-23T15:00:00Z');
+const headers=new Headers();
+const schema={ '@type':'JobPosting',title:'Radio Host',description:'On air',datePosted:date,hiringOrganization:{name:'Station'},jobLocation:{'@type':'Place'} };
+const html=(u,j=schema,extra='')=>'<html><head><link rel="canonical" href="'+u+'">'+extra+'<script type="application/ld+json">'+JSON.stringify(j)+'</script></head></html>';
+function fixture(entries){return async url=>new Response(url===host+'/sitemap.xml'?index(map(1)):url===map(1)?xml(entries):html(url));}
+const kv=()=>{let value=null;return {get:async()=>value,put:async(_,s)=>{value=s},read:()=>JSON.parse(value)}};
+test('only job sitemap files are selected',()=>assert.deepEqual(parseIndex(index(map(2),host+'/sitemap-blog-1.xml',map(1))),[map(1),map(2)]));
+test('malformed index and duplicate component fail closed',()=>{assert.throws(()=>parseIndex('<html/>'));assert.throws(()=>parseIndex(index(map(1),map(1))));});
+test('sitemap whitelist rejects category, external host, duplicate, empty',()=>{assert.throws(()=>parseJobs(xml({[host+'/jobs/radio']:date})));assert.throws(()=>parseJobs(xml({'https://other.test/jobs/1-test':date})));assert.throws(()=>parseJobs('<urlset></urlset>'));assert.throws(()=>parseJobs('<urlset><url><loc>'+job(1)+'</loc></url><url><loc>'+job(1)+'</loc></url></urlset>'));});
+test('complete scan merges valid parts',async()=>assert.deepEqual(await scan(fixture({[job(1)]:date})),{[job(1)]:date}));
+test('failed child aborts complete scan',async()=>assert.rejects(scan(async u=>u===host+'/sitemap.xml'?new Response(index(map(1),map(2))):new Response('fail',{status:503}))));
+test('valid job passes preflight',()=>assert.equal(eligible(html(job(1)),headers,job(1),now),'eligible'));
+test('noindex, canonical and expired job rejected',()=>{assert.equal(eligible(html(job(1)),new Headers({'x-robots-tag':'noindex'}),job(1),now),'noindex-header');assert.equal(eligible(html(job(1),schema,'<meta name="googlebot" content="noindex">'),headers,job(1),now),'noindex-meta');assert.equal(eligible(html(job(2)),headers,job(1),now),'canonical-mismatch-or-missing');assert.equal(eligible(html(job(1),{...schema,validThrough:date}),headers,job(1),now),'expired-or-invalid-date');});
+test('remote location malformed object rejected',()=>assert.equal(eligible(html(job(1),{...schema,jobLocationType:'TELECOMMUTE',applicantLocationRequirements:'US'}),headers,job(1),now),'remote-location-invalid'));
+test('removal must return 404/410, not redirect or 200',async()=>{assert.equal(await check(async()=>new Response('',{status:404}),job(1),'URL_DELETED',now),'eligible');assert.equal(await check(async()=>new Response('login',{status:200}),job(1),'URL_DELETED',now),'removal-not-confirmed');});
+test('initial baseline queues only verified backlog, not all listings',()=>{const s=reconcile(newState(),{[job(1)]:date,[job(2)]:date},now,[job(2),job(3)]);assert.deepEqual(Object.keys(s.queue),[job(2)]);});
+test('new and changed jobs deduplicate',()=>{const s=reconcile(newState(),{[job(1)]:date},now);const curr={[job(1)]:'2026-12-23',[job(2)]:date};reconcile(s,curr,now+1000);const first=structuredClone(s.queue);reconcile(s,curr,now+2000);assert.deepEqual(s.queue,first);});
+test('missing job needs two scans separated by time and reappearance cancels deletion',()=>{const original=Object.fromEntries(Array.from({length:10},(_,i)=>[job(i+1),date]));const s=reconcile(newState(),original,now);const current={...original};delete current[job(1)];reconcile(s,current,now+1000);assert.equal(s.queue[job(1)],undefined);reconcile(s,current,now+30*60000);assert.equal(s.queue[job(1)].type,'URL_DELETED');reconcile(s,original,now+60*60000);assert.equal(s.queue[job(1)].type,'URL_UPDATED');});
+test('large sitemap drop cannot cause deletion storm',()=>{const s=reconcile(newState(),{[job(1)]:date,[job(2)]:date},now);assert.throws(()=>reconcile(s,{[job(1)]:date},now+1000));assert.equal(Object.keys(s.baseline).length,2);});
+test('dry-run persists dedup and quota, never sends Google calls',async()=>{const STATE=kv();let calls=[];const fetcher=async u=>{calls.push(u);return fixture({[job(1)]:date})(u)};const report=await runPilot({STATE,BACKLOG_URLS:job(1)},fetcher,now);assert.equal(report.liveSubmissions,0);assert.equal(report.results[0].result,'eligible');const next=await runPilot({STATE,BACKLOG_URLS:job(1)},fetcher,now+30*60000);assert.equal(next.results.length,0);assert.equal(next.simulatedAttemptsToday,1);assert.ok(calls.every(u=>u.startsWith(host)));});
+test('daily budget stops further simulated checks',async()=>{const STATE=kv();const s=newState();s.day='2026-12-23';s.attempted=150;await STATE.put('pilot-v1',JSON.stringify(s));const r=await runPilot({STATE,BACKLOG_URLS:job(1)},fixture({[job(1)]:date}),now);assert.equal(r.results.length,0);assert.equal(r.simulatedAttemptsToday,150);});
+test('pause and live lock before website access',async()=>{const STATE=kv();const never=()=>{throw Error('unexpected request')};assert.equal((await runPilot({STATE,PAUSED:'true'},never,now)).mode,'paused');await assert.rejects(runPilot({STATE,LIVE:'true'},never,now),/locked/);});
+test('full catalog scale: 3,833 unique URLs across two components',async()=>{
+ const a=Object.fromEntries(Array.from({length:3000},(_,i)=>[job(i+1),date]));
+ const b=Object.fromEntries(Array.from({length:833},(_,i)=>[job(i+3001),date]));
+ const all=await scan(async u=>new Response(u===host+'/sitemap.xml'?index(map(1),map(2)):u===map(1)?xml(a):xml(b)));
+ assert.equal(Object.keys(all).length,3833);
+ assert.equal(Object.keys(reconcile(newState(),all,now).queue).length,0);
+});
+test('duplicate across component sitemaps fails closed',async()=>assert.rejects(scan(async u=>new Response(u===host+'/sitemap.xml'?index(map(1),map(2)):xml({[job(1)]:date}))),/cross-sitemap duplicate/));
