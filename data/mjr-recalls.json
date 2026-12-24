@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-24T00:27:52.742Z",
+  "generated": "2026-12-24T11:43:09.139Z",
   "version": "2.7",
   "newestDate": "2026-12-23",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1138
+      "count": 1155
     },
     "CPSC": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "NHTSA": {
       "ok": true,
-      "count": 111
+      "count": 113
     }
   },
   "count": 120,
@@ -96,7 +96,7 @@
       "reason": "BMW of North America, LLC (BMW) is recalling certain 2020-2024 MINI Hardtop 2 Door (Cooper SE), 2021-2024 MINI Hardtop 2 Door (Cooper, Cooper S, JCW), 2021-2023 MINI Countryman (Cooper SE ALL4), 2021-2024 MINI…",
       "brand": "MINI",
       "company": "BMW of North America, LLC",
-      "product": "Jcw Convertible, Cooper Convertible, Cooper S Clubman, Countryman Se ALL4, Jcw, Clubman, Countryman, Cooper S",
+      "product": "Jcw Convertible, Cooper Convertible, Cooper S Clubman, Countryman Se ALL4, Jcw, Cooper Se, Cooper, Cooper S",
       "date": "2026-12-16",
       "units": 106405,
       "pet": false,
@@ -160,7 +160,7 @@
       ],
       "majorRetailer": true,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "score": 152
     },
     {
@@ -241,7 +241,7 @@
       "reason": "Ford Motor Company (Ford) is recalling certain 2020–2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the…",
       "brand": "Ford",
       "company": "Ford Motor Company",
-      "product": "Bronco Sport, Escape",
+      "product": "Escape, Bronco Sport",
       "date": "2026-11-24",
       "units": 704152,
       "pet": false,
@@ -276,11 +276,11 @@
       "id": "NHTSA-26V765000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Honda Vehicles Recalled",
+      "title": "Acura Vehicles Recalled",
       "reason": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may…",
-      "brand": "Honda",
+      "brand": "Acura",
       "company": "Honda (American Honda Motor Co.)",
-      "product": "Cr-V, Civic, Accord, Rdx, Ilx",
+      "product": "Ilx, Civic, Rdx, Accord, Cr-V",
       "date": "2026-11-19",
       "units": 810592,
       "pet": false,
@@ -324,7 +324,7 @@
       "reason": "Mazda North American Operations (Mazda) is recalling certain 2003-2008 Mazda 6, 2006-2007 Mazdaspeed6, 2004-2006 MPV, and 2004-2011 RX-8 vehicles equipped with certain Takata front passenger air bag inflators installed…",
       "brand": "Mazda",
       "company": "Mazda North American Operations",
-      "product": "Rx-8, MAZDA6, Mpv, MAZDASPEED6",
+      "product": "MAZDASPEED6, Mpv, Rx-8, MAZDA6",
       "date": "2026-12-10",
       "units": 142024,
       "pet": false,
@@ -381,11 +381,11 @@
       "id": "NHTSA-26V748000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Lexus Vehicles Recalled",
+      "title": "Toyota Vehicles Recalled",
       "reason": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2002-2010 Lexus SC430, 2011 IS250, 2017 GX460, 2003-2008 Toyota Corolla, 2005-2006 Tundra, 2005-2007 Sequoia, and 2016-2017 4Runner vehicles…",
-      "brand": "Lexus",
+      "brand": "Toyota",
       "company": "Toyota Motor Engineering & Manufacturing",
-      "product": "Sc, Gx, Is, Sequoia, Tundra, Corolla, 4RUNNER",
+      "product": "4RUNNER, Corolla, Sequoia, Tundra, Sc, Is, Gx",
       "date": "2026-11-12",
       "units": 314029,
       "pet": false,
@@ -1015,7 +1015,7 @@
       "reason": "General Motors, LLC (GM) is recalling certain 2013-2016 Cadillac SRX, 2014-2018 Cadillac ATS, Cadillac CTS, 2014 Cadillac ELR, 2013-2017 Cadillac XTS, 2015-2017 Cadillac Escalade ESV, 2015-2018 Cadillac Escalade,…",
       "brand": "Cadillac",
       "company": "General Motors, LLC",
-      "product": "Srx, Ats, Elr, Cts, Xts, Escalade Esv, Escalade, Lacrosse",
+      "product": "Srx, Ats, Enclave, Lacrosse, Escalade, Escalade Esv, Xts, Cts",
       "date": "2026-12-17",
       "units": 309,
       "pet": false,
@@ -1059,23 +1059,6 @@
       "score": 97
     },
     {
-      "id": "NHTSA-26V820000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "BMW X5 Vehicles Recalled",
-      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 X5 vehicles. One or both rear seat backrest brackets may not be attached properly. 97 vehicles or units may be affected.",
-      "brand": "BMW",
-      "company": "BMW of North America, LLC",
-      "product": "X5",
-      "date": "2026-12-16",
-      "units": 97,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V820000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V820-1358.pdf",
-      "score": 97
-    },
-    {
       "id": "NHTSA-26V823000",
       "source": "NHTSA",
       "category": "consumer",
@@ -1090,6 +1073,23 @@
       "majorBrand": true,
       "campaign": "26V823000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V823-2621.pdf",
+      "score": 97
+    },
+    {
+      "id": "NHTSA-26V820000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "BMW X5 Vehicles Recalled",
+      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 X5 vehicles. One or both rear seat backrest brackets may not be attached properly. 97 vehicles or units may be affected.",
+      "brand": "BMW",
+      "company": "BMW of North America, LLC",
+      "product": "X5",
+      "date": "2026-12-16",
+      "units": 97,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26V820000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V820-1358.pdf",
       "score": 97
     },
     {
@@ -1117,7 +1117,7 @@
       "reason": "Ford Motor Company (Ford) is recalling certain 2025 F-250 SD and F-350 SD vehicles. An electrical circuit failure within the LED center high-mounted brake light may cause the brake light to fail. As such, these…",
       "brand": "Ford",
       "company": "Ford Motor Company",
-      "product": "F-350 Sd, F-250 Sd",
+      "product": "F-250 Sd, F-350 Sd",
       "date": "2026-12-14",
       "units": 1772,
       "pet": false,
@@ -1666,6 +1666,23 @@
       "score": 73
     },
     {
+      "id": "NHTSA-26V830000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Land Rover Vehicles Recalled",
+      "reason": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2027 Land Rover Range Rover and Land Rover Range Rover Sport vehicles. The rear suspension toe links may have been improperly heat-treated during…",
+      "brand": "Land Rover",
+      "company": "Jaguar Land Rover North America, LLC",
+      "product": "Range Rover, Range Rover Sport",
+      "date": "2026-12-17",
+      "units": 15107,
+      "pet": false,
+      "majorBrand": false,
+      "campaign": "26V830000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V830-8631.pdf",
+      "score": 72
+    },
+    {
       "id": "FDA-2026-12-23-cub-chocolate-hazelnut-filled-croissants-cub-foods",
       "source": "FDA",
       "category": "food",
@@ -2164,23 +2181,6 @@
       "score": 55
     },
     {
-      "id": "NHTSA-26V775000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "BMW Vehicles Recalled",
-      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil. 3 vehicles or units may be affected.",
-      "brand": "BMW",
-      "company": "BMW of North America, LLC",
-      "product": "M3 Competition, M4 Competition",
-      "date": "2026-11-24",
-      "units": 3,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V775000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V775-8219.pdf",
-      "score": 55
-    },
-    {
       "id": "NHTSA-26V773000",
       "source": "NHTSA",
       "category": "consumer",
@@ -2198,20 +2198,20 @@
       "score": 55
     },
     {
-      "id": "NHTSA-26E088000",
+      "id": "NHTSA-26V775000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Ford Accessory Parts Vehicles Recalled",
-      "reason": "Ford Motor Company (Ford) is recalling certain Integrated Park Modules (IPM) with part number PZ18-7P236-MC, and certain HF55 transmissions with part number PZ18-7000-FC, sold as replacement parts for 2024-2027 Lincoln…",
-      "brand": "Ford Accessory Parts",
-      "company": "Ford Motor Company",
-      "product": "Integrated Park Module, HF55 Transmission",
+      "title": "BMW Vehicles Recalled",
+      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil. 3 vehicles or units may be affected.",
+      "brand": "BMW",
+      "company": "BMW of North America, LLC",
+      "product": "M4 Competition, M3 Competition",
       "date": "2026-11-24",
-      "units": 151,
+      "units": 3,
       "pet": false,
       "majorBrand": true,
-      "campaign": "26E088000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E088-8455.pdf",
+      "campaign": "26V775000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V775-8219.pdf",
       "score": 55
     },
     {
@@ -2229,6 +2229,23 @@
       "majorBrand": true,
       "campaign": "26V776000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V776-8664.pdf",
+      "score": 55
+    },
+    {
+      "id": "NHTSA-26E088000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Ford Accessory Parts Vehicles Recalled",
+      "reason": "Ford Motor Company (Ford) is recalling certain Integrated Park Modules (IPM) with part number PZ18-7P236-MC, and certain HF55 transmissions with part number PZ18-7000-FC, sold as replacement parts for 2024-2027 Lincoln…",
+      "brand": "Ford Accessory Parts",
+      "company": "Ford Motor Company",
+      "product": "Integrated Park Module, HF55 Transmission",
+      "date": "2026-11-24",
+      "units": 151,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26E088000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E088-8455.pdf",
       "score": 55
     },
     {
@@ -2287,37 +2304,20 @@
       "score": 55
     },
     {
-      "id": "NHTSA-26E084000",
+      "id": "NHTSA-26V758000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Mopar Anti-Lock Brake System Vehicles Recalled",
-      "reason": "Chrysler (FCA US, LLC) is recalling certain MOPAR anti-lock braking system (ABS) control modules with part numbers 68630789AA and 68630302AA. The ABS software may misread inputs from the brake pedal and pedal sensor,…",
-      "brand": "Mopar",
-      "company": "Chrysler (FCA US, LLC)",
-      "product": "Anti-Lock Brake System",
-      "date": "2026-11-19",
-      "units": 669,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26E084000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E084-7790.pdf",
-      "score": 55
-    },
-    {
-      "id": "NHTSA-26V764000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Volvo Vnl (4) Vehicles Recalled",
-      "reason": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VOLVO VNL (4) vehicles. The steering gear may be insufficiently tightened to the rail. 7 vehicles or units may be affected.",
+      "title": "Volvo Vehicles Recalled",
+      "reason": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VNL (4), VNR (4), and VN vehicles. Due to a manufacturing error, the front steering knuckles may crack and break, which can result in a loss of…",
       "brand": "Volvo",
       "company": "Volvo Trucks North America",
-      "product": "Vnl (4)",
+      "product": "Vnl (4), Vnr (4), Vn",
       "date": "2026-11-19",
-      "units": 7,
+      "units": 755,
       "pet": false,
       "majorBrand": true,
-      "campaign": "26V764000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V764-8823.pdf",
+      "campaign": "26V758000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V758-6215.pdf",
       "score": 55
     }
   ]
