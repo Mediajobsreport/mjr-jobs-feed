@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T20:48:59.590Z",
+  "generated": "2026-12-25T00:21:11.398Z",
   "version": "2.7",
   "newestDate": "2026-12-23",
   "stale": false,
@@ -102,7 +102,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V814000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V814000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V814-5262.pdf",
       "score": 172
     },
     {
@@ -136,7 +136,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V816000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V816000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V816-1407.pdf",
       "score": 162
     },
     {
@@ -247,7 +247,7 @@
       ],
       "majorRetailer": true,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "score": 140
     },
     {
@@ -597,7 +597,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V805000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V805000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V805-4249.pdf",
       "score": 123
     },
     {
@@ -720,7 +720,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V825000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V825000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V825-2063.pdf",
       "score": 115
     },
     {
@@ -871,7 +871,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V772000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V772000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V772-4096.pdf",
       "score": 105
     },
     {
@@ -1019,7 +1019,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V827000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V827000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V827-6322.pdf",
       "score": 97
     },
     {
@@ -1036,7 +1036,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V828000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V828000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V828-7890.pdf",
       "score": 97
     },
     {
@@ -1332,7 +1332,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E094000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E094000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E094-7884.pdf",
       "score": 85
     },
     {
@@ -1997,25 +1997,6 @@
       "score": 62
     },
     {
-      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
-      "source": "FDA",
-      "category": "food",
-      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
-      "reason": "May contain undeclared milk.",
-      "brand": "Amy’s",
-      "company": "Amy’s Kitchen",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "score": 58
-    },
-    {
       "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
       "source": "FDA",
       "category": "food",
@@ -2032,6 +2013,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 58
+    },
+    {
+      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
+      "source": "FDA",
+      "category": "food",
+      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
+      "reason": "May contain undeclared milk.",
+      "brand": "Amy’s",
+      "company": "Amy’s Kitchen",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "score": 58
     },
     {
