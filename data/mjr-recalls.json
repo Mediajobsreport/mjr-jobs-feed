@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-25T00:21:11.398Z",
+  "generated": "2026-12-25T11:42:41.869Z",
   "version": "2.7",
-  "newestDate": "2026-12-23",
+  "newestDate": "2026-12-24",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1155
+      "count": 1156
     },
     "CPSC": {
       "ok": true,
-      "count": 10144
+      "count": 9302
     },
     "USDA": {
       "ok": true,
-      "count": 2039
+      "count": 2040
     },
     "NHTSA": {
       "ok": true,
@@ -113,7 +113,7 @@
       "reason": "BMW of North America, LLC (BMW) is recalling certain 2020-2024 MINI Hardtop 2 Door (Cooper SE), 2021-2024 MINI Hardtop 2 Door (Cooper, Cooper S, JCW), 2021-2023 MINI Countryman (Cooper SE ALL4), 2021-2024 MINI…",
       "brand": "MINI",
       "company": "BMW of North America, LLC",
-      "product": "Jcw Convertible, Cooper Convertible, Cooper S Clubman, Countryman Se ALL4, Jcw, Cooper Se, Cooper, Cooper S",
+      "product": "Cooper Se, Cooper, Cooper S, Countryman, Clubman, Jcw Convertible, Jcw, Countryman Se ALL4",
       "date": "2026-12-16",
       "units": 106405,
       "pet": false,
@@ -159,29 +159,22 @@
       "score": 151
     },
     {
-      "id": "FDA-2026-12-07-millville-malt-o-meal-great-value-mom-s-best-cereals-chestnut-hill-ama",
+      "id": "FDA-2026-12-24-ballerina-farm-chunky-pear-and-apple-sauce-tomato-relish-ballerina-far",
       "source": "FDA",
       "category": "food",
-      "title": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden…",
-      "reason": "Due to a Potential Choking Hazard",
-      "brand": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,",
-      "company": "Post Consumer Brands",
-      "product": "Cereal",
-      "date": "2026-12-07",
+      "title": "Ballerina Farm Chunky Pear and Apple Sauce & Tomato relish Recalled",
+      "reason": "Potential for Clostridium botulinum contamination",
+      "brand": "Ballerina Farm",
+      "company": "Ballerina Farm",
+      "product": "Chunky Pear and Apple Sauce & Tomato relish",
+      "date": "2026-12-24",
       "units": 0,
       "pet": false,
       "majorBrand": true,
-      "majorRetailers": [
-        "Walmart",
-        "Aldi",
-        "Amazon",
-        "Wegmans",
-        "Harris Teeter",
-        "ShopRite"
-      ],
-      "majorRetailer": true,
+      "majorRetailers": [],
+      "majorRetailer": false,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
       "score": 143
     },
     {
@@ -210,6 +203,32 @@
       "score": 162
     },
     {
+      "id": "FDA-2026-12-07-millville-malt-o-meal-great-value-mom-s-best-cereals-chestnut-hill-ama",
+      "source": "FDA",
+      "category": "food",
+      "title": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden…",
+      "reason": "Due to a Potential Choking Hazard",
+      "brand": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,",
+      "company": "Post Consumer Brands",
+      "product": "Cereal",
+      "date": "2026-12-07",
+      "units": 0,
+      "pet": false,
+      "majorBrand": true,
+      "majorRetailers": [
+        "Walmart",
+        "Aldi",
+        "Amazon",
+        "Wegmans",
+        "Harris Teeter",
+        "ShopRite"
+      ],
+      "majorRetailer": true,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+      "score": 143
+    },
+    {
       "id": "NHTSA-26V782000",
       "source": "NHTSA",
       "category": "consumer",
@@ -217,7 +236,7 @@
       "reason": "Ford Motor Company (Ford) is recalling certain 2020–2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the…",
       "brand": "Ford",
       "company": "Ford Motor Company",
-      "product": "Escape, Bronco Sport",
+      "product": "Bronco Sport, Escape",
       "date": "2026-11-24",
       "units": 704152,
       "pet": false,
@@ -225,30 +244,6 @@
       "campaign": "26V782000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V782-9154.pdf",
       "score": 152
-    },
-    {
-      "id": "FDA-2026-12-16-country-kitchen-dave-s-killer-bread-great-value-hannaford-harris-teete",
-      "source": "FDA",
-      "category": "food",
-      "title": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh,…",
-      "reason": "Potential presence of aluminum metal fragments",
-      "brand": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh, Nature’s Own",
-      "company": "Flowers Foods, Inc.",
-      "product": "Multiple types of bread loaves",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": true,
-      "majorRetailers": [
-        "Walmart",
-        "Aldi",
-        "Hannaford",
-        "Harris Teeter"
-      ],
-      "majorRetailer": true,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-      "score": 140
     },
     {
       "id": "CPSC-11080-fantasia-trading-recalls-ankerwork-speakers-due-to-risk-of-serious-inj",
@@ -290,6 +285,30 @@
       "score": 152
     },
     {
+      "id": "FDA-2026-12-16-country-kitchen-dave-s-killer-bread-great-value-hannaford-harris-teete",
+      "source": "FDA",
+      "category": "food",
+      "title": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh,…",
+      "reason": "Potential presence of aluminum metal fragments",
+      "brand": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh, Nature’s Own",
+      "company": "Flowers Foods, Inc.",
+      "product": "Multiple types of bread loaves",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": true,
+      "majorRetailers": [
+        "Walmart",
+        "Aldi",
+        "Hannaford",
+        "Harris Teeter"
+      ],
+      "majorRetailer": true,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 140
+    },
+    {
       "id": "CPSC-11096-bestway-recalls-certain-bestway-and-coleman-above-ground-pools-with-co",
       "source": "CPSC",
       "category": "consumer",
@@ -317,23 +336,6 @@
       "score": 155
     },
     {
-      "id": "NHTSA-26V809000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Mazda Vehicles Recalled",
-      "reason": "Mazda North American Operations (Mazda) is recalling certain 2003-2008 Mazda 6, 2006-2007 Mazdaspeed6, 2004-2006 MPV, and 2004-2011 RX-8 vehicles equipped with certain Takata front passenger air bag inflators installed…",
-      "brand": "Mazda",
-      "company": "Mazda North American Operations",
-      "product": "MAZDASPEED6, Mpv, Rx-8, MAZDA6",
-      "date": "2026-12-10",
-      "units": 142024,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V809000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V809-2764.pdf",
-      "score": 150
-    },
-    {
       "id": "CPSC-11093-brightz-recalls-streamerbrightz-lighted-tassels-due-to-risk-of-serious",
       "source": "CPSC",
       "category": "consumer",
@@ -355,6 +357,23 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
       "score": 151
+    },
+    {
+      "id": "NHTSA-26V809000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Mazda Vehicles Recalled",
+      "reason": "Mazda North American Operations (Mazda) is recalling certain 2003-2008 Mazda 6, 2006-2007 Mazdaspeed6, 2004-2006 MPV, and 2004-2011 RX-8 vehicles equipped with certain Takata front passenger air bag inflators installed…",
+      "brand": "Mazda",
+      "company": "Mazda North American Operations",
+      "product": "MAZDASPEED6, Mpv, Rx-8, MAZDA6",
+      "date": "2026-12-10",
+      "units": 142024,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26V809000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V809-2764.pdf",
+      "score": 150
     },
     {
       "id": "CPSC-11068-che-us-recalls-magnetic-robot-toys-due-to-risk-of-serious-injury-or-de",
@@ -992,11 +1011,11 @@
       "id": "NHTSA-26V826000",
       "source": "NHTSA",
       "category": "consumer",
-      "title": "Cadillac Vehicles Recalled",
+      "title": "Buick Vehicles Recalled",
       "reason": "General Motors, LLC (GM) is recalling certain 2013-2016 Cadillac SRX, 2014-2018 Cadillac ATS, Cadillac CTS, 2014 Cadillac ELR, 2013-2017 Cadillac XTS, 2015-2017 Cadillac Escalade ESV, 2015-2018 Cadillac Escalade,…",
-      "brand": "Cadillac",
+      "brand": "Buick",
       "company": "General Motors, LLC",
-      "product": "Srx, Ats, Enclave, Lacrosse, Escalade, Escalade Esv, Xts, Cts",
+      "product": "Enclave, Lacrosse, Escalade, Escalade Esv, Xts, Cts, Elr, Ats",
       "date": "2026-12-17",
       "units": 309,
       "pet": false,
@@ -1228,6 +1247,22 @@
       "score": 90
     },
     {
+      "id": "USDA-2026-12-24-woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-s",
+      "source": "USDA",
+      "category": "food",
+      "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza…",
+      "reason": "Product Contamination",
+      "brand": "",
+      "company": "Woodridge 31 Copacking Company LLC",
+      "product": "",
+      "date": "2026-12-24",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "url": "https://www.fsis.usda.gov/index%2Ephp/recalls-alerts/woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-sausage-and",
+      "score": 88
+    },
+    {
       "id": "CPSC-11106-forney-recalls-pressure-washer-hoses-due-to-risk-of-serious-injury-fro",
       "source": "CPSC",
       "category": "consumer",
@@ -1266,23 +1301,6 @@
       "score": 86
     },
     {
-      "id": "NHTSA-26V823000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Nissan Rogue Vehicles Recalled",
-      "reason": "Nissan North America, Inc. (Nissan) is recalling certain 2026 Rogue vehicles. The driver-side instrument panel may be insufficiently secured, which can lead to an improper driver-side air bag deployment. As such, these…",
-      "brand": "Nissan",
-      "company": "Nissan North America, Inc.",
-      "product": "Rogue",
-      "date": "2026-12-16",
-      "units": 13,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V823000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V823-2621.pdf",
-      "score": 85
-    },
-    {
       "id": "NHTSA-26V820000",
       "source": "NHTSA",
       "category": "consumer",
@@ -1297,6 +1315,23 @@
       "majorBrand": true,
       "campaign": "26V820000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V820-1358.pdf",
+      "score": 85
+    },
+    {
+      "id": "NHTSA-26V823000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Nissan Rogue Vehicles Recalled",
+      "reason": "Nissan North America, Inc. (Nissan) is recalling certain 2026 Rogue vehicles. The driver-side instrument panel may be insufficiently secured, which can lead to an improper driver-side air bag deployment. As such, these…",
+      "brand": "Nissan",
+      "company": "Nissan North America, Inc.",
+      "product": "Rogue",
+      "date": "2026-12-16",
+      "units": 13,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26V823000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V823-2621.pdf",
       "score": 85
     },
     {
@@ -1654,7 +1689,7 @@
       "reason": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2027 Land Rover Range Rover and Land Rover Range Rover Sport vehicles. The rear suspension toe links may have been improperly heat-treated during…",
       "brand": "Land Rover",
       "company": "Jaguar Land Rover North America, LLC",
-      "product": "Range Rover, Range Rover Sport",
+      "product": "Range Rover Sport, Range Rover",
       "date": "2026-12-17",
       "units": 15107,
       "pet": false,
@@ -1997,25 +2032,6 @@
       "score": 62
     },
     {
-      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
-      "source": "FDA",
-      "category": "food",
-      "title": "Rize of Hope Chocolate Bars Recalled",
-      "reason": "Undeclared milk, wheat, and soy allergens",
-      "brand": "Rize of Hope",
-      "company": "South Prime Enterprises dba Rize of Hope",
-      "product": "Chocolate Bars",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "score": 58
-    },
-    {
       "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
       "source": "FDA",
       "category": "food",
@@ -2032,6 +2048,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "score": 58
+    },
+    {
+      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
+      "source": "FDA",
+      "category": "food",
+      "title": "Rize of Hope Chocolate Bars Recalled",
+      "reason": "Undeclared milk, wheat, and soy allergens",
+      "brand": "Rize of Hope",
+      "company": "South Prime Enterprises dba Rize of Hope",
+      "product": "Chocolate Bars",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 58
     },
     {
@@ -2270,23 +2305,6 @@
       "score": 55
     },
     {
-      "id": "NHTSA-26V760000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Dodge Durango Vehicles Recalled",
-      "reason": "Chrysler (FCA US, LLC) is recalling certain 2026 Dodge Durango vehicles. The vehicles were manufactured with an incorrect engine that may cause a loss of drive power. 15 vehicles or units may be affected.",
-      "brand": "Dodge",
-      "company": "Chrysler (FCA US, LLC)",
-      "product": "Durango",
-      "date": "2026-11-19",
-      "units": 15,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V760000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V760-8139.pdf",
-      "score": 55
-    },
-    {
       "id": "NHTSA-26V758000",
       "source": "NHTSA",
       "category": "consumer",
@@ -2301,23 +2319,6 @@
       "majorBrand": true,
       "campaign": "26V758000",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V758-6215.pdf",
-      "score": 55
-    },
-    {
-      "id": "NHTSA-26V757000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "BMW Vehicles Recalled",
-      "reason": "BMW of North America, LLC (BMW) is recalling certain 2027 M4 Convertible, and 430i, 430i xDrive, M440i, M440i xDrive convertible vehicles. The rearview mirror may be insufficiently attached. During a crash, the front…",
-      "brand": "BMW",
-      "company": "BMW of North America, LLC",
-      "product": "M440I Convertible, M440I Xdrive Convertible, 430I Convertible, 430I Xdrive Convertible, M4 Competition Xdrive Convertible",
-      "date": "2026-11-19",
-      "units": 83,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V757000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V757-5441.pdf",
       "score": 55
     }
   ]
