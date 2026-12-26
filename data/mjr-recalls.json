@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T20:12:14.313Z",
+  "generated": "2026-12-26T23:50:28.234Z",
   "version": "2.7",
-  "newestDate": "2026-12-24",
+  "newestDate": "2026-12-26",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1156
+      "count": 1140
     },
     "CPSC": {
       "ok": true,
@@ -307,6 +307,25 @@
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
       "score": 137
+    },
+    {
+      "id": "FDA-2026-12-26-abbott-select-therapeutic-nutrition-products-in-8-fluid-ounce-cartons-",
+      "source": "FDA",
+      "category": "food",
+      "title": "Abbott Select therapeutic nutrition products in 8-fluid-ounce cartons Recalled",
+      "reason": "Due to the potential of spoilage",
+      "brand": "Abbott",
+      "company": "Abbott",
+      "product": "Select therapeutic nutrition products in 8-fluid-ounce cartons",
+      "date": "2026-12-26",
+      "units": 0,
+      "pet": false,
+      "majorBrand": true,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-initiates-medical-device-correction-certain-freestyle-librer-3-and-freestyle-libre-3-plus",
+      "score": 125
     },
     {
       "id": "CPSC-11096-bestway-recalls-certain-bestway-and-coleman-above-ground-pools-with-co",
@@ -1883,25 +1902,6 @@
       "score": 58
     },
     {
-      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
-      "source": "FDA",
-      "category": "food",
-      "title": "Rize of Hope Chocolate Bars Recalled",
-      "reason": "Undeclared milk, wheat, and soy allergens",
-      "brand": "Rize of Hope",
-      "company": "South Prime Enterprises dba Rize of Hope",
-      "product": "Chocolate Bars",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "score": 58
-    },
-    {
       "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
       "source": "FDA",
       "category": "food",
@@ -1918,6 +1918,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "score": 58
+    },
+    {
+      "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
+      "source": "FDA",
+      "category": "food",
+      "title": "Rize of Hope Chocolate Bars Recalled",
+      "reason": "Undeclared milk, wheat, and soy allergens",
+      "brand": "Rize of Hope",
+      "company": "South Prime Enterprises dba Rize of Hope",
+      "product": "Chocolate Bars",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 58
     },
     {
@@ -2293,22 +2312,6 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-      "score": 50
-    },
-    {
-      "id": "USDA-2026-12-22-fsis-issues-public-health-alert-for-bean-rice-cheese-burrito-product-t",
-      "source": "USDA",
-      "category": "food",
-      "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey…",
-      "reason": "Misbranding",
-      "brand": "",
-      "company": "",
-      "product": "",
-      "date": "2026-12-22",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-bean-rice-cheese-burrito-product-may-contain-turkey",
       "score": 50
     }
   ]
