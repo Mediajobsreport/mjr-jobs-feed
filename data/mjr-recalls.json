@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T00:06:56.544Z",
+  "generated": "2026-12-26T06:03:24.058Z",
   "version": "2.7",
   "newestDate": "2026-12-24",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1139
+      "count": 1156
     },
     "CPSC": {
       "ok": true,
@@ -1956,25 +1956,6 @@
       "score": 58
     },
     {
-      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
-      "source": "FDA",
-      "category": "food",
-      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
-      "reason": "May contain undeclared milk.",
-      "brand": "Amy’s",
-      "company": "Amy’s Kitchen",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "score": 58
-    },
-    {
       "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
       "source": "FDA",
       "category": "food",
@@ -1991,6 +1972,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 58
+    },
+    {
+      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
+      "source": "FDA",
+      "category": "food",
+      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
+      "reason": "May contain undeclared milk.",
+      "brand": "Amy’s",
+      "company": "Amy’s Kitchen",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "score": 58
     },
     {
