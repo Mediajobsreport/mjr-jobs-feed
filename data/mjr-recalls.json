@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T12:39:37.340Z",
+  "generated": "2026-12-29T22:16:43.609Z",
   "version": "2.7",
   "newestDate": "2026-12-28",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1159
+      "count": 1142
     },
     "CPSC": {
       "ok": true,
@@ -675,7 +675,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V817000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V817000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V817-9181.pdf",
       "score": 103
     },
     {
@@ -1072,7 +1072,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E092000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E092000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E092-5795.pdf",
       "score": 83
     },
     {
@@ -1347,7 +1347,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V823000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V823000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V823-2621.pdf",
       "score": 73
     },
     {
