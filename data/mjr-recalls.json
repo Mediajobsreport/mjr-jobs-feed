@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T16:13:55.761Z",
+  "generated": "2026-12-30T22:11:45.369Z",
   "version": "2.7",
-  "newestDate": "2026-12-29",
+  "newestDate": "2026-12-30",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1143
+      "count": 1144
     },
     "CPSC": {
       "ok": true,
@@ -179,7 +179,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V821000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V821000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V821-3705.pdf",
       "score": 150
     },
     {
@@ -1510,6 +1510,25 @@
       "score": 71
     },
     {
+      "id": "FDA-2026-12-30-the-original-sandwich-king-sandwiches-the-jorgy-group-llc",
+      "source": "FDA",
+      "category": "food",
+      "title": "The Original Sandwich King Sandwiches Recalled",
+      "reason": "Due to undeclared sesame and egg allergens",
+      "brand": "The Original Sandwich King",
+      "company": "The Jorgy Group LLC",
+      "product": "Sandwiches",
+      "date": "2026-12-30",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/freshpoint-issues-recall-due-improperly-declared-allergen-egg-chicken-salad-wedge-sandwiches",
+      "score": 70
+    },
+    {
       "id": "CPSC-11073-justforjoyful-recalls-farm-animals-refrigerator-magnets-due-to-risk-of",
       "source": "CPSC",
       "category": "consumer",
@@ -1789,7 +1808,7 @@
       "majorRetailers": [],
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 58
     },
     {
@@ -2181,7 +2200,7 @@
       "pet": false,
       "majorBrand": false,
       "campaign": "26V830000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V830-8631.pdf",
+      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V830000",
       "score": 48
     },
     {
@@ -2277,25 +2296,6 @@
       "pet": false,
       "majorBrand": false,
       "url": "https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF",
-      "score": 46
-    },
-    {
-      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
-      "source": "FDA",
-      "category": "food",
-      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
-      "reason": "May contain undeclared milk.",
-      "brand": "Amy’s",
-      "company": "Amy’s Kitchen",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "score": 46
     }
   ]
