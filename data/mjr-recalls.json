@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T22:16:43.609Z",
+  "generated": "2026-12-30T06:38:45.386Z",
   "version": "2.7",
-  "newestDate": "2026-12-28",
+  "newestDate": "2026-12-29",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1142
+      "count": 1160
     },
     "CPSC": {
       "ok": true,
@@ -472,6 +472,25 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
       "score": 117
+    },
+    {
+      "id": "FDA-2026-12-29-suspiros-cakes-variety-of-cake-products-novacab-s-a-p-i-de-c-v",
+      "source": "FDA",
+      "category": "food",
+      "title": "Suspiros Cakes Variety of cake products Recalled",
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "brand": "Suspiros Cakes",
+      "company": "Novacab S.A.P.I. de C.V.",
+      "product": "Variety of cake products",
+      "date": "2026-12-29",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+      "score": 115
     },
     {
       "id": "FDA-2026-12-26-abbott-select-therapeutic-nutrition-products-in-8-fluid-ounce-cartons-",
@@ -1685,7 +1704,7 @@
       "majorRetailers": [],
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 58
     },
     {
@@ -2009,25 +2028,6 @@
       "score": 53
     },
     {
-      "id": "FDA-2026-12-10-nuwati-herbals-toxaway-teas-net-wt-6oz-170g-toxaway-teas-net-wt-3oz-85",
-      "source": "FDA",
-      "category": "food",
-      "title": "Nuwati Herbals Toxaway Teas Recalled",
-      "reason": "Potential to be contaminated with Salmonella",
-      "brand": "Nuwati Herbals",
-      "company": "Nuwati Herbals",
-      "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-      "date": "2026-12-10",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-      "score": 53
-    },
-    {
       "id": "FDA-2026-12-10-iyasa-holistics-organic-neem-leaf-powder-iyasa-holistics-llc",
       "source": "FDA",
       "category": "food",
@@ -2044,6 +2044,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
+      "score": 53
+    },
+    {
+      "id": "FDA-2026-12-10-nuwati-herbals-toxaway-teas-net-wt-6oz-170g-toxaway-teas-net-wt-3oz-85",
+      "source": "FDA",
+      "category": "food",
+      "title": "Nuwati Herbals Toxaway Teas Recalled",
+      "reason": "Potential to be contaminated with Salmonella",
+      "brand": "Nuwati Herbals",
+      "company": "Nuwati Herbals",
+      "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+      "date": "2026-12-10",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "score": 53
     },
     {
@@ -2176,25 +2195,6 @@
       "score": 46
     },
     {
-      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
-      "source": "FDA",
-      "category": "food",
-      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
-      "reason": "May contain undeclared milk.",
-      "brand": "Amy’s",
-      "company": "Amy’s Kitchen",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "date": "2026-12-16",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "score": 46
-    },
-    {
       "id": "FDA-2026-12-16-rize-of-hope-chocolate-bars-south-prime-enterprises-dba-rize-of-hope",
       "source": "FDA",
       "category": "food",
@@ -2211,6 +2211,25 @@
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "score": 46
+    },
+    {
+      "id": "FDA-2026-12-16-amy-s-breakfast-tofu-scramble-wrap-amy-s-kitchen",
+      "source": "FDA",
+      "category": "food",
+      "title": "Amy’s Breakfast Tofu Scramble Wrap Recalled",
+      "reason": "May contain undeclared milk.",
+      "brand": "Amy’s",
+      "company": "Amy’s Kitchen",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "date": "2026-12-16",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "score": 46
     },
     {
@@ -2288,25 +2307,6 @@
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
       "score": 45
-    },
-    {
-      "id": "FDA-2026-12-18-gomacro-cherries-berries-macrobar-breakfast-variety-pack-gomacro",
-      "source": "FDA",
-      "category": "food",
-      "title": "GoMacro Cherries + Berries MacroBar & Breakfast Variety Pack Recalled",
-      "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
-      "brand": "GoMacro",
-      "company": "GoMacro",
-      "product": "Cherries + Berries MacroBar & Breakfast Variety Pack",
-      "date": "2026-12-18",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-      "score": 43
     }
   ]
 }
