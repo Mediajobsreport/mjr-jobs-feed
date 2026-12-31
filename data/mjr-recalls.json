@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T22:11:45.369Z",
+  "generated": "2026-12-31T06:32:45.913Z",
   "version": "2.7",
   "newestDate": "2026-12-30",
   "stale": false,
   "sources": {
     "FDA": {
       "ok": true,
-      "count": 1144
+      "count": 1164
     },
     "CPSC": {
       "ok": true,
@@ -45,6 +45,27 @@
       "majorBrand": true,
       "url": "https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards",
       "score": 220
+    },
+    {
+      "id": "FDA-2026-12-30-gasco-great-value-70-ethyl-alcohol-gasco-industrial-corp",
+      "source": "FDA",
+      "category": "health",
+      "title": "Gasco, Great Value 70% Ethyl Alcohol Recalled",
+      "reason": "Contain or may contain methanol",
+      "brand": "Gasco, Great Value",
+      "company": "Gasco Industrial Corp.",
+      "product": "70% Ethyl Alcohol",
+      "date": "2026-12-30",
+      "units": 0,
+      "pet": false,
+      "majorBrand": true,
+      "majorRetailers": [
+        "Walmart"
+      ],
+      "majorRetailer": true,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+      "score": 180
     },
     {
       "id": "CPSC-11092-alliance-sports-group-recalls-halo-power-banks-due-to-risk-of-serious-",
@@ -205,6 +226,23 @@
       "score": 148
     },
     {
+      "id": "NHTSA-26V814000",
+      "source": "NHTSA",
+      "category": "consumer",
+      "title": "Ford Mustang Vehicles Recalled",
+      "reason": "Ford Motor Company (Ford) is recalling certain 2018-2023 Mustang vehicles. The instrument panel air bag door may fail to tear properly during a front passenger air bag deployment. 343,122 vehicles or units may be…",
+      "brand": "Ford",
+      "company": "Ford Motor Company",
+      "product": "Mustang",
+      "date": "2026-12-14",
+      "units": 343122,
+      "pet": false,
+      "majorBrand": true,
+      "campaign": "26V814000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V814-5262.pdf",
+      "score": 150
+    },
+    {
       "id": "FDA-2026-12-16-country-kitchen-dave-s-killer-bread-great-value-hannaford-harris-teete",
       "source": "FDA",
       "category": "food",
@@ -227,23 +265,6 @@
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 128
-    },
-    {
-      "id": "NHTSA-26V814000",
-      "source": "NHTSA",
-      "category": "consumer",
-      "title": "Ford Mustang Vehicles Recalled",
-      "reason": "Ford Motor Company (Ford) is recalling certain 2018-2023 Mustang vehicles. The instrument panel air bag door may fail to tear properly during a front passenger air bag deployment. 343,122 vehicles or units may be…",
-      "brand": "Ford",
-      "company": "Ford Motor Company",
-      "product": "Mustang",
-      "date": "2026-12-14",
-      "units": 343122,
-      "pet": false,
-      "majorBrand": true,
-      "campaign": "26V814000",
-      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V814-5262.pdf",
-      "score": 150
     },
     {
       "id": "CPSC-11096-bestway-recalls-certain-bestway-and-coleman-above-ground-pools-with-co",
@@ -290,25 +311,6 @@
       "retailerMatchType": "store-brand",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
       "score": 123
-    },
-    {
-      "id": "FDA-2026-12-29-suspiros-cakes-variety-of-cake-products-novacab-s-a-p-i-de-c-v",
-      "source": "FDA",
-      "category": "food",
-      "title": "Suspiros Cakes Variety of cake products Recalled",
-      "reason": "Potential to be contaminated with Listeria monocytogenes",
-      "brand": "Suspiros Cakes",
-      "company": "Novacab S.A.P.I. de C.V.",
-      "product": "Variety of cake products",
-      "date": "2026-12-29",
-      "units": 0,
-      "pet": false,
-      "majorBrand": false,
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
-      "score": 115
     },
     {
       "id": "NHTSA-26V844000",
@@ -557,6 +559,44 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
       "score": 117
+    },
+    {
+      "id": "FDA-2026-12-30-point-reyes-farmstead-cheese-co-soft-ripened-cheese-robert-giacomini-d",
+      "source": "FDA",
+      "category": "food",
+      "title": "Point Reyes Farmstead Cheese Co. Soft-Ripened Cheese Recalled",
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "brand": "Point Reyes Farmstead Cheese Co.",
+      "company": "Robert Giacomini Dairy, Inc.",
+      "product": "Soft-Ripened Cheese",
+      "date": "2026-12-30",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+      "score": 115
+    },
+    {
+      "id": "FDA-2026-12-29-suspiros-cakes-variety-of-cake-products-novacab-s-a-p-i-de-c-v",
+      "source": "FDA",
+      "category": "food",
+      "title": "Suspiros Cakes Variety of cake products Recalled",
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "brand": "Suspiros Cakes",
+      "company": "Novacab S.A.P.I. de C.V.",
+      "product": "Variety of cake products",
+      "date": "2026-12-29",
+      "units": 0,
+      "pet": false,
+      "majorBrand": false,
+      "majorRetailers": [],
+      "majorRetailer": false,
+      "retailerMatchType": "store-brand",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+      "score": 115
     },
     {
       "id": "FDA-2026-12-24-ballerina-farm-chunky-pear-and-apple-sauce-tomato-relish-ballerina-far",
@@ -1330,7 +1370,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V815000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V815000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V815-8032.pdf",
       "score": 75
     },
     {
@@ -1434,7 +1474,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V826000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V826000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V826-4953.pdf",
       "score": 73
     },
     {
@@ -1468,7 +1508,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V820000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V820000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V820-1358.pdf",
       "score": 73
     },
     {
@@ -1699,7 +1739,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V808000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V808-0784.pdf",
       "score": 63
     },
     {
@@ -1716,7 +1756,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26E093000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E093000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E093-8059.pdf",
       "score": 63
     },
     {
@@ -1789,7 +1829,7 @@
       "majorRetailers": [],
       "majorRetailer": false,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
       "score": 58
     },
     {
@@ -2200,7 +2240,7 @@
       "pet": false,
       "majorBrand": false,
       "campaign": "26V830000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V830000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V830-8631.pdf",
       "score": 48
     },
     {
@@ -2259,44 +2299,6 @@
       "majorBrand": false,
       "url": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
       "score": 48
-    },
-    {
-      "id": "CPSC-11104-compocloset-recalls-dry-flush-toilets-and-adapter-kits-due-to-risk-of-",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire…",
-      "reason": "The lithium-ion batteries in the recalled S1 Dry Flush Sealing Toilets and S1 Adapter Kits do not prevent charging below zero degrees Celsius (32 degrees Fahrenheit), which can cause battery damage, an internal short…",
-      "brand": "CompoCloset Ltd., of the United Kingdom",
-      "company": "CompoCloset Ltd., of the United Kingdom",
-      "retailers": "Sold Online At: CompoCloset.com and kickstarter.com from March 2026 through September 2026 for between $330 and $1,500.",
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "product": "S1 Dry Flush Sealing Toilets and S1 Adapter Kits",
-      "date": "2026-12-17",
-      "units": 451,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
-      "score": 46
-    },
-    {
-      "id": "CPSC-11118-propain-recalls-spindrift-5-al-mountain-bicycles-due-to-risk-of-seriou",
-      "source": "CPSC",
-      "category": "consumer",
-      "title": "Propain Recalls Spindrift 5 AL Mountain Bicycles Due to Risk of Serious Injury or Death from Fall Hazard",
-      "reason": "The recalled bicycles’ frame can develop a hairline fracture near a weld, causing the head tube to separate, posing a risk of serious injury or death from a fall hazard.",
-      "brand": "",
-      "company": "",
-      "retailers": "Sold Online At: Propain-bikes.com from August 2024 through May 2026 for about $4,300.",
-      "majorRetailers": [],
-      "majorRetailer": false,
-      "product": "Propain Spindrift 5 AL Mountain Bicycles",
-      "date": "2026-12-17",
-      "units": 157,
-      "pet": false,
-      "majorBrand": false,
-      "url": "https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF",
-      "score": 46
     }
   ]
 }
