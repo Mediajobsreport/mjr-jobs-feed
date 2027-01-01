@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T12:54:18.861Z",
+  "generated": "2027-01-01T22:26:29.528Z",
   "version": "2.7",
   "newestDate": "2026-12-31",
   "stale": false,
@@ -10,7 +10,7 @@
     },
     "CPSC": {
       "ok": true,
-      "count": 10152
+      "count": 9834
     },
     "USDA": {
       "ok": true,
@@ -128,7 +128,7 @@
       ],
       "majorRetailer": true,
       "retailerMatchType": "store-brand",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
       "score": 174
     },
     {
