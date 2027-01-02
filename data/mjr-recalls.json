@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T22:26:29.528Z",
+  "generated": "2027-01-02T06:35:19.311Z",
   "version": "2.7",
   "newestDate": "2026-12-31",
   "stale": false,
@@ -10,7 +10,7 @@
     },
     "CPSC": {
       "ok": true,
-      "count": 9834
+      "count": 8876
     },
     "USDA": {
       "ok": true,
@@ -552,7 +552,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V809000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V809000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V809-2764.pdf",
       "score": 132
     },
     {
@@ -1192,7 +1192,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V839000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V839000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V839-1207.pdf",
       "score": 85
     },
     {
@@ -1450,7 +1450,7 @@
       "pet": false,
       "majorBrand": true,
       "campaign": "26V819000",
-      "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V819000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V819-6662.pdf",
       "score": 75
     },
     {
